@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://gamma0-robotics.github.io/"><img src="docs/images/project.svg" alt="Project Page"></a>
-  <a title="Paper coming soon"><img src="docs/images/paper.svg" alt="Paper · Coming soon"></a>
+  <a href="https://arxiv.org/abs/2612.44265"><img src="docs/images/paper.svg" alt="Paper · arXiv"></a>
   <a href="https://huggingface.co/GammaRobotics/Gamma-Zero"><img src="docs/images/hugging-face.svg" alt="Hugging Face · Model"></a>
   <a href="LICENSE"><img src="docs/images/license.svg" alt="License · CC BY-NC 4.0"></a>
 </p>
