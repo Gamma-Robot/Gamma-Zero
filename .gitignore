@@ -1,0 +1,27 @@
+# Keep large model tensors on the model host. A complete checkout contains them locally.
+*.safetensors
+*.partial
+*.partial-*
+# Keep rollout videos out of Git; complete bundles preserve the directory layout.
+*.mp4
+.venv/
+runs/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Local Hugging Face downloads
+/.cache/huggingface/
+/recordings/*.zip
+
+# Keep LocoManiLab runtime logs out of the release.
+/atomic/logs/*.log.gz
+/compositional/logs/*.log.gz

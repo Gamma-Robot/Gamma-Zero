@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="318" viewBox="-9.75 -8 276 318" role="img" aria-label="γ₀">
+<g id="Gamma-zero" aria-label="γ₀">
+<defs>
+<clipPath id="Gamma-cut"><path clip-rule="evenodd" d="M0 42 C8 17 24 3 47 3 C92 3 105 72 108 150 C143 98 166 50 180 11 C181 7 184 5 189 5 L223 5 C201 66 157 128 108.5 185 C108 251 94 298 58 298 C41 298 30 287 32 268 C34 245 53 219 80 184 C77 96 63 36 34 36 C23 36 13 41 5 50 C3 47 1 45 0 42Z M80.5 208 C58 239 47 263 55 270 C64 280 80 251 80.5 208Z M256.5 232 A51.5 67 0 1 1 153.5 232 A51.5 67 0 1 1 256.5 232Z M237.2 232 A32.2 50.8 0 1 1 172.8 232 A32.2 50.8 0 1 1 237.2 232Z"/></clipPath>
+<linearGradient id="Gamma-down" gradientUnits="userSpaceOnUse" x1="43" y1="3" x2="92" y2="293"><stop offset="0" stop-color="#05a7cf"/><stop offset="0.16" stop-color="#0066bd"/><stop offset="0.33" stop-color="#216ee2"/><stop offset="0.48" stop-color="#253da0"/><stop offset="0.58" stop-color="#18186c"/><stop offset="0.69" stop-color="#30289d"/><stop offset="0.82" stop-color="#6850ec"/><stop offset="0.98" stop-color="#772fc3"/></linearGradient>
+<linearGradient id="Gamma-rise" gradientUnits="userSpaceOnUse" x1="45" y1="270" x2="217" y2="-3"><stop offset="0" stop-color="#772fc3"/><stop offset="0.19" stop-color="#4541d3"/><stop offset="0.42" stop-color="#314add"/><stop offset="0.62" stop-color="#2477e6"/><stop offset="0.75" stop-color="#40adf2"/><stop offset="0.89" stop-color="#5a68f9"/><stop offset="1" stop-color="#4541d3"/></linearGradient>
+<linearGradient id="Gamma-ring" gradientUnits="userSpaceOnUse" x1="166" y1="178" x2="249" y2="282"><stop offset="0" stop-color="#4541d3"/><stop offset="0.23" stop-color="#6255f2"/><stop offset="0.43" stop-color="#a972f1"/><stop offset="0.62" stop-color="#9742d2"/><stop offset="0.84" stop-color="#772fc3"/><stop offset="1" stop-color="#512ebc"/></linearGradient>
+</defs>
+<path d="M0 42 C8 17 24 3 47 3 C92 3 105 72 108 150 C143 98 166 50 180 11 C181 7 184 5 189 5 L223 5 C201 66 157 128 108.5 185 C108 251 94 298 58 298 C41 298 30 287 32 268 C34 245 53 219 80 184 C77 96 63 36 34 36 C23 36 13 41 5 50 C3 47 1 45 0 42Z M80.5 208 C58 239 47 263 55 270 C64 280 80 251 80.5 208Z M256.5 232 A51.5 67 0 1 1 153.5 232 A51.5 67 0 1 1 256.5 232Z M237.2 232 A32.2 50.8 0 1 1 172.8 232 A32.2 50.8 0 1 1 237.2 232Z" fill="url(#Gamma-down)" fill-rule="evenodd" stroke="#fff" stroke-opacity=".89" stroke-width="4.6" stroke-linejoin="round" paint-order="stroke fill"/>
+<g id="Gamma-ribbon" clip-path="url(#Gamma-cut)">
+<path d="M31 271 C33 246 53 219 80 184 C89 172 100 162 108 150 C143 98 166 50 180 11 C181 7 184 5 189 5 L224 4 C202 66 157 128 108.5 185 C100 195 89 196 80.5 208 C58 239 47 263 55 270 C59 276 72 279 80 277 C72 296 48 301 35 285Z" fill="url(#Gamma-rise)" />
+<path d="M256.5 232 A51.5 67 0 1 1 153.5 232 A51.5 67 0 1 1 256.5 232Z M237.2 232 A32.2 50.8 0 1 1 172.8 232 A32.2 50.8 0 1 1 237.2 232Z" fill="url(#Gamma-ring)" fill-rule="evenodd"/>
+<g id="Gamma-highlights" fill="#fff">
+<path d="M3 38 C14 14 30 6 46 6 C70 6 85 29 92 58 C78 28 64 14 44 14 C27 14 14 24 3 38Z" fill="#fff" opacity=".30"/>
+<path d="M66 208 C103 161 155 90 182 12 Q183 8 188 8 L194 8 C163 86 112 153 66 208Z" fill="#fff" opacity=".31"/>
+<path d="M36 260 C37 288 68 292 85 268 C63 311 28 295 36 260Z" fill="#fff" opacity=".24"/>
+<path d="M159 225 C161 193 182 168 205 168 C219 168 231 176 239 188 C213 162 173 177 159 225Z" fill="#fff" opacity=".36"/>
+<path d="M201 45 C178 97 141 144 108 182 C129 151 173 98 201 45Z" fill="#e5e6ff" opacity=".22"/>
+<path d="M103 205 C99 235 93 251 80 267 C97 252 103 226 103 205Z" fill="#f0d4ff" opacity=".18"/>
+<path d="M227 288 C243 275 250 254 250 230 C254 251 245 279 227 288Z" fill="#fcd9ff" opacity=".31"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "profile": "base_test",
+  "controller": "SONIC",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "repeats_per_seed": 20,
+  "frequency_hz": 50,
+  "observation": {
+    "front_rgb": [
+      480,
+      640,
+      3
+    ],
+    "state": 64
+  },
+  "action_format": "latent64",
+  "hand_threshold": 0.5,
+  "orientation": "heading_aligned",
+  "video_every": 20,
+  "post_termination_steps": 0,
+  "isaac_sim": "5.1.0.0",
+  "isaac_lab": "2.2.0",
+  "repositories": {
+    "HumanoidArena": "eca00c5ff9bb5bdc76a4d12b18af71a96d4f5891",
+    "IsaacLab": "46dff135f44683f031edf346e544fcfd8456b2bb",
+    "GMR": "bb1bbe40774794fceb2a7c579a3464a28e68c844",
+    "unitree_sdk2_python": "65691c8a8bc53b98d3976dba4dbf9d5d20b2e7f5"
+  },
+  "files": {
+    "action_provider/action_provider_sonic.py": "701b75f0effec0c28c215a813a10d70db0a33dbf01000c7f1c142d6a8a60568c",
+    "action_provider/lerobot_vla_http_client.py": "e0232c4b17bd006a6fa0df22ba020c8231b13c94fc2ce459ce00d96996fc68c2",
+    "action_provider/vla_smpl_runtime.py": "9c592194658ac759ec662fee3d6f583be22daad6545eeb998429ab5d6f7634e7",
+    "script/eval_scripts/sonic/sim_eval_vla.py": "2c39e4eaa9024bc19020903c5cb58249f8a9a1c5048cbf29873b50db2b7047ea"
+  },
+  "sonic": {
+    "model_encoder.onnx": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+    "model_decoder.onnx": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
+  },
+  "isaac_lab_device": "cpu",
+  "sonic_provider": "CPUExecutionProvider",
+  "simulator_entry": "script/eval_scripts/sonic/sim_eval_vla.py",
+  "isaac_sim_build": "5.1.0-rc.19+release.26219.9c81211b.gl"
+}

@@ -1,0 +1,8 @@
+task,seed_0,seed_1,seed_2,successes,trials,success_rate_pct,falls,timeouts,chunks
+HOI_football,11,13,14,38,60,63.33,2,20,3419
+HOI_double_desk,10,10,12,32,60,53.33,1,27,4350
+HOI_pp_box,17,16,17,50,60,83.33,0,10,2480
+HSI_open_door,19,19,20,58,60,96.67,0,2,2470
+HSI_sit_sofa,18,15,15,48,60,80.0,0,12,3471
+HSI_boxing,16,11,15,42,60,70.0,0,18,1566
+HSI_vision_navi,14,15,17,46,60,76.67,7,7,2897

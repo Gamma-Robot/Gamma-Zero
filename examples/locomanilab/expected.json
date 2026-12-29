@@ -1,0 +1,36 @@
+{
+  "atomic": {
+    "task": "HolodeckCloseDrawer_scene117",
+    "seed": 20261013,
+    "steps": 10,
+    "horizon": 48,
+    "rgb_sha256": "b33b538a5c2355fcfbda6ca3999afac81d9fa0f6b4de48ccdf693fff2f291f4f",
+    "action_shape": [
+      48,
+      32
+    ],
+    "motion_shape": [
+      48,
+      64
+    ],
+    "action_sha256": "0b35dd0ec44b182054c0cb9fb4f89f9eb1677af1cea2308c8fb074e2aeaefecb",
+    "motion_sha256": "02266a0e4ff72757dcaab4c9bc852530225085f3b6d7b100565fbd263910b423"
+  },
+  "compositional": {
+    "task": "HolodeckApproachDeskIceCubePlaceCupThenPickCup_scene117",
+    "seed": 20261013,
+    "steps": 10,
+    "horizon": 48,
+    "rgb_sha256": "dcd90f9e2ac6db0db4a36158196c882d391efffa07eee501c20b59ceed7ba531",
+    "action_shape": [
+      48,
+      32
+    ],
+    "motion_shape": [
+      48,
+      64
+    ],
+    "action_sha256": "096352bccc37395419318f0f64d1597b0730c459e57d3e77bcec159a26b4f34c",
+    "motion_sha256": "5eb85aec395c3fb5cd82fadd3d593716c134f412f487f2eaf5b508f60fb9d0e5"
+  }
+}

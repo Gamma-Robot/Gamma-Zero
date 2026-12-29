@@ -1,0 +1,58 @@
+{
+  "assets/architecture.json": {
+    "bytes": 1268,
+    "sha256": "da766dddd04d61f4637e93bed0c2212579470db831d47cd40c994c6c16f42164"
+  },
+  "assets/prompts.safetensors": {
+    "bytes": 14682216,
+    "sha256": "74b380e8d8bad1700eb6baf79b5dc3ec6497ef60ee56f55be3a663a215206f74"
+  },
+  "assets/sonic/model_decoder.onnx": {
+    "bytes": 40900688,
+    "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
+  },
+  "assets/sonic/model_encoder.onnx": {
+    "bytes": 50100513,
+    "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3"
+  },
+  "assets/sonic/observation_config.yaml": {
+    "bytes": 2336,
+    "sha256": "466d05947c78af6c76388adfb86e3a2a77b2a1d921a64883ed3d085ebf58de1b"
+  },
+  "assets/vae.safetensors": {
+    "bytes": 2818779536,
+    "sha256": "47068b1b1391aa0d8db7faa714609051d5ef38d00a071d8bdcf14828fc6c8a48"
+  },
+  "multi_task/checkpoints/shared/normalization.json": {
+    "bytes": 6313,
+    "sha256": "7109b7f3a72ce8eaa0c1f837ee234df6c08320de96a009c3bb62f17541305b3a"
+  },
+  "single_task/checkpoints/HOI_double_desk/normalization.json": {
+    "bytes": 6313,
+    "sha256": "7109b7f3a72ce8eaa0c1f837ee234df6c08320de96a009c3bb62f17541305b3a"
+  },
+  "single_task/checkpoints/HOI_football/normalization.json": {
+    "bytes": 5883,
+    "sha256": "48bdf4b665e2add3152b6d99d215528ead2b93ae9be41ef057fdc2dedcd6d1a6"
+  },
+  "single_task/checkpoints/HOI_pp_box/normalization.json": {
+    "bytes": 6313,
+    "sha256": "7109b7f3a72ce8eaa0c1f837ee234df6c08320de96a009c3bb62f17541305b3a"
+  },
+  "single_task/checkpoints/HSI_boxing/normalization.json": {
+    "bytes": 6313,
+    "sha256": "7109b7f3a72ce8eaa0c1f837ee234df6c08320de96a009c3bb62f17541305b3a"
+  },
+  "single_task/checkpoints/HSI_open_door/normalization.json": {
+    "bytes": 6313,
+    "sha256": "7109b7f3a72ce8eaa0c1f837ee234df6c08320de96a009c3bb62f17541305b3a"
+  },
+  "single_task/checkpoints/HSI_sit_sofa/normalization.json": {
+    "bytes": 6313,
+    "sha256": "7109b7f3a72ce8eaa0c1f837ee234df6c08320de96a009c3bb62f17541305b3a"
+  },
+  "single_task/checkpoints/HSI_vision_navi/normalization.json": {
+    "bytes": 6313,
+    "sha256": "7109b7f3a72ce8eaa0c1f837ee234df6c08320de96a009c3bb62f17541305b3a"
+  }
+}

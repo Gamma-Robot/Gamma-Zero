@@ -1,0 +1,58 @@
+{
+  "HOI_football": {
+    "name": "Football",
+    "environment": "Isaac-Move-Football-Single-G129-Dex3-Wholebody",
+    "instruction": "Kick the football into the goal.",
+    "yaml": "football_single_sonic_test.yaml",
+    "yaml_sha256": "936fbc5d9b78fa49a3b89596a76ae192c7fd2917cbb10558079057e4b2335f15",
+    "max_steps": 2000
+  },
+  "HOI_double_desk": {
+    "name": "Double Desk",
+    "environment": "Isaac-Move-PickPlace-DoubleDesk-G129-Dex3-Wholebody",
+    "instruction": "Put the hammer from the right table into the basket on the left table.",
+    "yaml": "doubledesk_sonic_test.yaml",
+    "yaml_sha256": "2bee40ff2200b38b7ebd6bf2156faf27b7d7254f99b3fadab79c1fdc7be2290e",
+    "max_steps": 2000
+  },
+  "HOI_pp_box": {
+    "name": "Pick and Place Box",
+    "environment": "Isaac-Move-PickPlace-Box-G129-Dex3-Wholedoby",
+    "instruction": "Move the box from the table onto the shelf.",
+    "yaml": "pp_box_sonic_test.yaml",
+    "yaml_sha256": "343576c2d62854b5e1faf7e6e27165bc1cdacc34b4cf5dc64d5b5fb678bfa4e2",
+    "max_steps": 1450
+  },
+  "HSI_open_door": {
+    "name": "Open Door",
+    "environment": "Isaac-Move-Open-Door-G129-Dex3-Wholebody",
+    "instruction": "Open the door.",
+    "yaml": "open_door_sonic_test.yaml",
+    "yaml_sha256": "fb74a7d81a4567610d0dee5dc93fe96b8d9b88e83be8414cb9047dd77687ce1f",
+    "max_steps": 1800
+  },
+  "HSI_sit_sofa": {
+    "name": "Sit on Sofa",
+    "environment": "Isaac-Move-Sit-Sofa-G129-Dex3-Wholebody",
+    "instruction": "Sit on the sofa.",
+    "yaml": "sit_sofa_sonic_test.yaml",
+    "yaml_sha256": "5d46a1d2a9008a58bd27c6867edb9504cb132f6f46f97d93108110d04e4099ca",
+    "max_steps": 2000
+  },
+  "HSI_boxing": {
+    "name": "Boxing",
+    "environment": "Isaac-Move-Boxing-Bag-G129-Dex3-Wholebody",
+    "instruction": "Strike the green markers on the punching bag.",
+    "yaml": "boxing_sonic_test.yaml",
+    "yaml_sha256": "1d23221d295cf2641b7ec0bf54845ffa09de2acbc1c5cf6c434ee7670a1a48dd",
+    "max_steps": 900
+  },
+  "HSI_vision_navi": {
+    "name": "Visual Navigation",
+    "environment": "Isaac-Move-SmallWarehouse-VisionNavigation-G129-Dex3-Wholebody",
+    "instruction": "Avoid obstacles and move to the yellow marked area.",
+    "yaml": "vision_navi_sonic_test.yaml",
+    "yaml_sha256": "b54473f9d4a94a693a5b9e6392082d8568f7eee2393df2658ce0f6c1f1f8fdb8",
+    "max_steps": 1800
+  }
+}

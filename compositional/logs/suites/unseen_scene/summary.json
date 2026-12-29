@@ -1,0 +1,83 @@
+{
+  "mode": "compositional",
+  "suite": "unseen_scene",
+  "split": "unseen_scene",
+  "dr": null,
+  "num_tasks": 5,
+  "successes": 14,
+  "genuine": 14,
+  "trials": 50,
+  "mean_success_rate_pct": 28.0,
+  "tasks": {
+    "HolodeckRemoveFolderFromShelfToDesk_scene1018": {
+      "task": "HolodeckRemoveFolderFromShelfToDesk_scene1018",
+      "mode": "compositional",
+      "suite": "unseen_scene",
+      "split": "unseen_scene",
+      "dr": null,
+      "episodes": 10,
+      "evaluated": 10,
+      "success": 0,
+      "genuine": 0,
+      "errors": 0,
+      "success_rate": 0.0,
+      "ok": true
+    },
+    "IThorBathroomNavigateToBathingAreaAndLiftScrubBrush_scene407": {
+      "task": "IThorBathroomNavigateToBathingAreaAndLiftScrubBrush_scene407",
+      "mode": "compositional",
+      "suite": "unseen_scene",
+      "split": "unseen_scene",
+      "dr": null,
+      "episodes": 10,
+      "evaluated": 10,
+      "success": 7,
+      "genuine": 7,
+      "errors": 0,
+      "success_rate": 0.7,
+      "ok": true
+    },
+    "IThorBedroomApproachStorageAndCloseDrawer_scene323": {
+      "task": "IThorBedroomApproachStorageAndCloseDrawer_scene323",
+      "mode": "compositional",
+      "suite": "unseen_scene",
+      "split": "unseen_scene",
+      "dr": null,
+      "episodes": 10,
+      "evaluated": 10,
+      "success": 6,
+      "genuine": 6,
+      "errors": 0,
+      "success_rate": 0.6,
+      "ok": true
+    },
+    "IThorBedroomApproachStorageAndOpenDrawer_scene323": {
+      "task": "IThorBedroomApproachStorageAndOpenDrawer_scene323",
+      "mode": "compositional",
+      "suite": "unseen_scene",
+      "split": "unseen_scene",
+      "dr": null,
+      "episodes": 10,
+      "evaluated": 10,
+      "success": 0,
+      "genuine": 0,
+      "errors": 0,
+      "success_rate": 0.0,
+      "ok": true
+    },
+    "IThorBedroomOpenThenCloseSafeDoor_scene323": {
+      "task": "IThorBedroomOpenThenCloseSafeDoor_scene323",
+      "mode": "compositional",
+      "suite": "unseen_scene",
+      "split": "unseen_scene",
+      "dr": null,
+      "episodes": 10,
+      "evaluated": 10,
+      "success": 1,
+      "genuine": 1,
+      "errors": 0,
+      "success_rate": 0.1,
+      "ok": true
+    }
+  }
+}

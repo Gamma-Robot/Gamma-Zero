@@ -1,0 +1,92 @@
+{
+  "mode": "multi_task",
+  "successes": 314,
+  "trials": 420,
+  "success_rate_pct": 74.76,
+  "tasks": [
+    {
+      "task": "HOI_football",
+      "seed_0": 11,
+      "seed_1": 13,
+      "seed_2": 14,
+      "successes": 38,
+      "trials": 60,
+      "success_rate_pct": 63.33,
+      "falls": 2,
+      "timeouts": 20,
+      "chunks": 3419
+    },
+    {
+      "task": "HOI_double_desk",
+      "seed_0": 10,
+      "seed_1": 10,
+      "seed_2": 12,
+      "successes": 32,
+      "trials": 60,
+      "success_rate_pct": 53.33,
+      "falls": 1,
+      "timeouts": 27,
+      "chunks": 4350
+    },
+    {
+      "task": "HOI_pp_box",
+      "seed_0": 17,
+      "seed_1": 16,
+      "seed_2": 17,
+      "successes": 50,
+      "trials": 60,
+      "success_rate_pct": 83.33,
+      "falls": 0,
+      "timeouts": 10,
+      "chunks": 2480
+    },
+    {
+      "task": "HSI_open_door",
+      "seed_0": 19,
+      "seed_1": 19,
+      "seed_2": 20,
+      "successes": 58,
+      "trials": 60,
+      "success_rate_pct": 96.67,
+      "falls": 0,
+      "timeouts": 2,
+      "chunks": 2470
+    },
+    {
+      "task": "HSI_sit_sofa",
+      "seed_0": 18,
+      "seed_1": 15,
+      "seed_2": 15,
+      "successes": 48,
+      "trials": 60,
+      "success_rate_pct": 80.0,
+      "falls": 0,
+      "timeouts": 12,
+      "chunks": 3471
+    },
+    {
+      "task": "HSI_boxing",
+      "seed_0": 16,
+      "seed_1": 11,
+      "seed_2": 15,
+      "successes": 42,
+      "trials": 60,
+      "success_rate_pct": 70.0,
+      "falls": 0,
+      "timeouts": 18,
+      "chunks": 1566
+    },
+    {
+      "task": "HSI_vision_navi",
+      "seed_0": 14,
+      "seed_1": 15,
+      "seed_2": 17,
+      "successes": 46,
+      "trials": 60,
+      "success_rate_pct": 76.67,
+      "falls": 7,
+      "timeouts": 7,
+      "chunks": 2897
+    }
+  ]
+}

@@ -1,0 +1,2629 @@
+{
+  "env": "HolodeckApproachDeskThenPullChair",
+  "backend": "sonic",
+  "command_space": "motion_token",
+  "scene_id": 117,
+  "episodes": 20,
+  "success": 19,
+  "genuine": 19,
+  "errors": 0,
+  "reset_config": {
+    "fixed_scene": true,
+    "scene_seed": 0,
+    "env_seed": 0,
+    "robot_radius": 0.05,
+    "object_radius": 0.02,
+    "jitter_seed": 0
+  },
+  "randomize": {
+    "seed": 0,
+    "textures": 0.7,
+    "texture_split": "test",
+    "lights": 0.15,
+    "light_geom": 1.0,
+    "camera": 1.0,
+    "pbr": 0.2
+  },
+  "results": [
+    {
+      "episode": 1,
+      "success": true,
+      "genuine": true,
+      "steps": 359,
+      "seconds": 46.3,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.002,
+          "frac_over_half": 0.259,
+          "frac_partial": 0.008
+        }
+      },
+      "jitter_seed": 0,
+      "initial_state": {
+        "sha256": "a8b26faf4351be0f25006ed3ce180eeba4f0a8a1cd44eb4ff4f9cd3e80341676",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 0,
+        "appearance_seed": 0,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex054.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "tex060.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "tex014.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "plain copy.png",
+              "Cup1_Mat": "tex005.png",
+              "HousePlant_Misc2_Mat": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex072.png",
+              "WallDrywallWhite": "plain copy 35.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "4e53b13b-317a-484c-9b8b-7417453e45ff.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex010.png",
+              "WornWood": "b6618923-8455-44c3-8ae6-b766f34267cc.png",
+              "SkySFGarden": "tex060.png",
+              "DarkWoodSmooth2": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "MediumWoodSmooth": "tex072.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex006.png",
+              "Alarm_Clock_Primary1_Mat": "flat copy 2.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex049.png",
+              "Carpet8": "67837bbb-05ae-4665-90e5-572130b7fc86.png",
+              "holodeck117_desk_lamp_arstid_texture": "tex005.png",
+              "DarkWood2": "tex014.png",
+              "holodeck117_bin_decal": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "HousePlant_Leaves2A_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "HammeredMetal_AlbedoTransparency": "tex072.png",
+              "HousePlant_Leaves4B_Mat": "a2881fcf-1af3-46e9-87b0-c198fad703d1.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "Alarm_Clock_Metal_Mat": "e572f3d8-9ef2-4cd2-83c1-8acb766dbc4b.png",
+              "Book_Pages_1_Mat": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex014.png",
+              "Laptop_Touchpad_Mat": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "DarkWoodFloors": "tex006.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.08044 -1.00206 1.29813",
+              "dir": "-0.354409 0.677808 -0.644182",
+              "diffuse": "0.449841 0.63172 0.647045",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.44848 1.6713 1.72075",
+              "dir": "-0.00880907 -0.0116552 -0.999893",
+              "diffuse": "0.564529 0.619804 0.74431",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.73722 4.30727 2.24291",
+              "dir": "-0.00566673 0.00270868 -0.99998",
+              "diffuse": "0.753555 0.75283 0.631235",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.57607 1.74571 1.70426",
+              "dir": "0.0645794 -0.0208861 -0.997694",
+              "diffuse": "0.650533 0.69604 0.61008",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.65171 4.48882 1.91868",
+              "dir": "-0.0251357 0.330624 -0.943428",
+              "diffuse": "0.804558 0.934887 0.943252",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "success": true,
+      "genuine": true,
+      "steps": 378,
+      "seconds": 61.0,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.257,
+          "frac_partial": 0.008
+        }
+      },
+      "jitter_seed": 1,
+      "initial_state": {
+        "sha256": "b35805c3c2123e62cd31dc044e6cb422ccc98d5c7ff2f89f731c3100489fcd5c",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 1,
+        "appearance_seed": 1,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "holodeck117_desk_lamp_arstid_texture": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "7f638e9b-10e8-448c-a2f9-a75ae414dcfa.png",
+              "HammeredMetal_AlbedoTransparency": "flat copy 7.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex070.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "f9d057b1-5843-4b68-a58b-9fe87291a72f.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "tex082.png",
+              "Book_Text_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Alarm_Clock_Readout2_Mat": "tex006.png",
+              "DarkWoodFloors": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Book_Cover_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "HousePlant_Leaves4B_Mat": "tex012.png",
+              "DarkWood2": "tex070.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png",
+              "HousePlant_Leaves2A_Mat": "tex072.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "4e53b13b-317a-484c-9b8b-7417453e45ff.png",
+              "Carpet8": "plain copy.png",
+              "HousePlant_Misc2_Mat": "tex088.png",
+              "WornWood": "tex008.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "flat copy 13.png",
+              "Laptop_Detail_Mat": "tex082.png",
+              "Book_Pages_1_Mat": "tex006.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "497cbc0b-a80a-42b3-8f5e-3bc97c145255.png",
+              "HousePlant_Pot_Primary2_Mat": "plain copy 40.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "tex072.png",
+              "LivingRoomFireplacebrickTexWHITE": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "holodeck117_bin_decal": "1563c9ee-30ab-44cc-b21f-fab5ad8df99d.png",
+              "HousePlant_Pot_Primary1_Mat": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "Cup1_Mat": "plain copy 27.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "Alarm_Clock_Metal_Mat": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.786402 -0.869577 1.36579",
+              "dir": "-0.573519 0.576592 -0.581908",
+              "diffuse": "0.35118 0.528749 0.302061",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.46618 1.46812 2.23948",
+              "dir": "-0.167937 0.0230584 -0.985528",
+              "diffuse": "0.552178 0.707653 0.542932",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.70725 4.21107 1.73596",
+              "dir": "-0.134095 0.138274 -0.981274",
+              "diffuse": "1 0.969544 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.3416 1.3705 1.72373",
+              "dir": "-0.0711314 -0.0885494 -0.993529",
+              "diffuse": "0.812162 0.704809 0.733959",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.44068 4.60862 1.75891",
+              "dir": "-0.0542707 -0.244832 -0.968045",
+              "diffuse": "0.968194 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.13426 -2.54215 2.05974",
+              "dir": "-0.190537 0.105071 -0.976041",
+              "diffuse": "0.158586 0.480489 0.174739",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "success": true,
+      "genuine": true,
+      "steps": 303,
+      "seconds": 56.8,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.0,
+          "frac_over_half": 0.304,
+          "frac_partial": 0.007
+        }
+      },
+      "jitter_seed": 2,
+      "initial_state": {
+        "sha256": "ba4839025c5d0770cb77e65b08904c2024fe5a8bcd92cc25ff716b5732a0036a",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 2,
+        "appearance_seed": 2,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Alarm_Clock_Metal_Mat": "tex070.png",
+              "WornWood": "tex081.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex005.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex025.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Book_Text_Mat": "plain copy 40.png",
+              "DarkWoodSmooth2": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "Laptop_Touchpad_Mat": "tex006.png",
+              "WallDrywallWhite": "tex082.png",
+              "Cup1_Mat": "tex054.png",
+              "HousePlant_Pot_Primary2_Mat": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "convergence": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "Alarm_Clock_Readout2_Mat": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "02b897ed-2381-403a-aef1-095096993039.png",
+              "Alarm_Clock_Primary1_Mat": "plain copy 5.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "tex072.png",
+              "holodeck117_bin_decal": "tex072.png",
+              "HousePlant_Leaves2A_Mat": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "tex006.png",
+              "HousePlant_Leaves4B_Mat": "tex072.png",
+              "Laptop_Detail_Mat": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Book_Pages_1_Mat": "flat copy 26.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "plain copy 25.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "tex074.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "flat copy 42.png",
+              "holodeck_task_chair_Carpet8": "tex054.png",
+              "SkySFGarden": "tex001.png",
+              "Carpet8": "e572f3d8-9ef2-4cd2-83c1-8acb766dbc4b.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.05933 -1.03848 1.33884",
+              "dir": "-0.540814 0.607156 -0.582136",
+              "diffuse": "0.333624 0.355545 0.321604",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.23444 1.22429 2.03884",
+              "dir": "-0.0754448 -0.0919578 -0.992901",
+              "diffuse": "1 1 0.839899",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.35598 4.58459 1.79645",
+              "dir": "-0.11191 0.270627 -0.956158",
+              "diffuse": "0.663244 0.784184 0.654273",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.27849 1.30498 1.84918",
+              "dir": "-0.125023 0.106037 -0.986471",
+              "diffuse": "0.948234 0.810567 0.878043",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.34344 4.63771 1.70037",
+              "dir": "-0.0460694 0.0317489 -0.998434",
+              "diffuse": "0.862377 0.806063 0.902936",
+              "castshadow": "true"
+            },
+            {
+              "pos": "0.352314 -2.3124 2.68579",
+              "dir": "0.183246 0.172595 -0.967797",
+              "diffuse": "0.295545 0.412371 0.236894",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "success": true,
+      "genuine": true,
+      "steps": 317,
+      "seconds": 52.1,
+      "grip": {
+        "left": {
+          "peak": 0.0,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.002,
+          "frac_over_half": 0.35,
+          "frac_partial": 0.013
+        }
+      },
+      "jitter_seed": 3,
+      "initial_state": {
+        "sha256": "1fbf560b01b87f340a128f96edda4fb37188cbf09f440d9e1c67b74621e8d52f",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 3,
+        "appearance_seed": 3,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex010.png",
+              "MediumWoodSmooth": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Laptop_Detail_Mat": "flat copy 4.png",
+              "Cup1_Mat": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "Alarm_Clock_Readout2_Mat": "tex011.png",
+              "HammeredMetal_AlbedoTransparency": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "tex049.png",
+              "Carpet8": "tex025.png",
+              "Alarm_Clock_Metal_Mat": "tex071.png",
+              "Alarm_Clock_Primary1_Mat": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "convergence": "tex001.png",
+              "Book_Cover_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "Book_Text_Mat": "8549466d-50fe-4cb9-9001-e93532e7938c.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "tex088.png",
+              "LivingRoomFireplacebrickTexWHITE": "7f638e9b-10e8-448c-a2f9-a75ae414dcfa.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex072.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex010.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "tex074.png",
+              "WallDrywallWhite": "tex012.png",
+              "Book_Pages_1_Mat": "plain copy 26.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "plain copy 35.png",
+              "HousePlant_Misc2_Mat": "tex010.png",
+              "DarkWood2": "11717454-440d-4b32-85c3-bf0013c66c61.png",
+              "SkySFGarden": "tex049.png",
+              "HousePlant_Leaves4B_Mat": "tex081.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "plain copy 20.png",
+              "holodeck117_desk_lamp_arstid_texture": "tex012.png",
+              "DarkWoodFloors": "tex070.png",
+              "HousePlant_Pot_Primary2_Mat": "tex070.png",
+              "holodeck_task_chair_Carpet8": "0af727bd-14b4-4f7d-9fee-19f7f001ad34.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.960508 -1.03852 1.53742",
+              "dir": "-0.429783 0.573153 -0.697698",
+              "diffuse": "0.546563 0.69219 0.587705",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.24483 1.56717 2.20624",
+              "dir": "0.00360984 0.00401897 -0.999985",
+              "diffuse": "0.701452 0.485591 0.561576",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.57189 4.64036 1.93581",
+              "dir": "0.00489044 0.00725493 -0.999962",
+              "diffuse": "1 1 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.52945 1.61593 1.97209",
+              "dir": "0.0330029 -0.00299271 -0.999451",
+              "diffuse": "0.915866 1 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.27198 4.20479 2.17639",
+              "dir": "-0.0180822 -0.215888 -0.976251",
+              "diffuse": "1 1 1",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "success": true,
+      "genuine": true,
+      "steps": 327,
+      "seconds": 50.8,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.001,
+          "frac_over_half": 0.333,
+          "frac_partial": 0.006
+        }
+      },
+      "jitter_seed": 4,
+      "initial_state": {
+        "sha256": "28db778db583b08b90a7afcad67df88e7d81f9d1dfa9282c373c7b2c07f6f674",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 4,
+        "appearance_seed": 4,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "DarkWoodSmooth2": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "Laptop_Detail_Mat": "tex005.png",
+              "Book_Text_Mat": "tex008.png",
+              "SkySFGarden": "tex054.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "67837bbb-05ae-4665-90e5-572130b7fc86.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "Book_Pages_1_Mat": "flat copy 26.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "39be4639-f28b-4bfa-8c1e-4b37e40395be.png",
+              "HousePlant_Misc2_Mat": "tex100.png",
+              "Carpet8": "tex049.png",
+              "HousePlant_Leaves2A_Mat": "992f49b2-3f7c-4c54-a4d6-75af4693353b.png",
+              "holodeck_task_chair_Carpet8": "1671701f-60d2-4c71-95cc-8bdbb9f57ff9.png",
+              "WallDrywallWhite": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex014.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "flat copy 7.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "02b897ed-2381-403a-aef1-095096993039.png",
+              "Laptop_Touchpad_Mat": "tex008.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex072.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "plain copy 11.png",
+              "LivingRoomFireplacebrickTexWHITE": "tex054.png",
+              "HousePlant_Pot_Primary2_Mat": "tex049.png",
+              "Alarm_Clock_Metal_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "Cup1_Mat": "tex056.png",
+              "WornWood": "tex011.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex088.png",
+              "HousePlant_Leaves4B_Mat": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "holodeck117_bin_decal": "tex006.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "tex074.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex025.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.12757 -1.11238 1.51807",
+              "dir": "-0.792208 0.522634 -0.315055",
+              "diffuse": "0.812593 0.508887 0.764711",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.2956 1.5728 1.78177",
+              "dir": "-0.091687 0.143122 -0.985449",
+              "diffuse": "0.564571 0.586321 0.526614",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.6999 4.39634 1.686",
+              "dir": "-0.0833249 0.121718 -0.989061",
+              "diffuse": "0.839765 1 0.888921",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.78022 1.44767 2.05075",
+              "dir": "-0.155449 0.0272572 -0.987468",
+              "diffuse": "0.802703 0.710423 0.745206",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.41155 4.4683 2.07595",
+              "dir": "0.314157 -0.0367732 -0.948659",
+              "diffuse": "0.855398 1 0.955558",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "success": true,
+      "genuine": true,
+      "steps": 342,
+      "seconds": 53.7,
+      "grip": {
+        "left": {
+          "peak": 0.0,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.304,
+          "frac_partial": 0.009
+        }
+      },
+      "jitter_seed": 5,
+      "initial_state": {
+        "sha256": "153020a96ef37613137f74ccd99b0acda74a0906158b6fac02701bff55931ee0",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 5,
+        "appearance_seed": 5,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex070.png",
+              "HousePlant_Pot_Primary1_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "Book_Text_Mat": "11717454-440d-4b32-85c3-bf0013c66c61.png",
+              "DarkWood2": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "convergence": "e563fd4b-656f-45f1-b803-df0d6dcb8bd3.png",
+              "Cup1_Mat": "tex072.png",
+              "Laptop_Touchpad_Mat": "tex049.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex070.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "4e53b13b-317a-484c-9b8b-7417453e45ff.png",
+              "WallDrywallWhite": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "Alarm_Clock_Metal_Mat": "8549466d-50fe-4cb9-9001-e93532e7938c.png",
+              "DarkWoodSmooth2": "plain copy 11.png",
+              "Carpet8": "tex011.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "bf277536-38a6-41cd-a278-bd68e25816fd.png",
+              "DarkWoodFloors": "flat copy 9.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "tex010.png",
+              "HousePlant_Pot_Primary2_Mat": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "HousePlant_Leaves2A_Mat": "tex056.png",
+              "MediumWoodSmooth": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "Laptop_Detail_Mat": "tex081.png",
+              "HammeredMetal_AlbedoTransparency": "tex014.png",
+              "Book_Cover_Mat": "dae6863d-b653-4998-8239-c6a6bb24362c.png",
+              "Alarm_Clock_Primary1_Mat": "dae6863d-b653-4998-8239-c6a6bb24362c.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "tex088.png",
+              "holodeck117_bin_decal": "flat copy 13.png",
+              "Book_Pages_1_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex008.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "dae6863d-b653-4998-8239-c6a6bb24362c.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "SkySFGarden": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.924586 -0.772229 1.45114",
+              "dir": "-0.656292 0.692579 -0.299358",
+              "diffuse": "0.783968 0.514298 0.717615",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.28169 1.23491 1.99004",
+              "dir": "-0.0590702 0.131738 -0.989523",
+              "diffuse": "0.894629 0.826571 0.873561",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.22416 4.4215 2.23557",
+              "dir": "-0.135066 0.239354 -0.961492",
+              "diffuse": "0.664404 0.619055 0.673327",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.22369 1.75546 2.07564",
+              "dir": "0.0554615 -0.294978 -0.953893",
+              "diffuse": "0.773884 0.755411 0.797159",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.75288 4.24012 1.97955",
+              "dir": "0.133912 -0.000830339 -0.990993",
+              "diffuse": "0.880494 0.814401 0.837114",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.542115 0.192549 2.65599",
+              "dir": "0.0705018 -0.11277 -0.991117",
+              "diffuse": "0.422857 0.465341 0.284172",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "success": true,
+      "genuine": true,
+      "steps": 590,
+      "seconds": 108.0,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.275,
+          "frac_partial": 0.015
+        }
+      },
+      "jitter_seed": 6,
+      "initial_state": {
+        "sha256": "bf84dd3b7183db65b10ee718a2b1956b59f59425caa012c53fbd1aebfc41f957",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 6,
+        "appearance_seed": 6,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "DarkWood2": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "convergence": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "MediumWoodSmooth": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex070.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "tex060.png",
+              "holodeck117_desk_lamp_arstid_texture": "plain copy 12.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "tex005.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Book_Pages_1_Mat": "tex082.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "tex014.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "8a12dcf7-fc25-4341-9ea0-e583f1cc3d71.png",
+              "Carpet8": "tex072.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "tex082.png",
+              "holodeck117_bin_decal": "3e81b87f-10ee-4f74-8ba8-1b724df383fb.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "WornWood": "tex008.png",
+              "DarkWoodFloors": "tex056.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex006.png",
+              "Alarm_Clock_Primary1_Mat": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "HousePlant_Leaves2A_Mat": "bf277536-38a6-41cd-a278-bd68e25816fd.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "02b897ed-2381-403a-aef1-095096993039.png",
+              "HammeredMetal_AlbedoTransparency": "tex001.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex012.png",
+              "WallDrywallWhite": "flat copy 16.png",
+              "DarkWoodSmooth2": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Laptop_Detail_Mat": "plain copy 9.png",
+              "HousePlant_Leaves4B_Mat": "plain copy 26.png",
+              "Laptop_Touchpad_Mat": "plain copy 25.png",
+              "HousePlant_Misc2_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "tex008.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.871485 -1.20628 1.23454",
+              "dir": "-0.592329 0.429642 -0.681582",
+              "diffuse": "0.296864 0.416481 0.455794",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.37245 1.70892 2.06127",
+              "dir": "0.0170417 -0.0738426 -0.997124",
+              "diffuse": "0.617591 0.628655 0.681317",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.24323 4.44884 1.86353",
+              "dir": "-0.192002 0.0472195 -0.980258",
+              "diffuse": "0.790708 0.768001 0.656923",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.67369 1.54341 1.82029",
+              "dir": "0.00170112 -0.202555 -0.979269",
+              "diffuse": "0.884764 0.997223 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.73512 4.31895 1.77518",
+              "dir": "0.161028 -0.0988794 -0.981984",
+              "diffuse": "0.631177 0.776815 0.746825",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "success": true,
+      "genuine": true,
+      "steps": 321,
+      "seconds": 56.1,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.243,
+          "frac_partial": 0.012
+        }
+      },
+      "jitter_seed": 7,
+      "initial_state": {
+        "sha256": "dbb5d3abbe52831296f8ada244d7be3216f77ec5996668b59aaf7160d6279e0d",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 7,
+        "appearance_seed": 7,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Book_Text_Mat": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "tex011.png",
+              "Carpet8": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "DarkWoodSmooth2": "tex088.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "flat copy 42.png",
+              "MediumWoodSmooth": "tex056.png",
+              "DarkWoodFloors": "tex072.png",
+              "DarkWood2": "tex054.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "tex001.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex070.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "tex072.png",
+              "Alarm_Clock_Metal_Mat": "tex008.png",
+              "Cup1_Mat": "1671701f-60d2-4c71-95cc-8bdbb9f57ff9.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "11717454-440d-4b32-85c3-bf0013c66c61.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "SkySFGarden": "plain copy 26.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "tex011.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex011.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "67837bbb-05ae-4665-90e5-572130b7fc86.png",
+              "HousePlant_Misc2_Mat": "39be4639-f28b-4bfa-8c1e-4b37e40395be.png",
+              "HousePlant_Pot_Primary1_Mat": "tex072.png",
+              "HousePlant_Leaves2A_Mat": "tex001.png",
+              "WallDrywallWhite": "tex054.png",
+              "holodeck_task_chair_Carpet8": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "tex054.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "plain copy 40.png",
+              "Book_Cover_Mat": "tex070.png",
+              "HousePlant_Leaves4B_Mat": "tex005.png",
+              "Alarm_Clock_Primary1_Mat": "de7f86d5-56c9-4331-a9aa-655687dc354b.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex088.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.757747 -0.903285 1.57917",
+              "dir": "-0.533022 0.558554 -0.635535",
+              "diffuse": "0.447975 0.370319 0.45629",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.66436 1.73327 1.76201",
+              "dir": "0.124001 0.0451383 -0.991255",
+              "diffuse": "0.599719 0.595285 0.592555",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.71088 4.42509 1.81676",
+              "dir": "-0.00743294 0.00745927 -0.999945",
+              "diffuse": "0.730562 0.58944 0.736797",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.26323 1.59497 2.16343",
+              "dir": "-0.0213827 0.0719196 -0.997181",
+              "diffuse": "0.57048 0.715049 0.622946",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.33145 4.39541 1.93956",
+              "dir": "-0.189059 -0.00382953 -0.981958",
+              "diffuse": "0.761113 0.884787 0.712189",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.76868 -0.587067 2.15963",
+              "dir": "0.0548191 -0.422175 -0.904855",
+              "diffuse": "0.202274 0.182505 0.512557",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "success": true,
+      "genuine": true,
+      "steps": 373,
+      "seconds": 86.7,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.279,
+          "frac_partial": 0.011
+        }
+      },
+      "jitter_seed": 8,
+      "initial_state": {
+        "sha256": "96ee65d641182d6a820f9e24de06443eb4e77000e34af4ad8d33c6353053c20d",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 8,
+        "appearance_seed": 8,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "tex025.png",
+              "Laptop_Detail_Mat": "tex074.png",
+              "Carpet8": "tex012.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex005.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex008.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "plain copy.png",
+              "Cup1_Mat": "flat copy 42.png",
+              "WornWood": "flat copy 16.png",
+              "MediumWoodSmooth": "tex008.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "tex072.png",
+              "Laptop_Touchpad_Mat": "tex088.png",
+              "holodeck117_bin_decal": "tex060.png",
+              "HousePlant_Misc2_Mat": "tex072.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Book_Cover_Mat": "plain copy 9.png",
+              "convergence": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "WallDrywallWhite": "tex010.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex070.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "flat copy 5.png",
+              "Alarm_Clock_Metal_Mat": "tex072.png",
+              "HammeredMetal_AlbedoTransparency": "tex081.png",
+              "SkySFGarden": "tex088.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "tex060.png",
+              "Alarm_Clock_Primary1_Mat": "flat copy 9.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "HousePlant_Leaves4B_Mat": "tex010.png",
+              "Book_Text_Mat": "tex056.png",
+              "Book_Pages_1_Mat": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.875588 -0.855243 1.73655",
+              "dir": "-0.56009 0.705877 -0.433632",
+              "diffuse": "0.437264 0.523695 0.644912",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.20776 1.70398 1.91165",
+              "dir": "0.0355777 0.0460669 -0.998305",
+              "diffuse": "0.918239 0.790021 0.789364",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.7207 4.45451 2.00004",
+              "dir": "-0.181683 -0.0547897 -0.98183",
+              "diffuse": "0.977036 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.44512 1.38276 2.11872",
+              "dir": "0.022256 -0.094366 -0.995289",
+              "diffuse": "0.577074 0.57649 0.566087",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.57183 4.75751 1.86628",
+              "dir": "0.122703 0.218386 -0.968118",
+              "diffuse": "0.755671 0.792453 0.971036",
+              "castshadow": "false"
+            },
+            {
+              "pos": "2.47261 -2.60533 2.74011",
+              "dir": "0.502346 0.0778282 -0.861157",
+              "diffuse": "0.337889 0.549031 0.287743",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 10,
+      "success": true,
+      "genuine": true,
+      "steps": 370,
+      "seconds": 76.7,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.004,
+          "frac_over_half": 0.273,
+          "frac_partial": 0.005
+        }
+      },
+      "jitter_seed": 9,
+      "initial_state": {
+        "sha256": "f2e989faa3602dcf3bbf5855e18c689e8324abe02fdb1a532f5f083aef0ab212",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 9,
+        "appearance_seed": 9,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex008.png",
+              "HousePlant_Pot_Primary1_Mat": "tex088.png",
+              "DarkWood2": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "SkySFGarden": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "WornWood": "flat copy 6.png",
+              "convergence": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "LivingRoomFireplacebrickTexWHITE": "tex005.png",
+              "HousePlant_Pot_Primary2_Mat": "tex060.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex100.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "flat copy 13.png",
+              "DarkWoodSmooth2": "tex072.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex001.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "tex054.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "tex071.png",
+              "MediumWoodSmooth": "tex008.png",
+              "DarkWoodFloors": "tex005.png",
+              "Alarm_Clock_Readout2_Mat": "tex060.png",
+              "HousePlant_Leaves4B_Mat": "tex081.png",
+              "holodeck_task_chair_Carpet8": "11717454-440d-4b32-85c3-bf0013c66c61.png",
+              "Book_Pages_1_Mat": "tex011.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "tex049.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "f9d057b1-5843-4b68-a58b-9fe87291a72f.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Cup1_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "Carpet8": "flat copy 26.png",
+              "holodeck117_bin_decal": "flat copy 13.png",
+              "HammeredMetal_AlbedoTransparency": "tex049.png",
+              "Book_Cover_Mat": "tex082.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.00633 -0.895096 1.70251",
+              "dir": "-0.760141 0.547421 -0.350023",
+              "diffuse": "0.672577 0.548168 0.710848",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.60184 1.46644 2.16287",
+              "dir": "0.00147866 0.0168959 -0.999856",
+              "diffuse": "0.797824 0.862801 0.91178",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.70149 4.21063 2.22329",
+              "dir": "-0.177644 0.168082 -0.969635",
+              "diffuse": "0.879046 0.891352 0.854386",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.50281 1.45955 1.9891",
+              "dir": "-0.0117623 0.101779 -0.994738",
+              "diffuse": "0.5628 0.539414 0.714088",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.74324 4.27069 1.71599",
+              "dir": "-0.0572793 0.110614 -0.992212",
+              "diffuse": "0.862997 1 0.828999",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 11,
+      "success": true,
+      "genuine": true,
+      "steps": 513,
+      "seconds": 94.6,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.004,
+          "frac_over_half": 0.271,
+          "frac_partial": 0.012
+        }
+      },
+      "jitter_seed": 10,
+      "initial_state": {
+        "sha256": "33cbbb81d561c63353253234d7ece82c72322cde8ee1c9223196113699c0b0fe",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 10,
+        "appearance_seed": 10,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "HousePlant_Leaves4B_Mat": "tex011.png",
+              "Book_Text_Mat": "tex010.png",
+              "HousePlant_Pot_Primary1_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "plain copy 9.png",
+              "Alarm_Clock_Primary1_Mat": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "LivingRoomFireplacebrickTexWHITE": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "MediumWoodSmooth": "1563c9ee-30ab-44cc-b21f-fab5ad8df99d.png",
+              "Cup1_Mat": "67837bbb-05ae-4665-90e5-572130b7fc86.png",
+              "Alarm_Clock_Readout2_Mat": "tex010.png",
+              "convergence": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "HousePlant_Pot_Primary2_Mat": "tex006.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "tex100.png",
+              "Alarm_Clock_Metal_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "518ddc39-55c2-4b18-8bf6-e9c4f0806760.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex012.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex072.png",
+              "DarkWoodFloors": "tex008.png",
+              "Book_Cover_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "WornWood": "plain copy 27.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "flat copy 13.png",
+              "SkySFGarden": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "Book_Pages_1_Mat": "flat copy 7.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "e572f3d8-9ef2-4cd2-83c1-8acb766dbc4b.png",
+              "HousePlant_Leaves2A_Mat": "flat copy 34.png",
+              "Laptop_Touchpad_Mat": "tex010.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "HousePlant_Misc2_Mat": "tex082.png",
+              "HammeredMetal_AlbedoTransparency": "tex005.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex072.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.78429 -0.727437 1.50697",
+              "dir": "-0.526027 0.680265 -0.510426",
+              "diffuse": "0.41204 0.510956 0.440588",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.38227 1.73133 1.70858",
+              "dir": "-0.128165 0.147913 -0.980661",
+              "diffuse": "0.839965 0.716793 0.8404",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.59387 4.34383 2.03056",
+              "dir": "-0.130838 -0.05295 -0.989989",
+              "diffuse": "0.721917 0.792125 0.972909",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.47557 1.55175 2.10654",
+              "dir": "0.204543 0.166895 -0.964525",
+              "diffuse": "0.591295 0.53252 0.589574",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.40056 4.50274 2.23712",
+              "dir": "0.203624 0.034236 -0.97845",
+              "diffuse": "0.614151 0.735481 0.647453",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 12,
+      "success": true,
+      "genuine": true,
+      "steps": 363,
+      "seconds": 50.8,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.001,
+          "frac_over_half": 0.295,
+          "frac_partial": 0.008
+        }
+      },
+      "jitter_seed": 11,
+      "initial_state": {
+        "sha256": "53af6e798a9a03126b9d652cc7f1f8d16b938ef79136f3b829e76ad8f24cbcb3",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 11,
+        "appearance_seed": 11,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "DarkWoodSmooth2": "tex100.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex049.png",
+              "WallDrywallWhite": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "HammeredMetal_AlbedoTransparency": "flat copy 34.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "tex074.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "tex008.png",
+              "WornWood": "9b637968-8173-44da-8f41-3943c4d182f9.png",
+              "convergence": "tex071.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex088.png",
+              "HousePlant_Pot_Primary2_Mat": "tex010.png",
+              "HousePlant_Pot_Primary1_Mat": "plain copy 49.png",
+              "Book_Text_Mat": "tex014.png",
+              "Alarm_Clock_Primary1_Mat": "flat copy 26.png",
+              "holodeck_task_chair_Carpet8": "tex070.png",
+              "SkySFGarden": "8776902b-74c1-4a54-94f2-320b4e89b5df.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "tex010.png",
+              "Book_Pages_1_Mat": "tex100.png",
+              "Laptop_Touchpad_Mat": "tex072.png",
+              "Book_Cover_Mat": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "HousePlant_Leaves2A_Mat": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "tex025.png",
+              "holodeck117_bin_decal": "tex070.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex074.png",
+              "DarkWood2": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "tex074.png",
+              "Alarm_Clock_Readout2_Mat": "tex100.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "e572f3d8-9ef2-4cd2-83c1-8acb766dbc4b.png",
+              "HousePlant_Leaves4B_Mat": "tex011.png",
+              "DarkWoodFloors": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "Cup1_Mat": "tex056.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.02491 -1.12722 1.35325",
+              "dir": "-0.590552 0.665093 -0.457055",
+              "diffuse": "0.47333 0.402687 0.62333",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.58648 1.77994 1.71286",
+              "dir": "0.0041736 0.0602949 -0.998172",
+              "diffuse": "0.856818 0.873094 0.817589",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.17609 4.32918 1.89668",
+              "dir": "0.265048 -0.130667 -0.955341",
+              "diffuse": "0.521959 0.637276 0.698044",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.45422 1.72241 2.2141",
+              "dir": "-0.209316 -0.18901 -0.959407",
+              "diffuse": "0.920993 0.687411 0.91929",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.63064 4.41671 1.75725",
+              "dir": "-0.009876 0.0639231 -0.997906",
+              "diffuse": "0.957339 0.947654 1",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 13,
+      "success": true,
+      "genuine": true,
+      "steps": 369,
+      "seconds": 64.5,
+      "grip": {
+        "left": {
+          "peak": 0.0,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.23,
+          "frac_partial": 0.033
+        }
+      },
+      "jitter_seed": 12,
+      "initial_state": {
+        "sha256": "22d9c48405130633744008ab1dd802301a899aa12b53df0681f573f55c55c953",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 12,
+        "appearance_seed": 12,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "holodeck117_bin_decal": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "Book_Text_Mat": "plain copy 12.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex011.png",
+              "HammeredMetal_AlbedoTransparency": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Book_Cover_Mat": "tex070.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "tex070.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "plain copy 49.png",
+              "SkySFGarden": "tex005.png",
+              "Cup1_Mat": "tex025.png",
+              "WornWood": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Book_Pages_1_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "Laptop_Touchpad_Mat": "518ddc39-55c2-4b18-8bf6-e9c4f0806760.png",
+              "HousePlant_Misc2_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "Carpet8": "tex056.png",
+              "MediumWoodSmooth": "8776902b-74c1-4a54-94f2-320b4e89b5df.png",
+              "DarkWoodFloors": "tex005.png",
+              "HousePlant_Leaves4B_Mat": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "11717454-440d-4b32-85c3-bf0013c66c61.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "tex060.png",
+              "Alarm_Clock_Primary1_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "WallDrywallWhite": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex001.png",
+              "HousePlant_Pot_Primary2_Mat": "tex014.png",
+              "HousePlant_Leaves2A_Mat": "tex012.png",
+              "holodeck_task_chair_Carpet8": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "DarkWood2": "tex008.png",
+              "Alarm_Clock_Readout2_Mat": "tex012.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "flat copy 34.png",
+              "Alarm_Clock_Metal_Mat": "tex074.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.24065 -0.928235 1.66325",
+              "dir": "-0.522863 0.604483 -0.601011",
+              "diffuse": "0.354403 0.373032 0.459743",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.44068 1.66844 1.79923",
+              "dir": "-0.030097 0.000242793 -0.999547",
+              "diffuse": "0.9931 0.865552 0.915122",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.69386 4.35982 1.67268",
+              "dir": "-0.0285049 -0.040612 -0.998768",
+              "diffuse": "0.80848 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.26514 1.69241 2.24591",
+              "dir": "0.0910027 0.0568694 -0.994226",
+              "diffuse": "1 0.877485 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.71103 4.64609 2.07373",
+              "dir": "-0.191587 0.0851594 -0.977774",
+              "diffuse": "1 0.937961 0.922427",
+              "castshadow": "true"
+            },
+            {
+              "pos": "2.4012 0.371363 2.14286",
+              "dir": "0.059119 -0.0817917 -0.994894",
+              "diffuse": "0.523872 0.438501 0.448642",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 14,
+      "success": true,
+      "genuine": true,
+      "steps": 353,
+      "seconds": 72.4,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.28,
+          "frac_partial": 0.006
+        }
+      },
+      "jitter_seed": 13,
+      "initial_state": {
+        "sha256": "507ee6bace9126d7b1e0dc6b95c3014d4b146c92ef05f172a7184681fb10e03e",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 13,
+        "appearance_seed": 13,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "tex074.png",
+              "convergence": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "MediumWoodSmooth": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Alarm_Clock_Readout2_Mat": "tex072.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex010.png",
+              "HousePlant_Misc2_Mat": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "WornWood": "tex100.png",
+              "Book_Cover_Mat": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "holodeck117_desk_lamp_arstid_texture": "flat copy 16.png",
+              "HousePlant_Pot_Primary2_Mat": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "WallDrywallWhite": "flat copy 6.png",
+              "HammeredMetal_AlbedoTransparency": "tex082.png",
+              "Carpet8": "tex008.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "Alarm_Clock_Primary1_Mat": "flat copy 34.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "flat copy 2.png",
+              "Book_Text_Mat": "tex001.png",
+              "Alarm_Clock_Metal_Mat": "tex070.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "tex011.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex011.png",
+              "HousePlant_Leaves2A_Mat": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "HousePlant_Pot_Primary1_Mat": "tex082.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "02b897ed-2381-403a-aef1-095096993039.png",
+              "DarkWood2": "tex081.png",
+              "holodeck117_bin_decal": "plain copy 11.png",
+              "Cup1_Mat": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex011.png",
+              "DarkWoodFloors": "tex001.png",
+              "SkySFGarden": "tex054.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.859438 -0.70031 1.50098",
+              "dir": "-0.563384 0.525057 -0.637897",
+              "diffuse": "0.47478 0.41926 0.51166",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.26548 1.32917 1.80946",
+              "dir": "0.0243581 0.0358299 -0.999061",
+              "diffuse": "0.5654 0.508478 0.546838",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.45531 4.63339 2.00172",
+              "dir": "-0.0394487 0.0985831 -0.994347",
+              "diffuse": "0.96913 0.809361 0.877645",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.49263 1.433 1.93648",
+              "dir": "0.106423 0.191201 -0.975764",
+              "diffuse": "0.914038 0.95483 0.940229",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.47474 4.44413 1.75646",
+              "dir": "0.275303 0.0523305 -0.959932",
+              "diffuse": "0.753989 0.630819 0.739369",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 15,
+      "success": true,
+      "genuine": true,
+      "steps": 364,
+      "seconds": 72.5,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.327,
+          "frac_partial": 0.011
+        }
+      },
+      "jitter_seed": 14,
+      "initial_state": {
+        "sha256": "0b5bab0f76743b0d1042f23a5868300f00078dab97d83a2b654f814119a56e29",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 14,
+        "appearance_seed": 14,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Book_Text_Mat": "tex025.png",
+              "Carpet8": "flat copy 9.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "tex100.png",
+              "HousePlant_Misc2_Mat": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "HousePlant_Leaves2A_Mat": "tex081.png",
+              "Alarm_Clock_Readout2_Mat": "tex056.png",
+              "HousePlant_Leaves4B_Mat": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex012.png",
+              "Book_Cover_Mat": "tex014.png",
+              "MediumWoodSmooth": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "LivingRoomFireplacebrickTexWHITE": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "Laptop_Detail_Mat": "0af727bd-14b4-4f7d-9fee-19f7f001ad34.png",
+              "Alarm_Clock_Metal_Mat": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex012.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "flat copy 6.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "plain copy 25.png",
+              "SkySFGarden": "tex081.png",
+              "HammeredMetal_AlbedoTransparency": "tex081.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "7f638e9b-10e8-448c-a2f9-a75ae414dcfa.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex056.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "tex054.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "plain copy 9.png",
+              "DarkWoodFloors": "tex014.png",
+              "holodeck117_bin_decal": "tex005.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "plain copy 20.png",
+              "convergence": "flat copy 6.png",
+              "HousePlant_Pot_Primary2_Mat": "tex011.png",
+              "WallDrywallWhite": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "Alarm_Clock_Primary1_Mat": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.10288 -1.02011 1.56362",
+              "dir": "-0.568884 0.572445 -0.590489",
+              "diffuse": "0.687447 0.615389 0.467381",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.65289 1.64022 1.99996",
+              "dir": "-0.0838651 -0.13196 -0.987701",
+              "diffuse": "0.937993 0.802909 0.998465",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.18709 4.65217 2.04894",
+              "dir": "0.254242 -0.00709947 -0.967115",
+              "diffuse": "0.819563 0.983654 0.722263",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.64608 1.33028 1.88955",
+              "dir": "-0.0335043 -0.000403464 -0.999438",
+              "diffuse": "0.808969 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.66199 4.57414 2.12871",
+              "dir": "-0.0181365 -0.0307523 -0.999362",
+              "diffuse": "0.621387 0.507484 0.641096",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.783572 -0.958101 1.9459",
+              "dir": "-0.0653448 0.00674573 -0.99784",
+              "diffuse": "0.377312 0.329855 0.249354",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 16,
+      "success": true,
+      "genuine": true,
+      "steps": 372,
+      "seconds": 58.0,
+      "grip": {
+        "left": {
+          "peak": 0.0,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.288,
+          "frac_partial": 0.005
+        }
+      },
+      "jitter_seed": 15,
+      "initial_state": {
+        "sha256": "962e2e2c16b23e333e8de34f35d6e6c63e69316756efdccdf66a138fe5e1ad24",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 15,
+        "appearance_seed": 15,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "convergence": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "flat copy 6.png",
+              "WornWood": "tex014.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Laptop_Touchpad_Mat": "flat copy 2.png",
+              "Book_Pages_1_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Carpet8": "tex100.png",
+              "holodeck117_desk_lamp_arstid_texture": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Cup1_Mat": "tex005.png",
+              "HousePlant_Leaves4B_Mat": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "tex025.png",
+              "HousePlant_Pot_Primary1_Mat": "tex060.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "1563c9ee-30ab-44cc-b21f-fab5ad8df99d.png",
+              "DarkWoodSmooth2": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "Alarm_Clock_Metal_Mat": "tex070.png",
+              "holodeck_task_chair_Carpet8": "tex012.png",
+              "DarkWoodFloors": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png",
+              "Book_Text_Mat": "tex010.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "MediumWoodSmooth": "flat copy 16.png",
+              "SkySFGarden": "tex100.png",
+              "Laptop_Detail_Mat": "flat copy 42.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "tex056.png",
+              "Alarm_Clock_Primary1_Mat": "plain copy 35.png",
+              "Alarm_Clock_Readout2_Mat": "tex008.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "tex010.png",
+              "HousePlant_Pot_Primary2_Mat": "flat copy 4.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "HammeredMetal_AlbedoTransparency": "f9d057b1-5843-4b68-a58b-9fe87291a72f.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex001.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.993166 -0.978594 1.2371",
+              "dir": "-0.690456 0.429315 -0.582203",
+              "diffuse": "0.453239 0.494771 0.650684",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.62247 1.69072 1.73814",
+              "dir": "0.0158805 -0.0345558 -0.999277",
+              "diffuse": "0.878611 0.870861 0.982088",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.40134 4.7149 2.25027",
+              "dir": "0.00231079 0.0393143 -0.999224",
+              "diffuse": "0.845831 0.846702 0.871324",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.37711 1.79131 1.77683",
+              "dir": "0.0863792 0.122604 -0.988689",
+              "diffuse": "0.87358 0.977889 0.951119",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.44392 4.4732 2.15892",
+              "dir": "0.103595 -0.0161124 -0.994489",
+              "diffuse": "0.932446 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.647779 0.0088814 1.81591",
+              "dir": "-0.0961075 0.0744834 -0.99258",
+              "diffuse": "0.401108 0.444535 0.427617",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 17,
+      "success": true,
+      "genuine": true,
+      "steps": 343,
+      "seconds": 68.9,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.002,
+          "frac_over_half": 0.289,
+          "frac_partial": 0.015
+        }
+      },
+      "jitter_seed": 16,
+      "initial_state": {
+        "sha256": "f8e6f01928e23fb7ff7b13450f1428cb75bc6b86f3a87a7b898ad2e01b7bf00b",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 16,
+        "appearance_seed": 16,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "flat copy 26.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "tex011.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "tex081.png",
+              "DarkWoodFloors": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "Cup1_Mat": "tex014.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex012.png",
+              "Alarm_Clock_Readout2_Mat": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "HousePlant_Leaves4B_Mat": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png",
+              "LivingRoomFireplacebrickTexWHITE": "tex010.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "3e81b87f-10ee-4f74-8ba8-1b724df383fb.png",
+              "SkySFGarden": "tex074.png",
+              "HousePlant_Pot_Primary1_Mat": "tex008.png",
+              "Laptop_Touchpad_Mat": "plain copy 9.png",
+              "Book_Pages_1_Mat": "flat copy 6.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex010.png",
+              "convergence": "tex060.png",
+              "HousePlant_Pot_Primary2_Mat": "tex071.png",
+              "Alarm_Clock_Primary1_Mat": "tex072.png",
+              "holodeck117_bin_decal": "f9d057b1-5843-4b68-a58b-9fe87291a72f.png",
+              "holodeck117_desk_lamp_arstid_texture": "tex025.png",
+              "DarkWood2": "tex010.png",
+              "Laptop_Detail_Mat": "tex100.png",
+              "Book_Text_Mat": "e4a28073-2252-4603-8c4b-75527a8c5ae9.png",
+              "MediumWoodSmooth": "tex081.png",
+              "holodeck_task_chair_Carpet8": "tex056.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex001.png",
+              "HousePlant_Misc2_Mat": "tex001.png",
+              "WallDrywallWhite": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "Carpet8": "tex008.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "flat copy 42.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "18338c06-57fc-4882-ad44-b5f3b3846806.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.0113 -0.823968 1.41764",
+              "dir": "-0.669797 0.516023 -0.533941",
+              "diffuse": "0.479119 0.334672 0.275108",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.7137 1.45464 1.77881",
+              "dir": "-0.0136132 -0.191161 -0.981464",
+              "diffuse": "0.855397 0.821764 0.801194",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.32779 4.59327 1.84913",
+              "dir": "-0.185825 -0.0679724 -0.980229",
+              "diffuse": "0.581629 0.493554 0.602729",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.75354 1.51582 1.89868",
+              "dir": "0.00892763 0.0206739 -0.999746",
+              "diffuse": "0.618054 0.504614 0.492557",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.38423 4.48701 2.20442",
+              "dir": "-0.118204 -0.0231443 -0.99272",
+              "diffuse": "0.678431 0.646865 0.797713",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.28985 -0.0966646 2.91568",
+              "dir": "0.133793 0.0764326 -0.988057",
+              "diffuse": "0.474181 0.394181 0.540704",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 18,
+      "success": true,
+      "genuine": true,
+      "steps": 365,
+      "seconds": 54.1,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.001,
+          "frac_over_half": 0.288,
+          "frac_partial": 0.011
+        }
+      },
+      "jitter_seed": 17,
+      "initial_state": {
+        "sha256": "9820a06510b1fcb5e3a655f2d8436451bd122bb4a3185b818f1dea892f085d25",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 17,
+        "appearance_seed": 17,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "tex001.png",
+              "WornWood": "plain copy 49.png",
+              "Book_Pages_1_Mat": "tex088.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "HousePlant_Leaves2A_Mat": "8a12dcf7-fc25-4341-9ea0-e583f1cc3d71.png",
+              "HammeredMetal_AlbedoTransparency": "plain copy 11.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "tex088.png",
+              "HousePlant_Misc2_Mat": "tex011.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex010.png",
+              "holodeck117_bin_decal": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "tex011.png",
+              "Alarm_Clock_Primary1_Mat": "tex081.png",
+              "convergence": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "plain copy 20.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "WallDrywallWhite": "8776902b-74c1-4a54-94f2-320b4e89b5df.png",
+              "MediumWoodSmooth": "tex001.png",
+              "Laptop_Detail_Mat": "tex074.png",
+              "DarkWoodFloors": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "tex082.png",
+              "LivingRoomFireplacebrickTexWHITE": "tex010.png",
+              "HousePlant_Pot_Primary1_Mat": "tex012.png",
+              "Laptop_Touchpad_Mat": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "SkySFGarden": "tex025.png",
+              "Book_Text_Mat": "flat copy 9.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "holodeck117_desk_lamp_arstid_texture": "tex011.png",
+              "HousePlant_Pot_Primary2_Mat": "tex060.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "Carpet8": "tex082.png",
+              "Book_Cover_Mat": "b6618923-8455-44c3-8ae6-b766f34267cc.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.723812 -1.15306 1.32938",
+              "dir": "-0.62363 0.564495 -0.540769",
+              "diffuse": "0.351922 0.468154 0.507755",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.46087 1.50957 1.97549",
+              "dir": "-0.205397 0.1509 -0.966975",
+              "diffuse": "1 0.807818 0.937462",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.22817 4.38264 1.82808",
+              "dir": "-0.193648 -0.0443232 -0.980069",
+              "diffuse": "0.547239 0.652267 0.671558",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.52222 1.75976 2.06963",
+              "dir": "-0.0523887 -0.0267721 -0.998268",
+              "diffuse": "1 0.722044 0.896513",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.74563 4.33088 2.13076",
+              "dir": "-0.046887 0.0466574 -0.99781",
+              "diffuse": "0.840895 1 1",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 19,
+      "success": true,
+      "genuine": true,
+      "steps": 333,
+      "seconds": 54.0,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.303,
+          "frac_partial": 0.006
+        }
+      },
+      "jitter_seed": 18,
+      "initial_state": {
+        "sha256": "9cd7af2a6018b5c3a52b539fcb40cc62b2f80a9aee84397310a03120a2e0fb60",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 18,
+        "appearance_seed": 18,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "229c536a8d6b445f8a21cf73f6c6dce9_albedo": "tex012.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "tex001.png",
+              "f33af1b399a24448880930fef312ef3f_albedo": "tex001.png",
+              "HousePlant_Pot_Primary1_Mat": "8776902b-74c1-4a54-94f2-320b4e89b5df.png",
+              "WallDrywallWhite": "tex025.png",
+              "holodeck117_bin_decal": "tex025.png",
+              "DarkWoodSmooth2": "plain copy.png",
+              "Laptop_Detail_Mat": "tex049.png",
+              "Cup1_Mat": "e563fd4b-656f-45f1-b803-df0d6dcb8bd3.png",
+              "Alarm_Clock_Metal_Mat": "e572f3d8-9ef2-4cd2-83c1-8acb766dbc4b.png",
+              "WornWood": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "HammeredMetal_AlbedoTransparency": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "SkySFGarden": "plain copy 40.png",
+              "convergence": "tex082.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "flat copy 9.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "tex010.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "tex025.png",
+              "Alarm_Clock_Readout2_Mat": "tex006.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "tex074.png",
+              "HousePlant_Misc2_Mat": "02b897ed-2381-403a-aef1-095096993039.png",
+              "TexturesCom_WoodFine0050_1_seamless_S_rich": "tex001.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "plain copy 49.png",
+              "HousePlant_Leaves4B_Mat": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "HousePlant_Leaves2A_Mat": "tex001.png",
+              "Alarm_Clock_Primary1_Mat": "tex056.png",
+              "MediumWoodSmooth": "tex074.png",
+              "holodeck_task_chair_Carpet8": "tex025.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "tex010.png",
+              "Book_Text_Mat": "tex060.png",
+              "Book_Pages_1_Mat": "tex049.png",
+              "Book_Cover_Mat": "tex060.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "0.790216 -0.824069 1.29478",
+              "dir": "-0.423644 0.462093 -0.7791",
+              "diffuse": "0.365306 0.306155 0.49663",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.34032 1.78615 1.8217",
+              "dir": "0.0044926 -0.0832321 -0.99652",
+              "diffuse": "0.539687 0.60592 0.60257",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.7063 4.32227 2.07884",
+              "dir": "0.15472 0.117668 -0.980926",
+              "diffuse": "0.840549 0.84406 0.817353",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.62995 1.45404 1.98123",
+              "dir": "-0.0111579 0.0304551 -0.999474",
+              "diffuse": "1 1 0.992012",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.63346 4.7635 2.1041",
+              "dir": "0.0170511 -0.0113424 -0.99979",
+              "diffuse": "1 0.814584 0.851905",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 20,
+      "success": false,
+      "genuine": false,
+      "steps": 865,
+      "seconds": 149.5,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.99,
+          "frac_over_half": 0.032,
+          "frac_partial": 0.008
+        }
+      },
+      "jitter_seed": 19,
+      "initial_state": {
+        "sha256": "33a811793405b58796b81494838e96bb8693f1c5967ea688221eaf4938ea186e",
+        "shapes": {
+          "qpos": [
+            107
+          ],
+          "qvel": [
+            100
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 19,
+        "appearance_seed": 19,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 31,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "WallDrywallWhite": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "holodeck_task_chair_Carpet8": "3e81b87f-10ee-4f74-8ba8-1b724df383fb.png",
+              "0056bf73a1474aaf9d60227776a3e167_albedo": "flat copy 6.png",
+              "733250257e9d44458ef4d0785e822ed0_albedo": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png",
+              "29c93078db3649ecb7f48efcdcc8b671_albedo": "tex014.png",
+              "DarkWoodSmooth2": "a2881fcf-1af3-46e9-87b0-c198fad703d1.png",
+              "27e4472ffcdb4b49b9feda691ded2704_albedo": "plain copy 12.png",
+              "Laptop_Touchpad_Mat": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "HousePlant_Misc2_Mat": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "596fd518055a49a28d56c193cd087470_albedo": "tex006.png",
+              "convergence": "tex025.png",
+              "holodeck_task_chair_HammeredMetal_AlbedoTransparency": "tex049.png",
+              "DarkWoodFloors": "tex082.png",
+              "Cup1_Mat": "tex070.png",
+              "HousePlant_Pot_Primary2_Mat": "plain copy 40.png",
+              "WornWood": "e4a28073-2252-4603-8c4b-75527a8c5ae9.png",
+              "holodeck117_desk_lamp_arstid_texture": "plain copy 40.png",
+              "Laptop_Detail_Mat": "1563c9ee-30ab-44cc-b21f-fab5ad8df99d.png",
+              "holodeck117_bin_decal": "tex071.png",
+              "Alarm_Clock_Metal_Mat": "tex056.png",
+              "c7f4c2c14fb34cb68eea80269aacf8b0_albedo": "tex001.png",
+              "HousePlant_Leaves2A_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "norman_rockwell_-_scouting_with_daniel_boone": "plain copy 26.png",
+              "1ae1abff2ff84d5198fc308648feb750_albedo": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "RoboTHOR_Side_Table_Fornbro_Wood_Mat": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Alarm_Clock_Primary1_Mat": "tex025.png",
+              "b183e6af5d324e03913a4ca835fb291d_albedo": "83c7c8bf-9277-4f59-88bd-1a4f428262ef.png",
+              "DarkWood2": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "ddf9b19ef12e455989cee7733c1fc115_albedo": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png",
+              "Toilet_Paper_Hanger_Primary5_Mat": "4e53b13b-317a-484c-9b8b-7417453e45ff.png",
+              "Carpet8": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png"
+            }
+          },
+          "materials_touched": 68,
+          "lights": [
+            {
+              "pos": "1.20792 -0.884346 1.2166",
+              "dir": "-0.655737 0.566862 -0.498674",
+              "diffuse": "0.450633 0.720943 0.590602",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.2724 1.36878 1.67371",
+              "dir": "0.158909 0.0951195 -0.982701",
+              "diffuse": "0.691573 0.769788 0.734195",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.1958 4.76499 1.93921",
+              "dir": "-0.0555899 -0.107695 -0.992629",
+              "diffuse": "1 0.978605 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "4.73991 1.64253 2.13927",
+              "dir": "-0.0765667 -0.058961 -0.99532",
+              "diffuse": "0.718863 0.672294 0.573171",
+              "castshadow": "false"
+            },
+            {
+              "pos": "4.531 4.69817 2.24527",
+              "dir": "0.0161729 0.0522392 -0.998504",
+              "diffuse": "0.799338 1 0.938012",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.607289 -2.42143 2.19684",
+              "dir": "-0.0288365 0.349436 -0.936516",
+              "diffuse": "0.414143 0.247738 0.334925",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    }
+  ]
+}

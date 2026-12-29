@@ -1,0 +1,920 @@
+{
+  "env": "HolodeckOpenJarAddSugarThenCloseJar",
+  "backend": "sonic",
+  "command_space": "motion_token",
+  "scene_id": 117,
+  "episodes": 20,
+  "success": 5,
+  "genuine": 5,
+  "errors": 0,
+  "reset_config": {
+    "fixed_scene": true,
+    "scene_seed": 0,
+    "env_seed": 0,
+    "robot_radius": 0.05,
+    "object_radius": 0.02,
+    "jitter_seed": 0
+  },
+  "results": [
+    {
+      "episode": 1,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 394.3,
+      "grip": {
+        "left": {
+          "peak": 1.005,
+          "frac_over_half": 0.066,
+          "frac_partial": 0.01
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.83,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 0,
+      "initial_state": {
+        "sha256": "8e0b3e053fc416509d892210e0dfb0e4f15859123c91604e5c5aa7dda9583d12",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 313.9,
+      "grip": {
+        "left": {
+          "peak": 1.002,
+          "frac_over_half": 0.059,
+          "frac_partial": 0.013
+        },
+        "right": {
+          "peak": 1.007,
+          "frac_over_half": 0.492,
+          "frac_partial": 0.009
+        }
+      },
+      "jitter_seed": 1,
+      "initial_state": {
+        "sha256": "7ea3dd062d8719bafeedb14d09968d0e52bf625477c800bb1749d10d7d9034b2",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 292.4,
+      "grip": {
+        "left": {
+          "peak": 1.006,
+          "frac_over_half": 0.044,
+          "frac_partial": 0.013
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.801,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 2,
+      "initial_state": {
+        "sha256": "f3f7005f472072b9ea308abeea4914f78402890b6c6bddc34796ca5cfb5ccd4d",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 342.7,
+      "grip": {
+        "left": {
+          "peak": 1.003,
+          "frac_over_half": 0.057,
+          "frac_partial": 0.016
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.781,
+          "frac_partial": 0.004
+        }
+      },
+      "jitter_seed": 3,
+      "initial_state": {
+        "sha256": "9256b6c04c19cb1f5db4e658443829661f70f06274b5aebb832984bf26219e8f",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 320.9,
+      "grip": {
+        "left": {
+          "peak": 1.004,
+          "frac_over_half": 0.049,
+          "frac_partial": 0.01
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.498,
+          "frac_partial": 0.015
+        }
+      },
+      "jitter_seed": 4,
+      "initial_state": {
+        "sha256": "53afb5c35cba16f300507311e84823a1fd0012824dc6f89dc16a0cf116846891",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "success": true,
+      "genuine": true,
+      "steps": 1276,
+      "seconds": 147.6,
+      "grip": {
+        "left": {
+          "peak": 1.002,
+          "frac_over_half": 0.142,
+          "frac_partial": 0.03
+        },
+        "right": {
+          "peak": 1.007,
+          "frac_over_half": 0.674,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 5,
+      "initial_state": {
+        "sha256": "148ab00ea40c095c9465cf89278478d88ad7c850eb7cfcf521ca4d7e198455f5",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 253.5,
+      "grip": {
+        "left": {
+          "peak": 1.006,
+          "frac_over_half": 0.089,
+          "frac_partial": 0.023
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.823,
+          "frac_partial": 0.001
+        }
+      },
+      "jitter_seed": 6,
+      "initial_state": {
+        "sha256": "bd0f5cdcd9a7e15d81d8a93ba2df9e7c1d70f8273b2a5b8e029fb47c0d01b42c",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 307.4,
+      "grip": {
+        "left": {
+          "peak": 1.003,
+          "frac_over_half": 0.051,
+          "frac_partial": 0.011
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.815,
+          "frac_partial": 0.003
+        }
+      },
+      "jitter_seed": 7,
+      "initial_state": {
+        "sha256": "2dad5483e907a3deb172158b0ea17f6ae5c9ec9005664911e61776f19f65c8d0",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "success": true,
+      "genuine": true,
+      "steps": 1134,
+      "seconds": 137.4,
+      "grip": {
+        "left": {
+          "peak": 1.008,
+          "frac_over_half": 0.166,
+          "frac_partial": 0.046
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.671,
+          "frac_partial": 0.004
+        }
+      },
+      "jitter_seed": 8,
+      "initial_state": {
+        "sha256": "a7ca22dc1ae79edcdbf60345cef1683670cb60b17fc59d39dace12a42d5a25ba",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 10,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 291.9,
+      "grip": {
+        "left": {
+          "peak": 1.002,
+          "frac_over_half": 0.056,
+          "frac_partial": 0.012
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.812,
+          "frac_partial": 0.001
+        }
+      },
+      "jitter_seed": 9,
+      "initial_state": {
+        "sha256": "31267b91ce31136885cd9485eb01d859a0567283e86eca674ac0ed68cddf851c",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 11,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 339.4,
+      "grip": {
+        "left": {
+          "peak": 1.011,
+          "frac_over_half": 0.043,
+          "frac_partial": 0.011
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.704,
+          "frac_partial": 0.005
+        }
+      },
+      "jitter_seed": 10,
+      "initial_state": {
+        "sha256": "62b642c79d0c7c8eec0f0e38865e0daf7be84edcae7740f18b1e77073fda03fe",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 12,
+      "success": true,
+      "genuine": true,
+      "steps": 1208,
+      "seconds": 164.8,
+      "grip": {
+        "left": {
+          "peak": 1.006,
+          "frac_over_half": 0.113,
+          "frac_partial": 0.029
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.623,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 11,
+      "initial_state": {
+        "sha256": "5f6961ebd992a992fc630cde939004b7f44dbdb9ffe2df3ea09e0e00c5919afc",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 13,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 309.3,
+      "grip": {
+        "left": {
+          "peak": 1.003,
+          "frac_over_half": 0.057,
+          "frac_partial": 0.015
+        },
+        "right": {
+          "peak": 1.007,
+          "frac_over_half": 0.814,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 12,
+      "initial_state": {
+        "sha256": "1ff38cca635935e846b0f0177295b9f073f93ed3349ec02e7befbe9a31dc06c8",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 14,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 295.7,
+      "grip": {
+        "left": {
+          "peak": 1.006,
+          "frac_over_half": 0.068,
+          "frac_partial": 0.012
+        },
+        "right": {
+          "peak": 1.007,
+          "frac_over_half": 0.863,
+          "frac_partial": 0.001
+        }
+      },
+      "jitter_seed": 13,
+      "initial_state": {
+        "sha256": "2b62ae3971350f23682235e7c3e3d7dc685277d3ad37b6a109af74768eb0f0a4",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 15,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 307.3,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.007,
+          "frac_over_half": 0.207,
+          "frac_partial": 0.012
+        }
+      },
+      "jitter_seed": 14,
+      "initial_state": {
+        "sha256": "8771629f42ca9325f81890875279024ffba9de9ee82ebd0d1905bab533b54162",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 16,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 309.8,
+      "grip": {
+        "left": {
+          "peak": 1.001,
+          "frac_over_half": 0.066,
+          "frac_partial": 0.015
+        },
+        "right": {
+          "peak": 1.009,
+          "frac_over_half": 0.416,
+          "frac_partial": 0.015
+        }
+      },
+      "jitter_seed": 15,
+      "initial_state": {
+        "sha256": "63763c90c13d504791bbef6c82e597f24997340c01d4076670dea5a6f9eefb22",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 17,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 367.6,
+      "grip": {
+        "left": {
+          "peak": 1.008,
+          "frac_over_half": 0.055,
+          "frac_partial": 0.016
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.805,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 16,
+      "initial_state": {
+        "sha256": "3fb4b98b2430a7976113d39b502351c85f22aac36c4f4f14daf712c1d780b411",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 18,
+      "success": true,
+      "genuine": true,
+      "steps": 1232,
+      "seconds": 181.0,
+      "grip": {
+        "left": {
+          "peak": 1.006,
+          "frac_over_half": 0.113,
+          "frac_partial": 0.028
+        },
+        "right": {
+          "peak": 1.007,
+          "frac_over_half": 0.732,
+          "frac_partial": 0.003
+        }
+      },
+      "jitter_seed": 17,
+      "initial_state": {
+        "sha256": "c3a81eefcf547da73712365f6f942735b4fb66c4330db77067129db80783cf8c",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 19,
+      "success": true,
+      "genuine": true,
+      "steps": 2429,
+      "seconds": 329.3,
+      "grip": {
+        "left": {
+          "peak": 1.005,
+          "frac_over_half": 0.056,
+          "frac_partial": 0.016
+        },
+        "right": {
+          "peak": 1.007,
+          "frac_over_half": 0.632,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 18,
+      "initial_state": {
+        "sha256": "1b68a00709db75141b3b07a76b3e27abd0699a2807d937bc99aaba0f2c3cd0e5",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "episode": 20,
+      "success": false,
+      "genuine": false,
+      "steps": 2526,
+      "seconds": 278.4,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.065,
+          "frac_partial": 0.006
+        }
+      },
+      "jitter_seed": 19,
+      "initial_state": {
+        "sha256": "97afb64e67fe231fe19862555ae3f3def0eeecaabccac9327c57eb4431cfd877",
+        "shapes": {
+          "qpos": [
+            128
+          ],
+          "qvel": [
+            118
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

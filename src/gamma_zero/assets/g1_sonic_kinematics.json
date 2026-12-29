@@ -1,0 +1,510 @@
+{
+  "joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint"
+  ],
+  "bodies": [
+    {
+      "name": "pelvis",
+      "parent": -1,
+      "joint_index": -1,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "quat_wxyz": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "waist_yaw_link",
+      "parent": 0,
+      "joint_index": 12,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "waist_roll_link",
+      "parent": 1,
+      "joint_index": 13,
+      "pos": [
+        -0.0039635,
+        0.0,
+        0.035
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "torso_link",
+      "parent": 2,
+      "joint_index": 14,
+      "pos": [
+        0.0,
+        0.0,
+        0.019
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "left_shoulder_pitch_link",
+      "parent": 3,
+      "joint_index": 15,
+      "pos": [
+        0.0039563,
+        0.10022,
+        0.23778
+      ],
+      "quat_wxyz": [
+        0.9902640743722195,
+        0.13920148374281427,
+        1.3872204401988457e-05,
+        -9.868683842420437e-05
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "left_shoulder_roll_link",
+      "parent": 4,
+      "joint_index": 16,
+      "pos": [
+        0.0,
+        0.038,
+        -0.013831
+      ],
+      "quat_wxyz": [
+        0.9902682552548409,
+        -0.1391717738427347,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "left_shoulder_yaw_link",
+      "parent": 5,
+      "joint_index": 17,
+      "pos": [
+        0.0,
+        0.00624,
+        -0.1032
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "left_elbow_link",
+      "parent": 6,
+      "joint_index": 18,
+      "pos": [
+        0.015783,
+        0.0,
+        -0.080518
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "left_wrist_roll_link",
+      "parent": 7,
+      "joint_index": 19,
+      "pos": [
+        0.1,
+        0.00188791,
+        -0.01
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "left_wrist_pitch_link",
+      "parent": 8,
+      "joint_index": 20,
+      "pos": [
+        0.038,
+        0.0,
+        0.0
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "left_wrist_yaw_link",
+      "parent": 9,
+      "joint_index": 21,
+      "pos": [
+        0.046,
+        0.0,
+        0.0
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "right_shoulder_pitch_link",
+      "parent": 3,
+      "joint_index": 22,
+      "pos": [
+        0.0039563,
+        -0.10021,
+        0.23778
+      ],
+      "quat_wxyz": [
+        0.9902640743722195,
+        -0.13920148374281427,
+        1.3872204401988457e-05,
+        9.868683842420437e-05
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "right_shoulder_roll_link",
+      "parent": 11,
+      "joint_index": 23,
+      "pos": [
+        0.0,
+        -0.038,
+        -0.013831
+      ],
+      "quat_wxyz": [
+        0.9902682552548409,
+        0.1391717738427347,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "right_shoulder_yaw_link",
+      "parent": 12,
+      "joint_index": 24,
+      "pos": [
+        0.0,
+        -0.00624,
+        -0.1032
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "right_elbow_link",
+      "parent": 13,
+      "joint_index": 25,
+      "pos": [
+        0.015783,
+        0.0,
+        -0.080518
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "right_wrist_roll_link",
+      "parent": 14,
+      "joint_index": 26,
+      "pos": [
+        0.1,
+        -0.00188791,
+        -0.01
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "right_wrist_pitch_link",
+      "parent": 15,
+      "joint_index": 27,
+      "pos": [
+        0.038,
+        0.0,
+        0.0
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "right_wrist_yaw_link",
+      "parent": 16,
+      "joint_index": 28,
+      "pos": [
+        0.046,
+        0.0,
+        0.0
+      ],
+      "quat_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "wrists": [
+    10,
+    17
+  ],
+  "source_urdf_sha256": "3dcb9c361753f464fa1f0238cdf800af842909628fd153733075607881c12d62",
+  "root_frame": "pelvis",
+  "source": "SONIC collector g1_29dof_with_hand.urdf"
+}

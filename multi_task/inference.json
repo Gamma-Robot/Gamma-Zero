@@ -1,0 +1,68 @@
+{
+  "mode": "multi_task",
+  "tasks": {
+    "HOI_football": {
+      "checkpoint": "checkpoints/shared/model.safetensors",
+      "sha256": "ec41869f51514cdf65abe576b3ab0a95596574db3563f0e51b118e94b2fb4715",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HOI_double_desk": {
+      "checkpoint": "checkpoints/shared/model.safetensors",
+      "sha256": "ec41869f51514cdf65abe576b3ab0a95596574db3563f0e51b118e94b2fb4715",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HOI_pp_box": {
+      "checkpoint": "checkpoints/shared/model.safetensors",
+      "sha256": "ec41869f51514cdf65abe576b3ab0a95596574db3563f0e51b118e94b2fb4715",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_open_door": {
+      "checkpoint": "checkpoints/shared/model.safetensors",
+      "sha256": "ec41869f51514cdf65abe576b3ab0a95596574db3563f0e51b118e94b2fb4715",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_sit_sofa": {
+      "checkpoint": "checkpoints/shared/model.safetensors",
+      "sha256": "ec41869f51514cdf65abe576b3ab0a95596574db3563f0e51b118e94b2fb4715",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_boxing": {
+      "checkpoint": "checkpoints/shared/model.safetensors",
+      "sha256": "ec41869f51514cdf65abe576b3ab0a95596574db3563f0e51b118e94b2fb4715",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_vision_navi": {
+      "checkpoint": "checkpoints/shared/model.safetensors",
+      "sha256": "ec41869f51514cdf65abe576b3ab0a95596574db3563f0e51b118e94b2fb4715",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "mode": "single_task",
+  "tasks": {
+    "HOI_football": {
+      "checkpoint": "checkpoints/HOI_football/model.safetensors",
+      "sha256": "34051b7abc290863c77b518648e2cb19b7329886c1418e9b68aaea63955bd00e",
+      "bytes": 13065684232,
+      "denoise_steps": 8,
+      "execute_steps": 20,
+      "temperature": 0.9,
+      "horizon": 48
+    },
+    "HOI_double_desk": {
+      "checkpoint": "checkpoints/HOI_double_desk/model.safetensors",
+      "sha256": "7b596a0c042296608c7a0626db052069bd8c8089daaeb6b23bdd316c1fca82f2",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HOI_pp_box": {
+      "checkpoint": "checkpoints/HOI_pp_box/model.safetensors",
+      "sha256": "1b0bfc99810b23b59187cceaaa63c190de46749016df0c07a6c694a5f135924e",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_open_door": {
+      "checkpoint": "checkpoints/HSI_open_door/model.safetensors",
+      "sha256": "d5f9dc1d2e20fca41c8b7364bd96ae81c8d30209250e4f9c727af6cf86acbfda",
+      "bytes": 13065684232,
+      "denoise_steps": 10,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_sit_sofa": {
+      "checkpoint": "checkpoints/HSI_sit_sofa/model.safetensors",
+      "sha256": "bce6e22a546c997edd4a87e0450e64b9eab4d2fc7ae3c4b2475eb6e43442a853",
+      "bytes": 13065684232,
+      "denoise_steps": 8,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_boxing": {
+      "checkpoint": "checkpoints/HSI_boxing/model.safetensors",
+      "sha256": "5db70da242e743b21c67ae80fd883162a1549176cd04f0ec593b8efde13ff510",
+      "bytes": 13065684232,
+      "denoise_steps": 15,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    },
+    "HSI_vision_navi": {
+      "checkpoint": "checkpoints/HSI_vision_navi/model.safetensors",
+      "sha256": "6304cf6c3bb9cc22dd9712fd0df68920bd3ffe12db05c9c6c2c5c2da542ddf79",
+      "bytes": 13065684232,
+      "denoise_steps": 8,
+      "execute_steps": 20,
+      "temperature": 1.0,
+      "horizon": 48
+    }
+  }
+}

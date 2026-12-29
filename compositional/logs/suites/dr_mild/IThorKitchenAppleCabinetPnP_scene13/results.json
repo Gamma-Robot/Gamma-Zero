@@ -1,0 +1,2389 @@
+{
+  "env": "IThorKitchenAppleCabinetPnP",
+  "backend": "sonic",
+  "command_space": "motion_token",
+  "scene_id": 13,
+  "episodes": 20,
+  "success": 18,
+  "genuine": 18,
+  "errors": 0,
+  "reset_config": {
+    "fixed_scene": true,
+    "scene_seed": 0,
+    "env_seed": 0,
+    "robot_radius": 0.05,
+    "object_radius": 0.02,
+    "jitter_seed": 0
+  },
+  "randomize": {
+    "seed": 0,
+    "textures": 0.5,
+    "texture_split": "test",
+    "lights": 0.15,
+    "light_geom": 1.0
+  },
+  "results": [
+    {
+      "episode": 1,
+      "success": true,
+      "genuine": true,
+      "steps": 461,
+      "seconds": 83.7,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.004,
+          "frac_over_half": 0.243,
+          "frac_partial": 0.004
+        }
+      },
+      "jitter_seed": 0,
+      "initial_state": {
+        "sha256": "244ccaf1709e38523909512c5e212512bb9f7511eb06eb68e46e74afb43b794a",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 0,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Toaster_Metal_Mat": "tex001.png",
+              "Apple1_Mat5": "18338c06-57fc-4882-ad44-b5f3b3846806.png",
+              "PinkConcrete_Smooth": "tex014.png",
+              "Drywall3": "4e53b13b-317a-484c-9b8b-7417453e45ff.png",
+              "Coffee_Machine_Decal_Mat": "tex008.png",
+              "Coffee_Machine_Metal_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Potato2_Mat3": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "marbleBase1": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Toaster_Primary1_Mat": "tex012.png",
+              "Pot_Detail_Mat": "tex088.png",
+              "Copper_AlbedoTransparency": "tex100.png",
+              "Fridge_Secondary5_Mat": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "Microwave_Window1_Off_Mat": "tex081.png",
+              "bathroomTilesTan": "tex011.png",
+              "Plate_Mat5": "tex049.png",
+              "HammeredMetal_Dark": "tex060.png",
+              "Microwave_Primary2_Mat": "tex008.png",
+              "SpongeGreenYellow": "plain copy 27.png",
+              "Paper_Towel_Mat": "tex054.png",
+              "BrushedAluminum_AlbedoTransparency": "tex060.png",
+              "HammeredMetal_AlbedoTransparency": "tex014.png",
+              "LightWoodCounters2": "plain copy.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.26937 -1.02397 1.65464",
+              "dir": "-0.677037 0.484609 -0.553873",
+              "diffuse": "0.534007 0.478536 0.417699",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.46191 1.74889 3.19434",
+              "dir": "0.00584678 -0.0566511 -0.998377",
+              "diffuse": "0.651806 0.750996 0.761945",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.89378 5.40748 3.22382",
+              "dir": "-0.250114 0.136443 -0.958554",
+              "diffuse": "0.624905 0.566875 0.579031",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.948076 1.61019 2.77452",
+              "dir": "-0.0353046 -0.159275 -0.986603",
+              "diffuse": "0.707749 0.943163 0.92884",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.17585 5.44791 2.65941",
+              "dir": "-0.0240103 0.0122553 -0.999637",
+              "diffuse": "0.660147 0.61113 0.690276",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "success": true,
+      "genuine": true,
+      "steps": 1008,
+      "seconds": 193.6,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.154,
+          "frac_partial": 0.008
+        }
+      },
+      "jitter_seed": 1,
+      "initial_state": {
+        "sha256": "a909072678c4ceec47bcfa05cd5c43e0be80867e1f144bd8d5661a17d0ce52d9",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 1,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "LightWoodCounters2": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "transitional-upholstery-fabric": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Bread6_Mat1": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "Microwave_Metal_Mat": "flat copy 7.png",
+              "Cream_wood": "tex081.png",
+              "Plate_Mat5": "tex100.png",
+              "marbleBase2": "tex071.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "flat copy 4.png",
+              "Microwave_Decal_Mat": "tex074.png",
+              "Paper_Towel_Mat": "7f638e9b-10e8-448c-a2f9-a75ae414dcfa.png",
+              "Coffee_Machine_Decal_Mat": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "FloorPlan13": "tex025.png",
+              "Coffee_Machine_Primary2_Color_Mat": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "Fridge_Secondary5_Mat": "tex074.png",
+              "BrushedAluminum_AlbedoTransparency": "tex012.png",
+              "Microwave_Window1_Off_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "Pan_Detail_Mat": "tex072.png",
+              "Toaster_Metal_Mat": "tex060.png",
+              "Pot_Primary3_Mat": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "Labels": "7f638e9b-10e8-448c-a2f9-a75ae414dcfa.png",
+              "Fridge_Metal_Mat": "flat copy 7.png",
+              "Coffee_Machine_Secondary2_Color_Mat": "tex070.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.10408 -0.748547 1.6961",
+              "dir": "-0.546212 0.743353 -0.386107",
+              "diffuse": "0.503966 0.46152 0.540432",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.7756 1.82096 2.67273",
+              "dir": "0.0942989 -0.0153146 -0.995426",
+              "diffuse": "0.466131 0.569444 0.554813",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.4878 4.99644 2.87285",
+              "dir": "-0.0877069 -0.0931344 -0.991783",
+              "diffuse": "0.900266 0.791682 0.980825",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.0616 1.55045 3.07028",
+              "dir": "-0.0614343 0.032349 -0.997587",
+              "diffuse": "0.785997 1 0.967798",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.955335 5.09438 2.9613",
+              "dir": "0.0522359 0.0290612 -0.998212",
+              "diffuse": "0.849825 0.810264 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "3.08864 -1.77569 2.10824",
+              "dir": "-0.0535041 -0.220714 -0.97387",
+              "diffuse": "0.201469 0.300495 0.318369",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "success": true,
+      "genuine": true,
+      "steps": 652,
+      "seconds": 152.2,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.248,
+          "frac_partial": 0.014
+        }
+      },
+      "jitter_seed": 2,
+      "initial_state": {
+        "sha256": "358810526b805f2521e22b0b9ad5ea28012dd8b45b1be03ba12f8cc584aa7cea",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 2,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Microwave_Primary2_Mat": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png",
+              "bathroomTilesTan": "tex054.png",
+              "Pan_Detail_Mat": "tex006.png",
+              "Toaster_Decal_Mat": "tex001.png",
+              "marbleBase1": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "HammeredMetal_AlbedoTransparency": "tex081.png",
+              "Coffee_Machine_Metal_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "Drywall3": "tex011.png",
+              "Potato2_Mat3": "tex025.png",
+              "Copper_AlbedoTransparency": "tex081.png",
+              "SpongeGreenYellow": "02b897ed-2381-403a-aef1-095096993039.png",
+              "Plate_Mat5": "8a12dcf7-fc25-4341-9ea0-e583f1cc3d71.png",
+              "Toaster_Primary1_Mat": "tex054.png",
+              "BrownMarbleFake": "tex060.png",
+              "Fridge_Decal_Mat": "flat copy 6.png",
+              "FloorPlan13": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "Paper_Towel_Mat": "flat copy 5.png",
+              "transitional-upholstery-fabric": "tex070.png",
+              "Microwave_Metal_Mat": "tex070.png",
+              "marbleBase2": "tex081.png",
+              "Toaster_Metal_Mat": "tex005.png",
+              "Pot_Detail_Mat": "49de13f1-9488-4893-8398-48b0a5f27453.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.27886 -1.16402 1.61342",
+              "dir": "-0.576552 0.575891 -0.579602",
+              "diffuse": "0.485671 0.436331 0.379018",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.43186 1.3299 2.81308",
+              "dir": "-0.188606 0.183974 -0.964666",
+              "diffuse": "0.651001 0.66965 0.734835",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.63508 5.08034 2.66451",
+              "dir": "0.322196 -0.0363824 -0.945974",
+              "diffuse": "0.954788 0.849207 0.911179",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.35272 1.44813 2.8994",
+              "dir": "-0.319457 -0.0732724 -0.944764",
+              "diffuse": "0.522116 0.507816 0.660568",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.864378 4.92496 2.76054",
+              "dir": "0.245159 -0.134911 -0.96005",
+              "diffuse": "0.545016 0.670728 0.58922",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "success": true,
+      "genuine": true,
+      "steps": 882,
+      "seconds": 113.7,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.237,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 3,
+      "initial_state": {
+        "sha256": "7ea2bee93f312be8c4692bb54dd71b0ebfe7f8600f0d424dca54ab46e68a40dc",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 3,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Labels": "tex074.png",
+              "FloorPlan13": "tex056.png",
+              "Bread6_Mat1": "8549466d-50fe-4cb9-9001-e93532e7938c.png",
+              "Microwave_Decal_Mat": "tex006.png",
+              "Coffee_Machine_Metal_Mat": "bf277536-38a6-41cd-a278-bd68e25816fd.png",
+              "HammeredMetal_Dark": "de7f86d5-56c9-4331-a9aa-655687dc354b.png",
+              "SpongeGreenYellow": "tex006.png",
+              "WhiteCountertop1": "tex011.png",
+              "Pot_Detail_Mat": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "Drywall3": "tex100.png",
+              "Toaster_Decal_Mat": "02b897ed-2381-403a-aef1-095096993039.png",
+              "ConcreteBoards1": "tex056.png",
+              "Plate_Mat5": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "HammeredMetal_AlbedoTransparency": "02b897ed-2381-403a-aef1-095096993039.png",
+              "Pan_Detail_Mat": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "Coffee_Machine_Primary2_Color_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Coffee_Machine_Secondary2_Color_Mat": "tex070.png",
+              "Fridge_Metal_Mat": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "marbleBase1": "tex010.png",
+              "Coffee_Machine_Decal_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Microwave_Metal_Mat": "flat copy 4.png",
+              "PinkConcrete_Smooth": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "0.750937 -1.18388 1.32832",
+              "dir": "-0.594711 0.56962 -0.56732",
+              "diffuse": "0.508695 0.333094 0.435627",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.39292 1.90134 3.05999",
+              "dir": "-7.14296e-05 -0.00483982 -0.999988",
+              "diffuse": "0.848973 1 0.995014",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.49467 5.11027 2.98892",
+              "dir": "0.099203 -0.253908 -0.962128",
+              "diffuse": "0.984206 1 0.896396",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.32261 1.61931 2.71035",
+              "dir": "0.0174364 -0.0319072 -0.999339",
+              "diffuse": "0.941297 0.799049 0.825809",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.42974 5.20595 2.75824",
+              "dir": "0.0385746 -0.0626063 -0.997293",
+              "diffuse": "1 0.917705 1",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "success": true,
+      "genuine": true,
+      "steps": 665,
+      "seconds": 144.4,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.254,
+          "frac_partial": 0.012
+        }
+      },
+      "jitter_seed": 4,
+      "initial_state": {
+        "sha256": "7975ada0c3c85ca269dd47ac12e4ad3b887f972d6c2011a1d4b21ddf864ae180",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 4,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Coffee_Machine_Metal_Mat": "tex056.png",
+              "Fridge_Primary5_Mat": "tex071.png",
+              "HammeredMetal_AlbedoTransparency": "tex012.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "flat copy 4.png",
+              "Fridge_Decal_Mat": "tex005.png",
+              "PinkConcrete_Smooth": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Copper_AlbedoTransparency": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Plate_Mat5": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Microwave_Window1_Off_Mat": "1671701f-60d2-4c71-95cc-8bdbb9f57ff9.png",
+              "Potato2_Mat3": "plain copy 49.png",
+              "BrownMarbleFake": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "WhiteCountertop1": "tex006.png",
+              "Labels": "tex070.png",
+              "SpongeGreenYellow": "tex005.png",
+              "LightWoodCounters2": "tex001.png",
+              "Toaster_Decal_Mat": "tex070.png",
+              "Drywall3": "tex081.png",
+              "Paper_Towel_Mat": "tex014.png",
+              "Fridge_Metal_Mat": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "transitional-upholstery-fabric": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "Microwave_Decal_Mat": "tex005.png",
+              "Pot_Detail_Mat": "tex008.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "0.742851 -0.879948 1.51604",
+              "dir": "-0.578092 0.574686 -0.579263",
+              "diffuse": "0.524508 0.430271 0.628816",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.60301 1.52349 3.01555",
+              "dir": "-0.0542852 -0.0707005 -0.996019",
+              "diffuse": "1 1 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.85946 5.11928 2.92371",
+              "dir": "0.17042 -0.049305 -0.984137",
+              "diffuse": "0.87833 0.9786 0.94205",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.08302 1.88313 2.98842",
+              "dir": "8.74816e-05 -0.000166232 -1",
+              "diffuse": "0.857611 0.716517 0.816921",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.988328 5.19568 2.86291",
+              "dir": "0.0170581 0.0819479 -0.996491",
+              "diffuse": "0.792506 0.648082 0.674664",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "success": true,
+      "genuine": true,
+      "steps": 507,
+      "seconds": 91.4,
+      "grip": {
+        "left": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.243,
+          "frac_partial": 0.006
+        }
+      },
+      "jitter_seed": 5,
+      "initial_state": {
+        "sha256": "21536a59e8a032930729969b01a17df0a1f13c98d850fefaf817f3412f777aa6",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 5,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Coffee_Machine_Decal_Mat": "3e81b87f-10ee-4f74-8ba8-1b724df383fb.png",
+              "FloorPlan13": "tex006.png",
+              "Coffee_Machine_Primary2_Color_Mat": "tex001.png",
+              "Toaster_Primary1_Mat": "tex054.png",
+              "Fridge_Secondary5_Mat": "flat copy 13.png",
+              "Plate_Mat5": "tex010.png",
+              "Toaster_Decal_Mat": "tex025.png",
+              "PinkConcrete_Smooth": "flat copy 9.png",
+              "transitional-upholstery-fabric": "plain copy 9.png",
+              "Bread6_Mat1": "e572f3d8-9ef2-4cd2-83c1-8acb766dbc4b.png",
+              "Copper_AlbedoTransparency": "tex081.png",
+              "HammeredMetal_AlbedoTransparency": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "Microwave_Decal_Mat": "tex008.png",
+              "Fridge_Decal_Mat": "tex005.png",
+              "Drywall3": "plain copy.png",
+              "BrushedAluminum_AlbedoTransparency": "b6618923-8455-44c3-8ae6-b766f34267cc.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "518ddc39-55c2-4b18-8bf6-e9c4f0806760.png",
+              "BrownMarbleFake": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "LightWoodCounters3": "tex070.png",
+              "Fridge_Metal_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "Microwave_Window1_Off_Mat": "11717454-440d-4b32-85c3-bf0013c66c61.png",
+              "ConcreteBoards1": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.29501 -0.865794 1.68531",
+              "dir": "-0.55774 0.466947 -0.686211",
+              "diffuse": "0.534162 0.456398 0.49694",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.57065 1.60989 3.21021",
+              "dir": "-0.044051 0.01509 -0.998915",
+              "diffuse": "0.872507 0.728767 0.679633",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.52374 5.45028 3.18931",
+              "dir": "-0.0145358 0.0539159 -0.99844",
+              "diffuse": "0.600402 0.621463 0.741458",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.34714 1.56526 2.67918",
+              "dir": "0.182945 -0.128249 -0.974722",
+              "diffuse": "0.709696 1 0.732892",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.28662 5.18437 2.96702",
+              "dir": "0.0109417 -0.015131 -0.999826",
+              "diffuse": "0.588344 0.711469 0.624279",
+              "castshadow": "false"
+            },
+            {
+              "pos": "2.75251 -1.75101 2.33655",
+              "dir": "0.0113987 -0.156107 -0.987674",
+              "diffuse": "0.521245 0.505891 0.3422",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "success": true,
+      "genuine": true,
+      "steps": 404,
+      "seconds": 70.5,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.233,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 6,
+      "initial_state": {
+        "sha256": "2a17ebaf759968d5e51f2359a3080d6080d8906ab5ebfb4b97a29b4c5d7ed153",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 6,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "LightWoodCounters2": "flat copy 9.png",
+              "Toaster_Primary1_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Fridge_Decal_Mat": "tex054.png",
+              "HammeredMetal_AlbedoTransparency": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "FloorPlan13": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Microwave_Primary2_Mat": "plain copy 49.png",
+              "Potato2_Mat3": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Labels": "tex014.png",
+              "Plate_Mat5": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "Paper_Towel_Mat": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "Bread6_Mat1": "flat copy 6.png",
+              "Microwave_Window1_Off_Mat": "02b897ed-2381-403a-aef1-095096993039.png",
+              "Drywall3": "plain copy 9.png",
+              "Toaster_Decal_Mat": "tex072.png",
+              "Fridge_Metal_Mat": "tex006.png",
+              "bathroomTilesTan": "tex060.png",
+              "Coffee_Machine_Metal_Mat": "tex072.png",
+              "BrownMarbleFake": "flat copy 9.png",
+              "Microwave_Metal_Mat": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "SpongeGreenYellow": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "Copper_AlbedoTransparency": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "Apple1_Mat5": "tex070.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.01579 -1.18085 1.54369",
+              "dir": "-0.614605 0.592868 -0.520354",
+              "diffuse": "0.585904 0.462418 0.4867",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.40162 1.35776 3.0697",
+              "dir": "0.0715414 -0.310913 -0.947742",
+              "diffuse": "0.965278 0.751584 0.941986",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.32843 5.4815 2.79289",
+              "dir": "-0.204454 0.114961 -0.972102",
+              "diffuse": "0.817782 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.951656 1.44204 3.20735",
+              "dir": "-0.0977219 0.0706428 -0.992703",
+              "diffuse": "0.952054 0.842569 0.702912",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.978407 5.06049 3.05108",
+              "dir": "-0.159675 -0.0570209 -0.985521",
+              "diffuse": "0.759435 0.79263 0.985791",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.484318 -0.831868 2.96061",
+              "dir": "0.0390958 -0.0176625 -0.999079",
+              "diffuse": "0.219431 0.548389 0.369916",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "success": true,
+      "genuine": true,
+      "steps": 554,
+      "seconds": 90.2,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.004,
+          "frac_over_half": 0.227,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 7,
+      "initial_state": {
+        "sha256": "bee195679b4c85b23ffe9cecea8f3834fd41e72acee9a0353ab63ac4d4708c10",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 7,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Microwave_Decal_Mat": "tex012.png",
+              "Pot_Primary3_Mat": "plain copy 49.png",
+              "Plate_Mat5": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Fridge_Secondary5_Mat": "flat copy 7.png",
+              "Pan_Detail_Mat": "de7f86d5-56c9-4331-a9aa-655687dc354b.png",
+              "HammeredMetal_Dark": "tex074.png",
+              "Coffee_Machine_Primary2_Color_Mat": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png",
+              "Drywall3": "tex008.png",
+              "bathroomTilesTan": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "BrushedAluminum_AlbedoTransparency": "tex072.png",
+              "marbleBase2": "tex100.png",
+              "Paper_Towel_Mat": "plain copy 11.png",
+              "HammeredMetal_AlbedoTransparency": "tex012.png",
+              "Coffee_Machine_Decal_Mat": "plain copy 20.png",
+              "FloorPlan13": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "Apple1_Mat5": "tex074.png",
+              "Fridge_Decal_Mat": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "Copper_AlbedoTransparency": "39be4639-f28b-4bfa-8c1e-4b37e40395be.png",
+              "SpongeGreenYellow": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Bread6_Mat1": "tex011.png",
+              "Potato2_Mat3": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "Toaster_Decal_Mat": "tex088.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.04183 -1.21272 1.31548",
+              "dir": "-0.773328 0.475521 -0.419338",
+              "diffuse": "0.433421 0.592758 0.436037",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.51766 1.66402 2.86087",
+              "dir": "0.141139 -0.170194 -0.975251",
+              "diffuse": "0.823859 0.705031 0.973451",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.62196 5.21788 2.8284",
+              "dir": "-0.210527 -0.0952383 -0.972938",
+              "diffuse": "0.887944 0.999867 0.931049",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.36776 1.90249 3.02976",
+              "dir": "0.132775 0.0213283 -0.990917",
+              "diffuse": "0.634222 0.720439 0.599478",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.08733 5.29951 2.84835",
+              "dir": "0.00940827 0.0400342 -0.999154",
+              "diffuse": "0.720163 0.670169 0.862853",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "success": true,
+      "genuine": true,
+      "steps": 457,
+      "seconds": 74.5,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.004,
+          "frac_over_half": 0.239,
+          "frac_partial": 0.004
+        }
+      },
+      "jitter_seed": 8,
+      "initial_state": {
+        "sha256": "e21c39147408b701e0c339932d21e83c42137a4c874c58f2f88d8e1e033848de",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 8,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Bread6_Mat1": "tex010.png",
+              "Toaster_Metal_Mat": "plain copy 12.png",
+              "HammeredMetal_AlbedoTransparency": "tex010.png",
+              "Fridge_Secondary5_Mat": "plain copy.png",
+              "Copper_AlbedoTransparency": "5065776e-1fbc-4a70-a786-9a2ec6ee5aa0.png",
+              "Coffee_Machine_Decal_Mat": "tex006.png",
+              "Potato2_Mat3": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "ConcreteBoards1": "tex071.png",
+              "FloorPlan13": "tex049.png",
+              "Coffee_Machine_Primary2_Color_Mat": "tex072.png",
+              "PinkConcrete_Smooth": "tex025.png",
+              "Fridge_Primary5_Mat": "tex082.png",
+              "BrownMarbleFake": "tex014.png",
+              "Fridge_Decal_Mat": "0af727bd-14b4-4f7d-9fee-19f7f001ad34.png",
+              "PepperNoise": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Fridge_Metal_Mat": "tex012.png",
+              "Microwave_Metal_Mat": "tex081.png",
+              "Pot_Primary3_Mat": "flat copy 26.png",
+              "Labels": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "Apple1_Mat5": "tex025.png",
+              "Toaster_Primary1_Mat": "tex074.png",
+              "Pot_Detail_Mat": "tex012.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "0.904411 -1.19796 1.48667",
+              "dir": "-0.452451 0.54246 -0.707831",
+              "diffuse": "0.383272 0.32353 0.392636",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.43333 1.90689 3.00378",
+              "dir": "0.10218 0.0864374 -0.991003",
+              "diffuse": "0.582312 0.639684 0.6725",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.36835 5.01091 2.90014",
+              "dir": "-0.0425883 -0.00198046 -0.999091",
+              "diffuse": "0.874114 0.633109 0.704094",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.04951 1.49897 2.69453",
+              "dir": "-0.0394603 -0.0049971 -0.999209",
+              "diffuse": "0.739653 0.690539 0.739445",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.43368 5.19823 3.06303",
+              "dir": "-0.180262 -0.115089 -0.976862",
+              "diffuse": "0.717683 0.833499 0.672487",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 10,
+      "success": true,
+      "genuine": true,
+      "steps": 577,
+      "seconds": 102.5,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.208,
+          "frac_partial": 0.003
+        }
+      },
+      "jitter_seed": 9,
+      "initial_state": {
+        "sha256": "574dfe352f08ca8c32a9ecaf062b61d7332e31b515b6fea9cb6611cd26e4dd31",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 9,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "BrownMarbleFake": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "LightWoodCounters3": "plain copy 27.png",
+              "WhiteCountertop1": "tex082.png",
+              "Plate_Mat5": "tex072.png",
+              "Fridge_Primary5_Mat": "tex082.png",
+              "transitional-upholstery-fabric": "flat copy 7.png",
+              "Coffee_Machine_Decal_Mat": "tex005.png",
+              "Pot_Primary3_Mat": "plain copy.png",
+              "HammeredMetal_AlbedoTransparency": "tex012.png",
+              "Pot_Detail_Mat": "plain copy.png",
+              "Toaster_Metal_Mat": "tex070.png",
+              "bathroomTilesTan": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "marbleBase2": "83c7c8bf-9277-4f59-88bd-1a4f428262ef.png",
+              "FloorPlan13": "flat copy 26.png",
+              "BrushedAluminum_AlbedoTransparency": "tex014.png",
+              "Coffee_Machine_Secondary2_Color_Mat": "tex014.png",
+              "SpongeGreenYellow": "flat copy 4.png",
+              "Paper_Towel_Mat": "a2881fcf-1af3-46e9-87b0-c198fad703d1.png",
+              "Microwave_Decal_Mat": "tex008.png",
+              "Drywall3": "tex088.png",
+              "PepperNoise": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "Bread6_Mat1": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.07389 -0.993811 1.53393",
+              "dir": "-0.48405 0.482669 -0.729881",
+              "diffuse": "0.687337 0.477659 0.431065",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.50989 1.61306 3.08416",
+              "dir": "-0.0473778 -0.0379387 -0.998156",
+              "diffuse": "0.704496 0.961405 0.706417",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.70398 5.32906 3.14228",
+              "dir": "-0.205377 -0.142203 -0.968297",
+              "diffuse": "0.946573 0.720762 0.994448",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.25458 1.45333 3.0951",
+              "dir": "0.0222036 0.15228 -0.988088",
+              "diffuse": "0.874797 0.874397 0.770781",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.09253 5.22472 2.94533",
+              "dir": "-0.0375772 -0.0423992 -0.998394",
+              "diffuse": "0.962643 0.774238 0.937646",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.643457 -0.992206 2.48263",
+              "dir": "0.181881 0.13456 -0.97407",
+              "diffuse": "0.346221 0.540806 0.200041",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 11,
+      "success": true,
+      "genuine": true,
+      "steps": 443,
+      "seconds": 92.5,
+      "grip": {
+        "left": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.004,
+          "frac_over_half": 0.257,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 10,
+      "initial_state": {
+        "sha256": "cc4303c7521ce728348a070497df1ea44c1335fbf56533afa4a939777549ce3f",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 10,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Cream_wood": "plain copy 49.png",
+              "Pot_Primary3_Mat": "tex005.png",
+              "Labels": "b6618923-8455-44c3-8ae6-b766f34267cc.png",
+              "Apple1_Mat5": "flat copy 7.png",
+              "Plate_Mat5": "tex072.png",
+              "Microwave_Metal_Mat": "tex082.png",
+              "HammeredMetal_Dark": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Toaster_Decal_Mat": "tex054.png",
+              "Fridge_Metal_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "Fridge_Primary5_Mat": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "Paper_Towel_Mat": "5065776e-1fbc-4a70-a786-9a2ec6ee5aa0.png",
+              "WhiteCountertop1": "plain copy 27.png",
+              "bathroomTilesTan": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "marbleBase1": "tex049.png",
+              "Copper_AlbedoTransparency": "e563fd4b-656f-45f1-b803-df0d6dcb8bd3.png",
+              "PinkConcrete_Smooth": "tex049.png",
+              "transitional-upholstery-fabric": "tex025.png",
+              "BrushedAluminum_AlbedoTransparency": "bf277536-38a6-41cd-a278-bd68e25816fd.png",
+              "marbleBase2": "tex011.png",
+              "LightWoodCounters2": "tex010.png",
+              "Coffee_Machine_Primary2_Color_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "Pot_Detail_Mat": "c72ea705-e088-4665-9683-6a8685758aef.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.00518 -1.10524 1.30356",
+              "dir": "-0.574744 0.57585 -0.581435",
+              "diffuse": "0.457281 0.369712 0.340581",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.7352 1.43378 2.92853",
+              "dir": "0.0256551 -0.0622812 -0.997729",
+              "diffuse": "0.84221 0.883207 0.932166",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.87601 5.26485 2.78502",
+              "dir": "0.147493 0.0975191 -0.984244",
+              "diffuse": "0.55727 0.514811 0.583398",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.42957 1.55645 3.17228",
+              "dir": "0.237466 0.232497 -0.943162",
+              "diffuse": "0.99981 0.814456 0.856742",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.2122 5.10346 2.78921",
+              "dir": "-0.110059 0.183615 -0.976818",
+              "diffuse": "1 1 0.967366",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 12,
+      "success": true,
+      "genuine": true,
+      "steps": 729,
+      "seconds": 171.9,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.219,
+          "frac_partial": 0.003
+        }
+      },
+      "jitter_seed": 11,
+      "initial_state": {
+        "sha256": "0b8a03cf4fd9520042f58d9f49ae2650884a02551f5140087e6b2c33ebd4f8aa",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 11,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Pot_Primary3_Mat": "tex070.png",
+              "Coffee_Machine_Secondary2_Color_Mat": "b6618923-8455-44c3-8ae6-b766f34267cc.png",
+              "SpongeGreenYellow": "83c7c8bf-9277-4f59-88bd-1a4f428262ef.png",
+              "marbleBase1": "plain copy 25.png",
+              "bathroomTilesTan": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "PepperNoise": "tex082.png",
+              "Fridge_Primary5_Mat": "tex005.png",
+              "WhiteCountertop1": "tex025.png",
+              "Coffee_Machine_Primary2_Color_Mat": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "FloorPlan13": "tex072.png",
+              "BrushedAluminum_AlbedoTransparency": "tex088.png",
+              "LightWoodCounters2": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "BrownMarbleFake": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "Pan_Detail_Mat": "tex005.png",
+              "HammeredMetal_AlbedoTransparency": "plain copy 9.png",
+              "Coffee_Machine_Metal_Mat": "tex072.png",
+              "Fridge_Secondary5_Mat": "tex001.png",
+              "Copper_AlbedoTransparency": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "transitional-upholstery-fabric": "tex100.png",
+              "LightWoodCounters3": "tex049.png",
+              "Fridge_Decal_Mat": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "Microwave_Window1_Off_Mat": "43a60b06-97b9-4119-b416-c7fc6783aa81.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.21175 -1.16967 1.38911",
+              "dir": "-0.573672 0.580133 -0.578226",
+              "diffuse": "0.442276 0.342355 0.281832",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.641 1.51079 3.08301",
+              "dir": "-0.0691605 0.00949527 -0.99756",
+              "diffuse": "1 0.855267 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.39547 5.33438 2.96258",
+              "dir": "-0.16952 0.0420358 -0.98463",
+              "diffuse": "0.738485 0.774686 0.903202",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.35166 1.69788 2.72127",
+              "dir": "-0.265802 0.107215 -0.958047",
+              "diffuse": "0.541831 0.736676 0.611676",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.42026 5.10495 2.73293",
+              "dir": "-0.0741845 -0.152173 -0.985566",
+              "diffuse": "1 0.944988 0.849214",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 13,
+      "success": true,
+      "genuine": true,
+      "steps": 663,
+      "seconds": 149.7,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.211,
+          "frac_partial": 0.003
+        }
+      },
+      "jitter_seed": 12,
+      "initial_state": {
+        "sha256": "e2a2886af0ce244787141d3dae44c5fd687e22fcb1e6a56bb7b0b1f64404d4e3",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 12,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Drywall3": "tex056.png",
+              "LightWoodCounters2": "tex070.png",
+              "BrownMarbleFake": "tex014.png",
+              "Microwave_Window1_Off_Mat": "tex074.png",
+              "Fridge_Metal_Mat": "tex001.png",
+              "Labels": "9b637968-8173-44da-8f41-3943c4d182f9.png",
+              "PinkConcrete_Smooth": "flat copy 13.png",
+              "Toaster_Decal_Mat": "plain copy 5.png",
+              "Bread6_Mat1": "tex054.png",
+              "Pan_Detail_Mat": "e563fd4b-656f-45f1-b803-df0d6dcb8bd3.png",
+              "Copper_AlbedoTransparency": "tex008.png",
+              "BrushedAluminum_AlbedoTransparency": "tex014.png",
+              "Coffee_Machine_Primary2_Color_Mat": "plain copy.png",
+              "ConcreteBoards1": "plain copy 40.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex054.png",
+              "Apple1_Mat5": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Coffee_Machine_Decal_Mat": "tex074.png",
+              "Cream_wood": "tex072.png",
+              "Paper_Towel_Mat": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "Microwave_Primary2_Mat": "plain copy 12.png",
+              "Toaster_Metal_Mat": "tex011.png",
+              "Fridge_Secondary5_Mat": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.11692 -1.25908 1.32638",
+              "dir": "-0.767533 0.409424 -0.49322",
+              "diffuse": "0.508446 0.483548 0.717429",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.48754 1.37123 3.15783",
+              "dir": "0.0855175 -0.0350726 -0.995719",
+              "diffuse": "0.656118 0.933749 0.690577",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.78679 5.45472 2.72237",
+              "dir": "0.0130017 0.020583 -0.999704",
+              "diffuse": "0.679606 0.857042 0.896051",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.908226 1.5989 3.11185",
+              "dir": "-0.0613617 0.0266988 -0.997758",
+              "diffuse": "0.901685 0.909084 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.35142 5.00276 2.63935",
+              "dir": "-0.0401018 0.138278 -0.989581",
+              "diffuse": "0.998134 0.848205 0.952448",
+              "castshadow": "false"
+            },
+            {
+              "pos": "2.12148 0.354207 1.86871",
+              "dir": "-0.000189354 -0.00114623 -0.999999",
+              "diffuse": "0.344207 0.427867 0.248021",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 14,
+      "success": true,
+      "genuine": true,
+      "steps": 504,
+      "seconds": 81.8,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.24,
+          "frac_partial": 0.004
+        }
+      },
+      "jitter_seed": 13,
+      "initial_state": {
+        "sha256": "3b37bdf1cb8fd1685622aa2bb69d88245f03936a44f1b5588c790d50e4729722",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 13,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Coffee_Machine_Decal_Mat": "tex012.png",
+              "PepperNoise": "tex081.png",
+              "Drywall3": "tex011.png",
+              "Paper_Towel_Mat": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "Pot_Detail_Mat": "tex025.png",
+              "BrownMarbleFake": "tex082.png",
+              "ConcreteBoards1": "tex005.png",
+              "PinkConcrete_Smooth": "tex088.png",
+              "Apple1_Mat5": "tex006.png",
+              "Pan_Detail_Mat": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "Microwave_Window1_Off_Mat": "tex060.png",
+              "BrushedAluminum_AlbedoTransparency": "a2881fcf-1af3-46e9-87b0-c198fad703d1.png",
+              "Coffee_Machine_Metal_Mat": "tex054.png",
+              "Plate_Mat5": "tex072.png",
+              "Potato2_Mat3": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "Toaster_Metal_Mat": "flat copy 7.png",
+              "marbleBase2": "tex049.png",
+              "Pot_Primary3_Mat": "tex074.png",
+              "WhiteCountertop1": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "LightWoodCounters2": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "SpongeGreenYellow": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "0.916461 -0.804027 1.6981",
+              "dir": "-0.319882 0.76847 -0.554192",
+              "diffuse": "0.490704 0.489263 0.347663",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.30986 1.80774 2.93929",
+              "dir": "-0.0118678 0.0388173 -0.999176",
+              "diffuse": "0.81941 0.701392 0.631817",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.46486 5.33171 2.90849",
+              "dir": "0.1931 0.0338944 -0.980593",
+              "diffuse": "1 1 0.878541",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.1523 1.64279 2.91399",
+              "dir": "0.0727377 0.104613 -0.991849",
+              "diffuse": "0.597502 0.680355 0.684141",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.09402 5.4787 3.02368",
+              "dir": "0.0685417 -0.00730773 -0.997621",
+              "diffuse": "1 1 0.877699",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 15,
+      "success": true,
+      "genuine": true,
+      "steps": 627,
+      "seconds": 118.4,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.004,
+          "frac_over_half": 0.163,
+          "frac_partial": 0.011
+        }
+      },
+      "jitter_seed": 14,
+      "initial_state": {
+        "sha256": "00365e69583f64ebc9131ddc0177c24b18e69dcac7cec59067d8248a41134b2a",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 14,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Microwave_Decal_Mat": "tex006.png",
+              "marbleBase1": "tex081.png",
+              "LightWoodCounters3": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Toaster_Decal_Mat": "tex070.png",
+              "FloorPlan13": "tex060.png",
+              "Coffee_Machine_Metal_Mat": "tex071.png",
+              "PepperNoise": "tex012.png",
+              "Pan_Detail_Mat": "tex049.png",
+              "LightWoodCounters2": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "Labels": "flat copy 13.png",
+              "Fridge_Primary5_Mat": "tex011.png",
+              "BrownMarbleFake": "992f49b2-3f7c-4c54-a4d6-75af4693353b.png",
+              "Microwave_Metal_Mat": "plain copy.png",
+              "Bread6_Mat1": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "Potato2_Mat3": "tex011.png",
+              "Copper_AlbedoTransparency": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "marbleBase2": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "Drywall3": "plain copy.png",
+              "transitional-upholstery-fabric": "tex025.png",
+              "Coffee_Machine_Secondary2_Color_Mat": "flat copy 9.png",
+              "HammeredMetal_AlbedoTransparency": "tex100.png",
+              "Paper_Towel_Mat": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.03851 -1.02781 1.54335",
+              "dir": "-0.48052 0.644886 -0.594326",
+              "diffuse": "0.566097 0.614024 0.444053",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.60488 1.5583 3.06809",
+              "dir": "0.0863947 0.038177 -0.995529",
+              "diffuse": "0.918956 0.733289 0.940742",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.88868 5.10139 3.10733",
+              "dir": "-0.00857391 0.0520876 -0.998606",
+              "diffuse": "0.909943 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.14106 1.34985 2.78019",
+              "dir": "-0.0319305 -0.0816978 -0.996146",
+              "diffuse": "1 1 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.848004 5.26955 2.70581",
+              "dir": "-0.164543 -0.230862 -0.958973",
+              "diffuse": "0.528936 0.696395 0.698491",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 16,
+      "success": true,
+      "genuine": true,
+      "steps": 519,
+      "seconds": 125.4,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.171,
+          "frac_partial": 0.004
+        }
+      },
+      "jitter_seed": 15,
+      "initial_state": {
+        "sha256": "c2cd0d26aef423dc2135d57d9fc76db0278a9392230bfaad0797cee34e59c7c8",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 15,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Coffee_Machine_Decal_Mat": "tex011.png",
+              "Fridge_Decal_Mat": "flat copy 42.png",
+              "FloorPlan13": "tex100.png",
+              "Microwave_Decal_Mat": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "BrownMarbleFake": "tex072.png",
+              "Apple1_Mat5": "tex060.png",
+              "transitional-upholstery-fabric": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Fridge_Primary5_Mat": "tex012.png",
+              "WhiteCountertop1": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Microwave_Metal_Mat": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "Toaster_Decal_Mat": "tex006.png",
+              "Labels": "tex060.png",
+              "Coffee_Machine_Primary2_Color_Mat": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "Drywall3": "tex100.png",
+              "Plate_Mat5": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "LightWoodCounters2": "flat copy 2.png",
+              "Potato2_Mat3": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "Bread6_Mat1": "flat copy 26.png",
+              "bathroomTilesTan": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "marbleBase1": "flat copy 6.png",
+              "Copper_AlbedoTransparency": "tex014.png",
+              "HammeredMetal_Dark": "8995f82f-2435-4395-8ecd-a00824edd923.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "0.883813 -1.02563 1.36982",
+              "dir": "-0.67157 0.514687 -0.533002",
+              "diffuse": "0.50388 0.543537 0.477212",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.53265 1.60719 3.03167",
+              "dir": "-0.0236346 0.00150497 -0.99972",
+              "diffuse": "0.945587 0.922797 0.859663",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.55187 5.38915 3.03884",
+              "dir": "-0.0643007 -0.138343 -0.988295",
+              "diffuse": "0.896385 0.659396 0.815828",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.14416 1.448 3.03888",
+              "dir": "-0.027889 0.0290432 -0.999189",
+              "diffuse": "0.637147 0.773549 0.723908",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.16605 5.32419 3.08156",
+              "dir": "-0.00908371 -0.0522178 -0.998594",
+              "diffuse": "0.774844 0.661678 0.779187",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.274281 0.440388 2.60679",
+              "dir": "-0.1987 0.0575033 -0.978372",
+              "diffuse": "0.264306 0.398341 0.397129",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 17,
+      "success": true,
+      "genuine": true,
+      "steps": 685,
+      "seconds": 175.5,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.008,
+          "frac_over_half": 0.139,
+          "frac_partial": 0.003
+        }
+      },
+      "jitter_seed": 16,
+      "initial_state": {
+        "sha256": "d249e5d24d7593cd21859d24020f65bab362a16af1c1a43cf39f914c655d6de0",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 16,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "ConcreteBoards1": "8549466d-50fe-4cb9-9001-e93532e7938c.png",
+              "Coffee_Machine_Metal_Mat": "tex005.png",
+              "bathroomTilesTan": "8776902b-74c1-4a54-94f2-320b4e89b5df.png",
+              "Microwave_Window1_Off_Mat": "tex054.png",
+              "BrushedAluminum_AlbedoTransparency": "tex054.png",
+              "FloorPlan13": "tex088.png",
+              "Apple1_Mat5": "tex006.png",
+              "PinkConcrete_Smooth": "plain copy.png",
+              "HammeredMetal_AlbedoTransparency": "tex012.png",
+              "Fridge_Decal_Mat": "tex100.png",
+              "Microwave_Metal_Mat": "497cbc0b-a80a-42b3-8f5e-3bc97c145255.png",
+              "Toaster_Primary1_Mat": "tex070.png",
+              "transitional-upholstery-fabric": "tex056.png",
+              "Fridge_Secondary5_Mat": "tex072.png",
+              "BrownMarbleFake": "tex025.png",
+              "SpongeGreenYellow": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "Cream_wood": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "Microwave_Primary2_Mat": "tex074.png",
+              "PepperNoise": "flat copy 26.png",
+              "marbleBase2": "tex011.png",
+              "LightWoodCounters2": "tex081.png",
+              "Coffee_Machine_Decal_Mat": "67a6f678-5f4b-4999-88fd-d0587299eb90.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "0.837962 -1.25159 1.52282",
+              "dir": "-0.780135 0.393576 -0.486299",
+              "diffuse": "0.483146 0.322882 0.525499",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.30741 1.52967 3.06494",
+              "dir": "-0.116458 -0.0520833 -0.991829",
+              "diffuse": "0.888584 0.898956 0.916197",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.71069 5.21192 3.14633",
+              "dir": "0.123465 0.00918385 -0.992306",
+              "diffuse": "0.918536 0.897057 0.902649",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.13266 1.77023 2.81883",
+              "dir": "-0.145128 0.000550297 -0.989413",
+              "diffuse": "0.672326 0.948524 0.87235",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.04291 5.17393 2.80234",
+              "dir": "-0.0868606 0.0722339 -0.993598",
+              "diffuse": "0.987835 0.877884 0.866655",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 18,
+      "success": true,
+      "genuine": true,
+      "steps": 718,
+      "seconds": 149.3,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.26,
+          "frac_partial": 0.01
+        }
+      },
+      "jitter_seed": 17,
+      "initial_state": {
+        "sha256": "797fc93b50111c05eaa070ecc7f28a45fd2747bcbf3b445f15d5227395ac5a86",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 17,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Coffee_Machine_Metal_Mat": "tex088.png",
+              "Toaster_Decal_Mat": "tex054.png",
+              "marbleBase1": "8a12dcf7-fc25-4341-9ea0-e583f1cc3d71.png",
+              "WhiteCountertop1": "tex008.png",
+              "FloorPlan13": "tex081.png",
+              "Microwave_Window1_Off_Mat": "tex072.png",
+              "Pot_Primary3_Mat": "tex014.png",
+              "BrushedAluminum_AlbedoTransparency": "tex074.png",
+              "Drywall3": "plain copy 12.png",
+              "Fridge_Decal_Mat": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "Pot_Detail_Mat": "tex049.png",
+              "Microwave_Primary2_Mat": "plain copy 11.png",
+              "HammeredMetal_Dark": "tex070.png",
+              "Fridge_Secondary5_Mat": "tex100.png",
+              "Pan_Detail_Mat": "tex005.png",
+              "marbleBase2": "tex006.png",
+              "Coffee_Machine_Secondary2_Color_Mat": "plain copy 5.png",
+              "Labels": "39be4639-f28b-4bfa-8c1e-4b37e40395be.png",
+              "PepperNoise": "tex001.png",
+              "Coffee_Machine_Primary2_Color_Mat": "plain copy 49.png",
+              "transitional-upholstery-fabric": "tex088.png",
+              "Coffee_Machine_Decal_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "0.965022 -0.991806 1.20667",
+              "dir": "-0.54061 0.568252 -0.620347",
+              "diffuse": "0.296402 0.385491 0.385814",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.57326 1.37589 2.78464",
+              "dir": "-0.0417061 -0.0122471 -0.999055",
+              "diffuse": "0.704578 0.642691 0.734879",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.6292 5.26451 3.17741",
+              "dir": "-0.195954 -0.155064 -0.968275",
+              "diffuse": "0.634428 0.852808 0.605589",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-1.1905 1.71925 3.15966",
+              "dir": "-0.0331325 0.160926 -0.98641",
+              "diffuse": "0.908835 0.88707 0.941015",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.886949 5.37719 2.71546",
+              "dir": "-0.00982518 -0.00804546 -0.999919",
+              "diffuse": "0.982373 0.966593 0.792033",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.66814 0.255078 1.99286",
+              "dir": "0.00158475 -0.0149108 -0.999888",
+              "diffuse": "0.329521 0.327541 0.25702",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 19,
+      "success": false,
+      "genuine": false,
+      "steps": 1047,
+      "seconds": 169.1,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.106,
+          "frac_partial": 0.002
+        }
+      },
+      "jitter_seed": 18,
+      "initial_state": {
+        "sha256": "dc7dd94f28d9848addcb9790d0a97c11b7e8540c837ab751842b90d96987ffa8",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 18,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "LightWoodCounters3": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "Toaster_Metal_Mat": "plain copy 35.png",
+              "Fridge_Metal_Mat": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Apple1_Mat5": "plain copy 49.png",
+              "Bread6_Mat1": "18338c06-57fc-4882-ad44-b5f3b3846806.png",
+              "bathroomTilesTan": "flat copy 16.png",
+              "Pot_Primary3_Mat": "tex014.png",
+              "Pot_Detail_Mat": "plain copy 25.png",
+              "PinkConcrete_Smooth": "tex005.png",
+              "Microwave_Decal_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Pan_Detail_Mat": "tex010.png",
+              "Coffee_Machine_Metal_Mat": "plain copy 25.png",
+              "PepperNoise": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Microwave_Metal_Mat": "plain copy 25.png",
+              "Fridge_Decal_Mat": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "HammeredMetal_AlbedoTransparency": "tex100.png",
+              "BrownMarbleFake": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "transitional-upholstery-fabric": "flat copy 13.png",
+              "Copper_AlbedoTransparency": "tex012.png",
+              "Drywall3": "tex001.png",
+              "Plate_Mat5": "tex001.png",
+              "Potato2_Mat3": "8776902b-74c1-4a54-94f2-320b4e89b5df.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.11121 -0.944874 1.59794",
+              "dir": "-0.60136 0.634537 -0.485519",
+              "diffuse": "0.667712 0.489791 0.586613",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.89072 1.73015 2.66402",
+              "dir": "-0.1018 0.0573478 -0.99315",
+              "diffuse": "0.945274 0.716517 0.732521",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-3.89945 5.27843 2.83663",
+              "dir": "0.0111698 0.0262256 -0.999594",
+              "diffuse": "0.668746 0.726644 0.813993",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.30748 1.46593 3.11749",
+              "dir": "0.110434 -0.188736 -0.975799",
+              "diffuse": "0.744233 0.734377 0.772046",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.36379 4.95045 3.08889",
+              "dir": "0.0253487 -0.277121 -0.960501",
+              "diffuse": "0.768236 0.73621 0.950526",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 20,
+      "success": false,
+      "genuine": false,
+      "steps": 1047,
+      "seconds": 254.3,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.003,
+          "frac_over_half": 0.112,
+          "frac_partial": 0.001
+        }
+      },
+      "jitter_seed": 19,
+      "initial_state": {
+        "sha256": "adecbb2a4cc1dfa41db8c2b0f0415e18069b13ed4851e0458aa36fdb26e7394a",
+        "shapes": {
+          "qpos": [
+            167
+          ],
+          "qvel": [
+            155
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "appearance_seed": 19,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 44,
+            "groups_swapped": 22,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Toaster_Metal_Mat": "flat copy 4.png",
+              "Microwave_Metal_Mat": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "transitional-upholstery-fabric": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Fridge_Decal_Mat": "tex014.png",
+              "Microwave_Window1_Off_Mat": "tex088.png",
+              "Toaster_Primary1_Mat": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Cream_wood": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "Paper_Towel_Mat": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "HammeredMetal_Dark": "83c7c8bf-9277-4f59-88bd-1a4f428262ef.png",
+              "SpongeGreenYellow": "tex088.png",
+              "PinkConcrete_Smooth": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "LightWoodCounters3": "tex070.png",
+              "BrownMarbleFake": "plain copy 26.png",
+              "ConcreteBoards1": "tex008.png",
+              "WhiteCountertop1": "tex006.png",
+              "BrushedAluminum_AlbedoTransparency": "tex006.png",
+              "Labels": "tex006.png",
+              "Coffee_Machine_Decal_Mat": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "PepperNoise": "3e81b87f-10ee-4f74-8ba8-1b724df383fb.png",
+              "Microwave_Decal_Mat": "flat copy 6.png",
+              "Microwave_Primary2_Mat": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png"
+            }
+          },
+          "lights": [
+            {
+              "pos": "1.22342 -0.800934 1.55311",
+              "dir": "-0.538558 0.554111 -0.634757",
+              "diffuse": "0.432816 0.368568 0.402644",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.60385 1.63259 2.92467",
+              "dir": "-0.0826938 -0.0643059 -0.994498",
+              "diffuse": "0.834981 0.961111 0.961818",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-3.79242 5.41402 2.78539",
+              "dir": "-0.103476 0.00603282 -0.994614",
+              "diffuse": "1 1 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.863609 1.80495 2.8188",
+              "dir": "-0.150034 0.156347 -0.97624",
+              "diffuse": "0.685139 0.920145 0.709622",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-1.01309 5.0944 2.69072",
+              "dir": "0.225171 0.03532 -0.973679",
+              "diffuse": "0.569148 0.496596 0.474593",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    }
+  ]
+}

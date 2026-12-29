@@ -1,0 +1,29 @@
+{
+  "mode": "compositional",
+  "checkpoint": "checkpoints/policy/model.safetensors",
+  "normalization": "checkpoints/policy/normalization.json",
+  "prompts": "assets/prompts_compositional.safetensors",
+  "prompts_index": "assets/prompts_compositional.json",
+  "sha256": "62d2941b1e71d7cb39fe1877dcacf1980845f5f46fd059e7460400a25da5163e",
+  "bytes": 13065684232,
+  "denoise_steps": 10,
+  "horizon": 48,
+  "action_horizon": 64,
+  "inference_rate_hz": 1.0416666666666667,
+  "seed": 20261013,
+  "controller": "sonic_v1_1",
+  "controller_files": {
+    "policy.yaml": {
+      "sha256": "ebec9c1d3ededb19c1d89372e6cf90184a5d1b77e3c6ce4cc8312701d2744a23",
+      "bytes": 8051
+    },
+    "model_encoder.onnx": {
+      "sha256": "fb97de22819b2057b41459802128d91723d91a25f0ad73e7bfc41a9cf8365bae",
+      "bytes": 50117796
+    },
+    "model_decoder.onnx": {
+      "sha256": "34bae8570d4a4421a5391a5c2befd745d4a02d182ec539e5f9da44c091c67509",
+      "bytes": 149778638
+    }
+  }
+}

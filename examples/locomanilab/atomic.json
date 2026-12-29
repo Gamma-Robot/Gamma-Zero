@@ -1,0 +1,79 @@
+{
+  "mode": "atomic",
+  "task": "HolodeckCloseDrawer_scene117",
+  "env": "HolodeckCloseDrawer",
+  "scene_id": 117,
+  "prompt": "Close the dresser drawer closest to the desk.",
+  "seed": 20261013,
+  "image_shape": [
+    240,
+    320,
+    3
+  ],
+  "rgb_sha256": "b33b538a5c2355fcfbda6ca3999afac81d9fa0f6b4de48ccdf693fff2f291f4f",
+  "state": {
+    "left_leg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_leg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "waist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "left_arm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "left_hand": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_arm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_hand": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_orientation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

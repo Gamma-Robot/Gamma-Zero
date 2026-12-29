@@ -1,0 +1,2695 @@
+{
+  "env": "IThorBedroomApproachStorageAndOpenSafeDoor",
+  "backend": "sonic",
+  "command_space": "motion_token",
+  "scene_id": 302,
+  "episodes": 20,
+  "success": 17,
+  "genuine": 17,
+  "errors": 0,
+  "reset_config": {
+    "fixed_scene": true,
+    "scene_seed": 0,
+    "env_seed": 0,
+    "robot_radius": 0.05,
+    "object_radius": 0.02,
+    "jitter_seed": 0
+  },
+  "randomize": {
+    "seed": 0,
+    "textures": 0.7,
+    "texture_split": "test",
+    "lights": 0.15,
+    "light_geom": 1.0,
+    "camera": 1.0,
+    "lens": 1.0,
+    "pbr": 0.2,
+    "robot": 0.15
+  },
+  "results": [
+    {
+      "episode": 1,
+      "success": true,
+      "genuine": true,
+      "steps": 664,
+      "seconds": 106.6,
+      "grip": {
+        "left": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.003,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 0,
+      "initial_state": {
+        "sha256": "d8a6793782d0271a14ff48f72e5ecebe9860f969c6c7c5266628c1468b8160ca",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 0,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.2057,
+          "k2": 0.0259,
+          "principal_shift_px": [
+            6.76,
+            -4.83
+          ],
+          "zoom": 1.0166
+        },
+        "appearance_seed": 0,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Carpet7": "tex014.png",
+              "Pillow2_Mat": "4e53b13b-317a-484c-9b8b-7417453e45ff.png",
+              "HousePlant_Leaves1B_Mat": "tex008.png",
+              "CD": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "HousePlant_Misc1_Mat": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Book_Pages_1_Mat": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "trim": "tex012.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex088.png",
+              "DarkWoodSmooth": "tex100.png",
+              "Cream_wood": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "Book_Text_Mat": "tex081.png",
+              "FittedSheet1AO": "tex011.png",
+              "WhiteWood": "tex049.png",
+              "Bedsheet_Unmade_2_Mat": "tex060.png",
+              "Alarm_Clock_Metal_Mat": "tex008.png",
+              "Floor_Lamp_Secondary2_Mat": "plain copy 27.png",
+              "Laptop_Secondary2_Mat": "tex054.png",
+              "Floor_Lamp_Shade2_Mat": "tex060.png",
+              "Bowl_Mat3": "tex014.png",
+              "HammeredMetal_AlbedoTransparency": "plain copy.png",
+              "Drywall3": "tex005.png",
+              "HousePlant_Pot_Primary2_Mat": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "Laptop_Detail_Mat": "tex072.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "0.743359 -1.00002 1.64646",
+              "dir": "-0.335894 0.632267 -0.69815",
+              "diffuse": "0.591805 0.449568 0.43768",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.848139 -1.40684 2.67441",
+              "dir": "-0.0225307 -0.052701 -0.998356",
+              "diffuse": "0.921716 0.927249 0.814506",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.824358 0.362538 2.1925",
+              "dir": "-0.17328 -0.22147 -0.959648",
+              "diffuse": "0.53098 0.688594 0.67328",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.20364 -1.45309 2.57683",
+              "dir": "0.00775214 -0.195233 -0.980726",
+              "diffuse": "1 1 0.933542",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.14666 0.436741 2.63518",
+              "dir": "-0.0230329 -0.254366 -0.966834",
+              "diffuse": "0.730107 0.801595 0.962619",
+              "castshadow": "false"
+            },
+            {
+              "pos": "2.69814 -2.26825 2.95562",
+              "dir": "0.110228 -0.0366923 -0.993229",
+              "diffuse": "0.412048 0.515476 0.176108",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "success": true,
+      "genuine": true,
+      "steps": 309,
+      "seconds": 50.0,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.004,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 1,
+      "initial_state": {
+        "sha256": "a9c6c483613c14240831aade747ada553dad278556f3199bc6edff9d57d8c244",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 1,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.1867,
+          "k2": -0.0051,
+          "principal_shift_px": [
+            -7.12,
+            -0.09
+          ],
+          "zoom": 1.0978
+        },
+        "appearance_seed": 1,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Drywall3": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "trim": "flat copy 7.png",
+              "HousePlant_Leaves1B_Mat": "tex081.png",
+              "Cream_wood": "tex100.png",
+              "Pillow2_Mat": "tex071.png",
+              "Alarm_Clock_Readout2_Mat": "flat copy 4.png",
+              "CD": "tex074.png",
+              "HousePlant_Pot_Primary2_Mat": "7f638e9b-10e8-448c-a2f9-a75ae414dcfa.png",
+              "peder-balke-steigen-1849-trivium-art-history": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "WhiteWood": "tex025.png",
+              "Cellphone_1B_Mat": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "Book_Text_Mat": "tex074.png",
+              "Laptop_Touchpad_Mat": "tex012.png",
+              "HammeredMetal_AlbedoTransparency_2": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "LightWoodCabinets": "tex072.png",
+              "Alarm_Clock_Metal_Mat": "tex060.png",
+              "Book_Cover_Mat": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "Laptop_Detail_Mat": "7f638e9b-10e8-448c-a2f9-a75ae414dcfa.png",
+              "DarkWoodSmooth": "flat copy 7.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "tex070.png",
+              "HousePlant_Misc1_Mat": "f9d057b1-5843-4b68-a58b-9fe87291a72f.png",
+              "Floor_Lamp_Secondary2_Mat": "tex082.png",
+              "Bowl_Mat3": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.16966 -1.14924 1.24513",
+              "dir": "-0.541345 0.488292 -0.684483",
+              "diffuse": "0.546058 0.477304 0.505312",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.533852 -1.62356 2.26238",
+              "dir": "0.00935712 0.017964 -0.999795",
+              "diffuse": "0.855477 0.65184 0.868494",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.808188 0.624582 2.2367",
+              "dir": "0.287949 -0.049151 -0.956384",
+              "diffuse": "0.883886 0.884064 0.926498",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.904301 -1.52882 2.47248",
+              "dir": "-0.114078 -0.286459 -0.951277",
+              "diffuse": "0.526638 0.626021 0.560426",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.20235 0.825414 2.71355",
+              "dir": "0.113374 -0.163999 -0.979924",
+              "diffuse": "0.717404 0.919401 0.705391",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.357919 -1.70818 1.9123",
+              "dir": "0.0160974 0.247735 -0.968694",
+              "diffuse": "0.189086 0.446378 0.410269",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "genuine": false,
+      "steps": 902,
+      "seconds": 180.0,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.004,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 2,
+      "initial_state": {
+        "sha256": "48a377b34d175770dbba160363f4e292c8221126738dd83625f2c01821ca418e",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 2,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.039,
+          "k2": 0.041,
+          "principal_shift_px": [
+            5.69,
+            7.58
+          ],
+          "zoom": 1.0096
+        },
+        "appearance_seed": 2,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "HousePlant_Misc1_Mat": "tex006.png",
+              "HousePlant_Pot_Primary2_Mat": "tex001.png",
+              "Alarm_Clock_Metal_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "Book_Pages_1_Mat": "tex081.png",
+              "Pillow2_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "Bedsheet_Unmade_2_Mat": "tex011.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex025.png",
+              "Laptop_Detail_Mat": "tex081.png",
+              "DarkWoodSmooth": "02b897ed-2381-403a-aef1-095096993039.png",
+              "Carpet7": "8a12dcf7-fc25-4341-9ea0-e583f1cc3d71.png",
+              "trim": "tex054.png",
+              "HammeredMetal_AlbedoTransparency": "tex060.png",
+              "Alarm_Clock_Readout2_Mat": "flat copy 6.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "LightWoodCabinets": "flat copy 5.png",
+              "FittedSheet1AO": "tex070.png",
+              "HousePlant_Leaves1B_Mat": "tex070.png",
+              "peder-balke-steigen-1849-trivium-art-history": "tex081.png",
+              "Bowl_Mat3": "tex005.png",
+              "HammeredMetal_AlbedoTransparency_2": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Laptop_Primary2_Mat": "tex025.png",
+              "Floor_Lamp_Secondary2_Mat": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "CD": "plain copy 40.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "0.869878 -0.716137 1.40717",
+              "dir": "-0.579526 0.586548 -0.565784",
+              "diffuse": "0.448919 0.550241 0.485567",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.36523 -1.07005 2.25244",
+              "dir": "0.325407 0.0738512 -0.942686",
+              "diffuse": "0.983844 1 0.824437",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.322702 0.911112 2.29764",
+              "dir": "0.202905 0.0875942 -0.975273",
+              "diffuse": "0.712152 0.788127 0.586392",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.900637 -1.42883 2.20311",
+              "dir": "-0.271805 0.0839012 -0.958688",
+              "diffuse": "0.689045 0.649486 0.681983",
+              "castshadow": "true"
+            },
+            {
+              "pos": "0.945532 0.634209 2.40497",
+              "dir": "-0.000814498 0.00102091 -0.999999",
+              "diffuse": "1 1 0.750444",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "success": true,
+      "genuine": true,
+      "steps": 690,
+      "seconds": 128.6,
+      "grip": {
+        "left": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 3,
+      "initial_state": {
+        "sha256": "4bfe7b1214ce4d7b1b1e9fb67d2b31dbc63e6da8f0923484e32da249e9115af5",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 3,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.063,
+          "k2": -0.0379,
+          "principal_shift_px": [
+            -6.77,
+            -3.28
+          ],
+          "zoom": 1.0944
+        },
+        "appearance_seed": 3,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "WhiteWood": "8549466d-50fe-4cb9-9001-e93532e7938c.png",
+              "Book_Pages_1_Mat": "tex006.png",
+              "Alarm_Clock_Metal_Mat": "bf277536-38a6-41cd-a278-bd68e25816fd.png",
+              "Floor_Lamp_Shade2_Mat": "de7f86d5-56c9-4331-a9aa-655687dc354b.png",
+              "FittedSheet1AO": "tex006.png",
+              "Laptop_Primary2_Mat": "tex011.png",
+              "Book_Cover_Mat": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "Book_Text_Mat": "tex100.png",
+              "LightWoodCabinets": "02b897ed-2381-403a-aef1-095096993039.png",
+              "HousePlant_Misc1_Mat": "tex056.png",
+              "Laptop_Touchpad_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "CD": "02b897ed-2381-403a-aef1-095096993039.png",
+              "HammeredMetal_AlbedoTransparency": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "Drywall3": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "DarkWoodSmooth": "tex070.png",
+              "HousePlant_Pot_Primary2_Mat": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Bowl_Mat3": "tex010.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "YellowDrywall": "flat copy 4.png",
+              "Laptop_Secondary2_Mat": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "trim": "tex011.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Laptop_Detail_Mat": "tex049.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "0.934569 -1.08606 1.63134",
+              "dir": "-0.636284 0.58716 -0.500386",
+              "diffuse": "0.693311 0.561737 0.38734",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.819393 -1.57467 2.68671",
+              "dir": "-0.111164 -0.298021 -0.948065",
+              "diffuse": "0.820436 0.949686 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.803904 0.610698 2.54633",
+              "dir": "0.0345799 -0.105625 -0.993805",
+              "diffuse": "0.809893 0.956008 0.824247",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.06088 -1.30648 2.31838",
+              "dir": "-0.003401 0.0400655 -0.999191",
+              "diffuse": "0.910259 0.827698 0.71777",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.16907 0.859544 2.67988",
+              "dir": "-0.202844 0.0353721 -0.978572",
+              "diffuse": "0.974656 0.674721 0.7803",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.43404 0.484149 2.04033",
+              "dir": "0.0293608 -0.0234778 -0.999293",
+              "diffuse": "0.405447 0.417568 0.291249",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "success": true,
+      "genuine": true,
+      "steps": 328,
+      "seconds": 45.8,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.0,
+          "frac_over_half": 0.204,
+          "frac_partial": 0.006
+        }
+      },
+      "jitter_seed": 4,
+      "initial_state": {
+        "sha256": "089a8d363a837fab75b7cd63f16a182e2ecbf8a2fdc516963f5548dc9827cfd6",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 4,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.1257,
+          "k2": 0.0459,
+          "principal_shift_px": [
+            -0.84,
+            0.18
+          ],
+          "zoom": 1.0697
+        },
+        "appearance_seed": 4,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Cellphone_1B_Mat": "tex012.png",
+              "Bedsheet_Unmade_2_Mat": "flat copy 4.png",
+              "Drywall3": "tex005.png",
+              "Laptop_Touchpad_Mat": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Book_Pages_1_Mat": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "FittedSheet1AO": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Floor_Lamp_Shade2_Mat": "1671701f-60d2-4c71-95cc-8bdbb9f57ff9.png",
+              "Pillow2_Mat": "plain copy 49.png",
+              "Laptop_Secondary2_Mat": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "CD": "tex006.png",
+              "HammeredMetal_AlbedoTransparency_2": "tex070.png",
+              "HousePlant_Misc1_Mat": "tex005.png",
+              "Bowl_Mat3": "tex001.png",
+              "YellowDrywall": "tex070.png",
+              "Floor_Lamp_Secondary2_Mat": "tex081.png",
+              "Alarm_Clock_Metal_Mat": "tex014.png",
+              "HousePlant_Pot_Primary2_Mat": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "peder-balke-steigen-1849-trivium-art-history": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "DarkWoodSmooth": "tex005.png",
+              "Laptop_Primary2_Mat": "tex008.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "tex054.png",
+              "WhiteWood": "67837bbb-05ae-4665-90e5-572130b7fc86.png",
+              "Alarm_Clock_Readout2_Mat": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.00225 -0.750667 1.61919",
+              "dir": "-0.770201 0.380252 -0.512053",
+              "diffuse": "0.345252 0.357083 0.336364",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.725382 -1.15113 2.28467",
+              "dir": "0.151773 0.17066 -0.973571",
+              "diffuse": "0.852093 0.941732 0.979467",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.616854 0.795669 2.37312",
+              "dir": "0.0197501 0.123995 -0.992086",
+              "diffuse": "0.724574 0.577147 0.715827",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.39557 -1.21633 2.33792",
+              "dir": "-0.0693747 0.0281635 -0.997193",
+              "diffuse": "0.986179 1 0.811987",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.952996 0.470002 2.5256",
+              "dir": "-0.14614 0.0136435 -0.98917",
+              "diffuse": "0.577179 0.599414 0.538374",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.82331 -1.47172 2.80539",
+              "dir": "-0.235528 -0.232356 -0.943683",
+              "diffuse": "0.214739 0.476462 0.218116",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "success": true,
+      "genuine": true,
+      "steps": 844,
+      "seconds": 171.0,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.006,
+          "frac_over_half": 0.238,
+          "frac_partial": 0.012
+        }
+      },
+      "jitter_seed": 5,
+      "initial_state": {
+        "sha256": "d8cb1769be91325557752d7be920409c8669f4478f4245db4a99823f7c128892",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 5,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.0364,
+          "k2": 0.031,
+          "principal_shift_px": [
+            4.74,
+            2.02
+          ],
+          "zoom": 1.1094
+        },
+        "appearance_seed": 5,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "HammeredMetal_AlbedoTransparency_2": "tex001.png",
+              "Floor_Lamp_Shade2_Mat": "tex054.png",
+              "HousePlant_Pot_Primary2_Mat": "flat copy 13.png",
+              "peder-balke-steigen-1849-trivium-art-history": "tex010.png",
+              "Book_Text_Mat": "tex025.png",
+              "Cellphone_1B_Mat": "flat copy 9.png",
+              "Bedsheet_Unmade_2_Mat": "plain copy 9.png",
+              "HammeredMetal_AlbedoTransparency": "e572f3d8-9ef2-4cd2-83c1-8acb766dbc4b.png",
+              "LightWoodCabinets": "tex081.png",
+              "trim": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex008.png",
+              "Alarm_Clock_Readout2_Mat": "tex005.png",
+              "WhiteWood": "plain copy.png",
+              "Laptop_Detail_Mat": "b6618923-8455-44c3-8ae6-b766f34267cc.png",
+              "Cream_wood": "518ddc39-55c2-4b18-8bf6-e9c4f0806760.png",
+              "Pillow2_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Carpet7": "tex070.png",
+              "Laptop_Secondary2_Mat": "4b9d5219-38a0-4303-8837-29c4c51eed54.png",
+              "CD": "11717454-440d-4b32-85c3-bf0013c66c61.png",
+              "DarkWoodSmooth": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png",
+              "Book_Pages_1_Mat": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "Laptop_Touchpad_Mat": "e563fd4b-656f-45f1-b803-df0d6dcb8bd3.png",
+              "FittedSheet1AO": "tex072.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.06094 -0.711382 1.73429",
+              "dir": "-0.57268 0.555829 -0.602571",
+              "diffuse": "0.552888 0.493163 0.504329",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.388377 -1.40626 2.61931",
+              "dir": "0.172744 -0.194811 -0.965509",
+              "diffuse": "0.689556 0.72157 0.626355",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.444919 0.812167 2.44009",
+              "dir": "-0.00183882 0.272164 -0.962249",
+              "diffuse": "0.940488 0.867828 0.930051",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.05054 -1.41979 2.36716",
+              "dir": "-0.126249 -0.00521237 -0.991985",
+              "diffuse": "0.832311 0.821025 0.907541",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.12434 0.583721 2.16537",
+              "dir": "-0.027546 -0.211638 -0.97696",
+              "diffuse": "0.594998 0.549734 0.580987",
+              "castshadow": "true"
+            },
+            {
+              "pos": "2.73577 -2.17696 2.24799",
+              "dir": "-0.272707 -0.212908 -0.938244",
+              "diffuse": "0.157633 0.17713 0.521971",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "success": true,
+      "genuine": true,
+      "steps": 342,
+      "seconds": 47.4,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 6,
+      "initial_state": {
+        "sha256": "8bf12e286d2560db5c131a2119d9e5d2d88250c520d1dd0d4c4f06f4529efc6a",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 6,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.232,
+          "k2": -0.0196,
+          "principal_shift_px": [
+            4.14,
+            4.04
+          ],
+          "zoom": 1.0423
+        },
+        "appearance_seed": 6,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "peder-balke-steigen-1849-trivium-art-history": "tex054.png",
+              "Alarm_Clock_Metal_Mat": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "Carpet7": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Floor_Lamp_Shade2_Mat": "plain copy 49.png",
+              "FittedSheet1AO": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Laptop_Secondary2_Mat": "tex014.png",
+              "Cream_wood": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "HousePlant_Leaves1B_Mat": "flat copy 6.png",
+              "Alarm_Clock_Readout2_Mat": "02b897ed-2381-403a-aef1-095096993039.png",
+              "HousePlant_Misc1_Mat": "plain copy 9.png",
+              "Pillow2_Mat": "tex072.png",
+              "LightWoodCabinets": "tex006.png",
+              "Laptop_Primary2_Mat": "tex060.png",
+              "Cellphone_1B_Mat": "tex072.png",
+              "Laptop_Detail_Mat": "flat copy 9.png",
+              "HousePlant_Pot_Primary2_Mat": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "Book_Pages_1_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "YellowDrywall": "tex070.png",
+              "CD": "tex060.png",
+              "Drywall3": "plain copy 12.png",
+              "WhiteWood": "tex005.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.2167 -1.14632 1.59414",
+              "dir": "-0.610421 0.564779 -0.555348",
+              "diffuse": "0.649663 0.62208 0.557615",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.692176 -1.27257 2.74192",
+              "dir": "-0.0763474 -0.180049 -0.98069",
+              "diffuse": "0.726983 0.808527 0.838013",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.424679 0.674725 2.59892",
+              "dir": "-0.0454908 0.0435692 -0.998014",
+              "diffuse": "0.622557 0.717431 0.600433",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.07569 -1.17999 2.37494",
+              "dir": "-0.176102 -0.228406 -0.957507",
+              "diffuse": "0.680455 0.705892 0.701222",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.19557 0.639011 2.29197",
+              "dir": "-0.133465 -0.204347 -0.969757",
+              "diffuse": "0.644879 0.656432 0.711421",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.12827 -2.48481 2.30268",
+              "dir": "0.0997086 -0.193047 -0.97611",
+              "diffuse": "0.528453 0.477126 0.380607",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "success": false,
+      "genuine": false,
+      "steps": 902,
+      "seconds": 127.1,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.008,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 7,
+      "initial_state": {
+        "sha256": "0d45a807667b28d220529ffd863ce60753b67bc60fc3ee1aaca67c09d3513f0d",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 7,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.1634,
+          "k2": -0.0269,
+          "principal_shift_px": [
+            0.05,
+            -6.57
+          ],
+          "zoom": 1.0264
+        },
+        "appearance_seed": 7,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Alarm_Clock_Readout2_Mat": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Floor_Lamp_Shade2_Mat": "flat copy 7.png",
+              "Laptop_Touchpad_Mat": "de7f86d5-56c9-4331-a9aa-655687dc354b.png",
+              "Laptop_Primary2_Mat": "tex074.png",
+              "Bedsheet_Unmade_2_Mat": "b6abcb20-8b90-42d3-9175-ba6b4d53a7a9.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "tex008.png",
+              "Laptop_Secondary2_Mat": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "FittedSheet1AO": "tex072.png",
+              "Carpet7": "tex100.png",
+              "Book_Text_Mat": "plain copy 11.png",
+              "DarkWoodSmooth": "tex012.png",
+              "Laptop_Detail_Mat": "plain copy 20.png",
+              "HammeredMetal_AlbedoTransparency": "fc6bffaf-b9fd-4d51-a795-cb95d280dcab.png",
+              "CD": "tex074.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "Alarm_Clock_Metal_Mat": "39be4639-f28b-4bfa-8c1e-4b37e40395be.png",
+              "Bowl_Mat3": "1ef4cfa4-cf52-4efd-9fb3-6698650ee239.png",
+              "Drywall3": "tex011.png",
+              "Book_Pages_1_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "WhiteWood": "tex088.png",
+              "Floor_Lamp_Secondary2_Mat": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "Cellphone_1B_Mat": "flat copy 42.png",
+              "HousePlant_Misc1_Mat": "tex056.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.181 -0.723957 1.71241",
+              "dir": "-0.615996 0.521129 -0.59074",
+              "diffuse": "0.552503 0.513625 0.549665",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.524833 -1.16543 2.33853",
+              "dir": "-0.198681 0.149963 -0.968523",
+              "diffuse": "0.613279 0.536755 0.678834",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.371228 0.43677 2.49448",
+              "dir": "-0.0222874 -0.184334 -0.982611",
+              "diffuse": "0.74341 0.704818 0.815402",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.17857 -1.14957 2.63241",
+              "dir": "0.0566135 -0.0125558 -0.998317",
+              "diffuse": "0.5469 0.738841 0.712139",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.896307 0.334421 2.54078",
+              "dir": "0.172337 -0.13505 -0.975736",
+              "diffuse": "0.73486 0.729428 0.726083",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.43584 1.05526 2.25518",
+              "dir": "-0.43932 -0.0281593 -0.897889",
+              "diffuse": "0.302234 0.203488 0.414978",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "success": true,
+      "genuine": true,
+      "steps": 719,
+      "seconds": 117.1,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.002,
+          "frac_over_half": 0.332,
+          "frac_partial": 0.015
+        }
+      },
+      "jitter_seed": 8,
+      "initial_state": {
+        "sha256": "44ec0aad909f9976c5c0b0f8593c808a01a1d4bb9765b83056a0536fcac520d0",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 8,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.0475,
+          "k2": 0.0233,
+          "principal_shift_px": [
+            5.67,
+            5.26
+          ],
+          "zoom": 1.051
+        },
+        "appearance_seed": 8,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "WhiteWood": "tex010.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "plain copy.png",
+              "HousePlant_Pot_Primary2_Mat": "5065776e-1fbc-4a70-a786-9a2ec6ee5aa0.png",
+              "Laptop_Primary2_Mat": "tex006.png",
+              "Book_Pages_1_Mat": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "peder-balke-steigen-1849-trivium-art-history": "tex071.png",
+              "HousePlant_Leaves1B_Mat": "tex049.png",
+              "Carpet7": "tex072.png",
+              "FittedSheet1AO": "tex025.png",
+              "Book_Cover_Mat": "tex082.png",
+              "Laptop_Detail_Mat": "tex014.png",
+              "Drywall3": "0af727bd-14b4-4f7d-9fee-19f7f001ad34.png",
+              "Floor_Lamp_Secondary2_Mat": "e793023f-7e5f-4211-9724-9022d3c8f920.png",
+              "Bedsheet_Unmade_2_Mat": "tex012.png",
+              "Laptop_Touchpad_Mat": "tex081.png",
+              "Bowl_Mat3": "flat copy 26.png",
+              "HammeredMetal_AlbedoTransparency_2": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "Cream_wood": "tex025.png",
+              "LightWoodCabinets": "tex074.png",
+              "Floor_Lamp_Shade2_Mat": "tex012.png",
+              "trim": "tex005.png",
+              "Pillow2_Mat": "tex008.png",
+              "Alarm_Clock_Readout2_Mat": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.27659 -0.908983 1.48377",
+              "dir": "-0.392489 0.621154 -0.678322",
+              "diffuse": "0.414921 0.620845 0.429473",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.742644 -1.25762 2.59911",
+              "dir": "-0.0299253 0.195362 -0.980275",
+              "diffuse": "1 1 0.870017",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.458908 0.85969 2.19837",
+              "dir": "0.0678809 0.0151806 -0.997578",
+              "diffuse": "0.796358 1 0.916103",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.06865 -1.16471 2.50303",
+              "dir": "0.216202 0.093096 -0.9719",
+              "diffuse": "0.657398 0.78388 0.706782",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.923461 0.452777 2.18708",
+              "dir": "-0.137738 0.264426 -0.954519",
+              "diffuse": "0.744075 0.640176 0.639643",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 10,
+      "success": true,
+      "genuine": true,
+      "steps": 412,
+      "seconds": 44.5,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.005,
+          "frac_over_half": 0.141,
+          "frac_partial": 0.005
+        }
+      },
+      "jitter_seed": 9,
+      "initial_state": {
+        "sha256": "9de223a7426addccc8997a0f3bf44714e72740bdcea65c83a7f6ca95b3ef4fec",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 9,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.1422,
+          "k2": -0.0252,
+          "principal_shift_px": [
+            3.91,
+            -2.48
+          ],
+          "zoom": 1.1041
+        },
+        "appearance_seed": 9,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "LightWoodCabinets": "tex082.png",
+              "Pillow2_Mat": "tex072.png",
+              "HousePlant_Pot_Primary2_Mat": "tex082.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "flat copy 7.png",
+              "YellowDrywall": "tex005.png",
+              "Laptop_Secondary2_Mat": "plain copy.png",
+              "Drywall3": "tex012.png",
+              "Cellphone_1B_Mat": "plain copy.png",
+              "WhiteWood": "tex070.png",
+              "Floor_Lamp_Shade2_Mat": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "HousePlant_Leaves1B_Mat": "83c7c8bf-9277-4f59-88bd-1a4f428262ef.png",
+              "Floor_Lamp_Secondary2_Mat": "flat copy 26.png",
+              "Book_Pages_1_Mat": "tex014.png",
+              "HammeredMetal_AlbedoTransparency_2": "tex014.png",
+              "HammeredMetal_AlbedoTransparency": "flat copy 4.png",
+              "peder-balke-steigen-1849-trivium-art-history": "a2881fcf-1af3-46e9-87b0-c198fad703d1.png",
+              "Book_Text_Mat": "tex008.png",
+              "Laptop_Detail_Mat": "tex088.png",
+              "Carpet7": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "Laptop_Primary2_Mat": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "CD": "0c01c256-4779-4093-a0b9-3347c31ef53f.png",
+              "DarkWoodSmooth": "flat copy 6.png",
+              "Laptop_Touchpad_Mat": "c72ea705-e088-4665-9683-6a8685758aef.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.10424 -0.887112 1.44369",
+              "dir": "-0.601378 0.591024 -0.53762",
+              "diffuse": "0.549865 0.564494 0.686517",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.714972 -1.61282 2.23924",
+              "dir": "-0.105421 0.0651876 -0.992289",
+              "diffuse": "1 0.881184 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.421696 0.754658 2.42919",
+              "dir": "0.115014 -0.0450652 -0.992341",
+              "diffuse": "1 0.87993 0.82969",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.30191 -1.33943 2.52546",
+              "dir": "0.105039 0.0620698 -0.992529",
+              "diffuse": "0.781279 0.745727 0.90724",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.29717 0.461073 2.36024",
+              "dir": "-0.0175918 0.0316149 -0.999345",
+              "diffuse": "0.854287 0.923862 0.976308",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 11,
+      "success": true,
+      "genuine": true,
+      "steps": 320,
+      "seconds": 51.3,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 10,
+      "initial_state": {
+        "sha256": "c5ef8e1514621a5abad5f7ea291af7e0d0dbf58247f4402ed2cedd0604ca6c57",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 10,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.1889,
+          "k2": 0.0237,
+          "principal_shift_px": [
+            -3.59,
+            1.08
+          ],
+          "zoom": 1.0561
+        },
+        "appearance_seed": 10,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "FittedSheet1AO": "b6618923-8455-44c3-8ae6-b766f34267cc.png",
+              "YellowDrywall": "flat copy 7.png",
+              "Carpet7": "tex072.png",
+              "Pillow2_Mat": "tex082.png",
+              "HammeredMetal_AlbedoTransparency": "49de13f1-9488-4893-8398-48b0a5f27453.png",
+              "Floor_Lamp_Shade2_Mat": "tex054.png",
+              "HousePlant_Misc1_Mat": "c9d714cd-b00b-4d96-b6a6-cdc9e01c1b71.png",
+              "Laptop_Touchpad_Mat": "41c3dbec-db54-4417-bb76-f51a4349943e.png",
+              "Bedsheet_Unmade_2_Mat": "5065776e-1fbc-4a70-a786-9a2ec6ee5aa0.png",
+              "Book_Cover_Mat": "plain copy 27.png",
+              "Floor_Lamp_Secondary2_Mat": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "HammeredMetal_AlbedoTransparency_2": "tex049.png",
+              "Laptop_Secondary2_Mat": "e563fd4b-656f-45f1-b803-df0d6dcb8bd3.png",
+              "Cellphone_1B_Mat": "tex049.png",
+              "peder-balke-steigen-1849-trivium-art-history": "tex025.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "bf277536-38a6-41cd-a278-bd68e25816fd.png",
+              "WhiteWood": "tex011.png",
+              "Cream_wood": "tex010.png",
+              "DarkWoodSmooth": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "Drywall3": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "Laptop_Detail_Mat": "plain copy 9.png",
+              "Book_Text_Mat": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "HousePlant_Leaves1B_Mat": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.17004 -1.07388 1.49135",
+              "dir": "-0.759078 0.579517 -0.296581",
+              "diffuse": "0.476368 0.410786 0.365738",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.703051 -1.33318 2.25245",
+              "dir": "-0.0863318 -0.175204 -0.98074",
+              "diffuse": "0.730876 0.70733 0.680189",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.571977 0.412135 2.47015",
+              "dir": "-0.147735 0.0660429 -0.98682",
+              "diffuse": "1 0.852717 0.862136",
+              "castshadow": "true"
+            },
+            {
+              "pos": "0.88369 -1.07134 2.45727",
+              "dir": "0.0125336 0.112931 -0.993524",
+              "diffuse": "0.98967 0.83896 0.824581",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.03767 0.852228 2.19378",
+              "dir": "-0.128165 0.147913 -0.980661",
+              "diffuse": "0.65948 0.562774 0.659822",
+              "castshadow": "false"
+            },
+            {
+              "pos": "2.89361 -1.60185 1.91397",
+              "dir": "-0.209394 -0.463054 -0.861241",
+              "diffuse": "0.287955 0.206037 0.503457",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 12,
+      "success": true,
+      "genuine": true,
+      "steps": 344,
+      "seconds": 56.3,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.004,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 11,
+      "initial_state": {
+        "sha256": "89bcba3c7ba78e4df069eaa18f0fa36d9cbd615a602082925880f2c34999969c",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 11,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.1075,
+          "k2": 0.049,
+          "principal_shift_px": [
+            3.65,
+            2.22
+          ],
+          "zoom": 1.1073
+        },
+        "appearance_seed": 11,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Laptop_Secondary2_Mat": "83c7c8bf-9277-4f59-88bd-1a4f428262ef.png",
+              "Cream_wood": "plain copy 25.png",
+              "Bowl_Mat3": "11fa953e-c11d-4dad-8e51-47cc6dc67aeb.png",
+              "Book_Pages_1_Mat": "tex082.png",
+              "FittedSheet1AO": "tex005.png",
+              "HammeredMetal_AlbedoTransparency": "tex025.png",
+              "LightWoodCabinets": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "Laptop_Primary2_Mat": "tex072.png",
+              "Book_Text_Mat": "tex088.png",
+              "trim": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "Pillow2_Mat": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "peder-balke-steigen-1849-trivium-art-history": "tex005.png",
+              "HousePlant_Pot_Primary2_Mat": "plain copy 9.png",
+              "Alarm_Clock_Metal_Mat": "tex072.png",
+              "CD": "tex001.png",
+              "Drywall3": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Laptop_Touchpad_Mat": "tex100.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex049.png",
+              "Laptop_Detail_Mat": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "WhiteWood": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "HammeredMetal_AlbedoTransparency_2": "flat copy 34.png",
+              "Book_Cover_Mat": "tex074.png",
+              "Cellphone_1B_Mat": "tex008.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.01696 -1.00035 1.28048",
+              "dir": "-0.551341 0.624126 -0.553615",
+              "diffuse": "0.407124 0.372835 0.315139",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.624923 -1.05923 2.17684",
+              "dir": "0.260605 -0.10929 -0.95924",
+              "diffuse": "0.974999 0.701246 0.772175",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.776384 0.746891 2.47521",
+              "dir": "0.0108869 0.0301298 -0.999487",
+              "diffuse": "1 1 0.999856",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.06111 -1.40059 2.59278",
+              "dir": "-0.00806622 -0.00922933 -0.999925",
+              "diffuse": "0.947482 0.84477 0.982859",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.10403 0.361245 2.18239",
+              "dir": "-0.0446289 0.0750995 -0.996177",
+              "diffuse": "1 1 0.966644",
+              "castshadow": "true"
+            },
+            {
+              "pos": "0.560798 -0.0432223 2.5319",
+              "dir": "-0.208396 0.163991 -0.964198",
+              "diffuse": "0.515999 0.296042 0.504949",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 13,
+      "success": true,
+      "genuine": true,
+      "steps": 449,
+      "seconds": 55.1,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 12,
+      "initial_state": {
+        "sha256": "240a4e32eca5cca8a63ba5488863a0acb4ef7d344f7117215a16368b827dccbd",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 12,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.2474,
+          "k2": -0.0398,
+          "principal_shift_px": [
+            -1.13,
+            -3.53
+          ],
+          "zoom": 1.0015
+        },
+        "appearance_seed": 12,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "YellowDrywall": "tex014.png",
+              "Alarm_Clock_Metal_Mat": "tex074.png",
+              "Floor_Lamp_Secondary2_Mat": "tex001.png",
+              "HammeredMetal_AlbedoTransparency_2": "9b637968-8173-44da-8f41-3943c4d182f9.png",
+              "Pillow2_Mat": "flat copy 13.png",
+              "CD": "plain copy 5.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex054.png",
+              "Book_Cover_Mat": "e563fd4b-656f-45f1-b803-df0d6dcb8bd3.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "tex008.png",
+              "LightWoodCabinets": "tex014.png",
+              "trim": "plain copy.png",
+              "Laptop_Secondary2_Mat": "plain copy 40.png",
+              "WhiteWood": "tex054.png",
+              "Alarm_Clock_Readout2_Mat": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Carpet7": "tex074.png",
+              "Laptop_Detail_Mat": "tex072.png",
+              "HousePlant_Leaves1B_Mat": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "HousePlant_Misc1_Mat": "plain copy 12.png",
+              "Book_Text_Mat": "tex011.png",
+              "DarkWoodSmooth": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "Laptop_Primary2_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Laptop_Touchpad_Mat": "tex070.png",
+              "Cellphone_1B_Mat": "tex070.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.2381 -1.28647 1.79737",
+              "dir": "-0.568714 0.386863 -0.72588",
+              "diffuse": "0.406464 0.309537 0.401807",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.369222 -1.25562 2.2267",
+              "dir": "-0.142482 -0.169727 -0.975137",
+              "diffuse": "1 0.794747 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.72365 0.802045 2.67963",
+              "dir": "0.0658126 0.0274301 -0.997455",
+              "diffuse": "0.894593 1 0.966919",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.00736 -1.17176 2.42316",
+              "dir": "0.250473 -0.0587711 -0.966338",
+              "diffuse": "0.73167 0.644312 0.613754",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.24352 0.364503 2.40497",
+              "dir": "-0.0346248 0.236994 -0.970894",
+              "diffuse": "0.906014 0.789651 0.834874",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 14,
+      "success": true,
+      "genuine": true,
+      "steps": 325,
+      "seconds": 48.6,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 13,
+      "initial_state": {
+        "sha256": "67ba77bd5d8e19075a2257e483429afee462bb613d7cd91944ac8d7b8d5f87cd",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 13,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.0342,
+          "k2": -0.0494,
+          "principal_shift_px": [
+            -5.2,
+            -5.37
+          ],
+          "zoom": 1.0167
+        },
+        "appearance_seed": 13,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Bowl_Mat3": "tex081.png",
+              "Laptop_Detail_Mat": "tex011.png",
+              "Laptop_Primary2_Mat": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "YellowDrywall": "tex025.png",
+              "Floor_Lamp_Secondary2_Mat": "tex082.png",
+              "Book_Text_Mat": "tex005.png",
+              "Laptop_Secondary2_Mat": "tex088.png",
+              "Book_Pages_1_Mat": "tex006.png",
+              "CD": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "tex060.png",
+              "Cream_wood": "a2881fcf-1af3-46e9-87b0-c198fad703d1.png",
+              "HammeredMetal_AlbedoTransparency": "tex054.png",
+              "DarkWoodSmooth": "tex072.png",
+              "Pillow2_Mat": "451b6b8b-5d86-44ad-853b-e99153ba48e1.png",
+              "Carpet7": "flat copy 7.png",
+              "Cellphone_1B_Mat": "tex049.png",
+              "trim": "tex074.png",
+              "HousePlant_Misc1_Mat": "43a60b06-97b9-4119-b416-c7fc6783aa81.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Floor_Lamp_Shade2_Mat": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Laptop_Touchpad_Mat": "tex072.png",
+              "WhiteWood": "tex010.png",
+              "Drywall3": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.05543 -0.704151 1.27136",
+              "dir": "-0.448865 0.635566 -0.628153",
+              "diffuse": "0.748173 0.77151 0.642955",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.753915 -1.48626 2.38254",
+              "dir": "-0.0135813 -0.0227868 -0.999648",
+              "diffuse": "0.611982 0.665977 0.749721",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.601237 0.642272 2.38282",
+              "dir": "-0.089566 0.155454 -0.983774",
+              "diffuse": "0.848366 0.924376 0.722479",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.931303 -1.48446 2.74999",
+              "dir": "0.120779 0.181411 -0.975962",
+              "diffuse": "0.866228 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.06194 0.439881 2.28197",
+              "dir": "0.0116758 -0.000131183 -0.999932",
+              "diffuse": "0.829185 0.745708 0.801963",
+              "castshadow": "true"
+            },
+            {
+              "pos": "2.00988 0.272238 2.8408",
+              "dir": "0.00772072 -0.0400324 -0.999169",
+              "diffuse": "0.494196 0.158691 0.42848",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 15,
+      "success": true,
+      "genuine": true,
+      "steps": 539,
+      "seconds": 73.4,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 14,
+      "initial_state": {
+        "sha256": "c17d2eda92d68c78ae731c2db04eee6faf15cdb8f49a88384e2d08b2e55968aa",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 14,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.2147,
+          "k2": 0.0227,
+          "principal_shift_px": [
+            -1.2,
+            -3.32
+          ],
+          "zoom": 1.0868
+        },
+        "appearance_seed": 14,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "trim": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Laptop_Secondary2_Mat": "tex070.png",
+              "Floor_Lamp_Shade2_Mat": "tex060.png",
+              "WhiteWood": "tex071.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex012.png",
+              "Alarm_Clock_Readout2_Mat": "tex049.png",
+              "Bowl_Mat3": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "HammeredMetal_AlbedoTransparency": "flat copy 13.png",
+              "Cellphone_1B_Mat": "tex011.png",
+              "Alarm_Clock_Metal_Mat": "992f49b2-3f7c-4c54-a4d6-75af4693353b.png",
+              "Pillow2_Mat": "plain copy.png",
+              "Laptop_Primary2_Mat": "deb1e565-5c29-4285-aef8-f904c2b41dfb.png",
+              "Carpet7": "tex011.png",
+              "FittedSheet1AO": "e0e2d63e-900b-4ecb-8df9-28115a58c3a2.png",
+              "Floor_Lamp_Secondary2_Mat": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "HammeredMetal_AlbedoTransparency_2": "plain copy.png",
+              "HousePlant_Misc1_Mat": "tex025.png",
+              "HousePlant_Leaves1B_Mat": "flat copy 9.png",
+              "Cream_wood": "tex100.png",
+              "Book_Cover_Mat": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "HousePlant_Pot_Primary2_Mat": "tex081.png",
+              "Book_Pages_1_Mat": "tex056.png",
+              "Laptop_Detail_Mat": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "0.759361 -1.29158 1.58525",
+              "dir": "-0.659276 0.566061 -0.494904",
+              "diffuse": "0.39464 0.486512 0.514286",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.345168 -1.42302 2.39732",
+              "dir": "0.111825 0.131328 -0.985012",
+              "diffuse": "0.914748 0.811873 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.353699 0.669577 2.16439",
+              "dir": "0.15097 0.170355 -0.973749",
+              "diffuse": "0.673949 0.509696 0.463931",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.910029 -1.04473 2.44385",
+              "dir": "0.0390214 0.0323289 -0.998715",
+              "diffuse": "0.702606 0.633154 0.708471",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.13426 0.471036 2.58763",
+              "dir": "-0.00224849 -0.134482 -0.990914",
+              "diffuse": "0.676475 0.579053 0.720087",
+              "castshadow": "false"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 16,
+      "success": false,
+      "genuine": false,
+      "steps": 902,
+      "seconds": 159.2,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 1.009,
+          "frac_over_half": 0.228,
+          "frac_partial": 0.017
+        }
+      },
+      "jitter_seed": 15,
+      "initial_state": {
+        "sha256": "a0750ebe37d090cac81f9261e9c7c52aabe15576420375cfdbc8ebe7ef4ddbd0",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 15,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.0306,
+          "k2": 0.0463,
+          "principal_shift_px": [
+            -1.77,
+            -4.92
+          ],
+          "zoom": 1.0234
+        },
+        "appearance_seed": 15,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "HousePlant_Pot_Primary2_Mat": "tex100.png",
+              "trim": "9d7e7eac-9d81-4b04-8a07-ec35f9e7b58d.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "tex072.png",
+              "Cream_wood": "tex060.png",
+              "FittedSheet1AO": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "Book_Text_Mat": "tex012.png",
+              "HousePlant_Misc1_Mat": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Alarm_Clock_Metal_Mat": "c72ea705-e088-4665-9683-6a8685758aef.png",
+              "Bedsheet_Unmade_2_Mat": "tex006.png",
+              "YellowDrywall": "tex060.png",
+              "Laptop_Detail_Mat": "9aa36664-4ac6-4a50-b0e0-05c96f52c58e.png",
+              "Bowl_Mat3": "tex100.png",
+              "Alarm_Clock_Readout2_Mat": "0171bbba-6293-4117-b0ad-bc4b98d1c20e.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "flat copy 2.png",
+              "HousePlant_Leaves1B_Mat": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png",
+              "DarkWoodSmooth": "flat copy 26.png",
+              "Laptop_Touchpad_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Carpet7": "flat copy 6.png",
+              "Laptop_Primary2_Mat": "tex014.png",
+              "HammeredMetal_AlbedoTransparency": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "Cellphone_1B_Mat": "flat copy 2.png",
+              "Laptop_Secondary2_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "WhiteWood": "tex100.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.06325 -0.920633 1.51942",
+              "dir": "-0.659992 0.524685 -0.537695",
+              "diffuse": "0.601901 0.462477 0.736548",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.496074 -1.52495 2.34849",
+              "dir": "-0.0263289 -0.13958 -0.989861",
+              "diffuse": "0.880747 1 0.821392",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.332478 0.693296 2.70815",
+              "dir": "0.128226 0.311926 -0.941414",
+              "diffuse": "1 0.821951 0.958914",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.09257 -1.32249 2.1874",
+              "dir": "-0.15671 -0.214584 -0.964052",
+              "diffuse": "0.709346 0.872566 0.652606",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.27787 0.811616 2.22334",
+              "dir": "0.0158805 -0.0345558 -0.999277",
+              "diffuse": "0.800346 0.793287 0.894605",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.402014 -0.103825 2.51075",
+              "dir": "-0.0173068 -0.00626233 -0.999831",
+              "diffuse": "0.423236 0.450411 0.436028",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 17,
+      "success": true,
+      "genuine": true,
+      "steps": 331,
+      "seconds": 61.7,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.003,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 16,
+      "initial_state": {
+        "sha256": "f68b4c0de442bca0001355bc5ae749154388e8a794ddd70a641eb7ffe043237d",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 16,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.1723,
+          "k2": -0.0465,
+          "principal_shift_px": [
+            -5.52,
+            -1.29
+          ],
+          "zoom": 1.0925
+        },
+        "appearance_seed": 16,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "trim": "8776902b-74c1-4a54-94f2-320b4e89b5df.png",
+              "HousePlant_Leaves1B_Mat": "tex054.png",
+              "Book_Pages_1_Mat": "tex054.png",
+              "Laptop_Primary2_Mat": "tex088.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex006.png",
+              "Alarm_Clock_Readout2_Mat": "plain copy.png",
+              "Laptop_Detail_Mat": "tex012.png",
+              "Cream_wood": "tex100.png",
+              "LightWoodCabinets": "497cbc0b-a80a-42b3-8f5e-3bc97c145255.png",
+              "Bowl_Mat3": "tex070.png",
+              "Alarm_Clock_Metal_Mat": "tex056.png",
+              "Laptop_Touchpad_Mat": "tex072.png",
+              "Book_Text_Mat": "tex025.png",
+              "peder-balke-steigen-1849-trivium-art-history": "c85db92d-b5a4-4fc8-aabd-9d4c82f3f444.png",
+              "DarkWoodSmooth": "8f51e06a-7bd0-4d2f-9a20-7821a975559a.png",
+              "FittedSheet1AO": "tex074.png",
+              "HammeredMetal_AlbedoTransparency_2": "flat copy 26.png",
+              "WhiteWood": "tex011.png",
+              "HammeredMetal_AlbedoTransparency": "tex081.png",
+              "Laptop_Secondary2_Mat": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "Pillow2_Mat": "tex014.png",
+              "Cellphone_1B_Mat": "tex012.png",
+              "Carpet7": "df17f0f3-68bb-46e2-ae9f-86cf84f48b04.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.18588 -1.2608 1.24467",
+              "dir": "-0.516331 0.410898 -0.751376",
+              "diffuse": "0.448519 0.363966 0.393265",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.895752 -1.49883 2.22538",
+              "dir": "-0.00124369 0.0010868 -0.999999",
+              "diffuse": "0.64038 0.499314 0.67219",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.536052 0.466556 2.30581",
+              "dir": "0.00248622 -0.00155755 -0.999996",
+              "diffuse": "0.72333 0.808227 0.754974",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.08664 -1.09772 2.42634",
+              "dir": "-0.0427602 0.0294039 -0.998653",
+              "diffuse": "0.576803 0.662745 0.530956",
+              "castshadow": "true"
+            },
+            {
+              "pos": "1.12446 0.355799 2.20145",
+              "dir": "-0.182637 -0.0966047 -0.978423",
+              "diffuse": "0.679801 0.653072 0.636724",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 0
+        }
+      }
+    },
+    {
+      "episode": 18,
+      "success": true,
+      "genuine": true,
+      "steps": 390,
+      "seconds": 53.3,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 17,
+      "initial_state": {
+        "sha256": "f6fbc5c74b645d9b6f4943ccdc34e6f527b77867ae1a6fb6e346c5f7e576e0f9",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 17,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.1128,
+          "k2": 0.0024,
+          "principal_shift_px": [
+            -7.27,
+            5.54
+          ],
+          "zoom": 1.0403
+        },
+        "appearance_seed": 17,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "trim": "8a12dcf7-fc25-4341-9ea0-e583f1cc3d71.png",
+              "YellowDrywall": "tex008.png",
+              "Laptop_Detail_Mat": "tex081.png",
+              "HammeredMetal_AlbedoTransparency": "tex072.png",
+              "Cellphone_1B_Mat": "tex014.png",
+              "Book_Pages_1_Mat": "tex074.png",
+              "HousePlant_Pot_Primary2_Mat": "plain copy 12.png",
+              "Floor_Lamp_Secondary2_Mat": "f1299a54-59e5-42ea-9f53-e9f11fd6ca3c.png",
+              "Cream_wood": "tex049.png",
+              "Alarm_Clock_Metal_Mat": "plain copy 11.png",
+              "Carpet7": "tex070.png",
+              "Book_Text_Mat": "tex100.png",
+              "HousePlant_Leaves1B_Mat": "tex005.png",
+              "CD": "tex006.png",
+              "FittedSheet1AO": "plain copy 5.png",
+              "Laptop_Primary2_Mat": "39be4639-f28b-4bfa-8c1e-4b37e40395be.png",
+              "WhiteWood": "tex001.png",
+              "Bowl_Mat3": "plain copy 49.png",
+              "Drywall3": "tex088.png",
+              "DarkWoodSmooth": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Laptop_Touchpad_Mat": "8a12dcf7-fc25-4341-9ea0-e583f1cc3d71.png",
+              "Book_Cover_Mat": "plain copy 11.png",
+              "HammeredMetal_AlbedoTransparency_2": "tex088.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "1.12612 -1.18038 1.69638",
+              "dir": "-0.57875 0.575427 -0.577868",
+              "diffuse": "0.352326 0.362678 0.572286",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.684466 -1.47982 2.61622",
+              "dir": "-0.0211518 0.0631869 -0.997778",
+              "diffuse": "1 1 1",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.675552 0.424028 2.31111",
+              "dir": "-0.0995836 0.146263 -0.984221",
+              "diffuse": "0.888225 0.919311 0.915337",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.928784 -1.2369 2.56324",
+              "dir": "-0.0358108 0.157778 -0.986825",
+              "diffuse": "0.794353 0.720634 0.645867",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.10979 0.546151 2.31211",
+              "dir": "0.0137039 0.00195236 -0.999904",
+              "diffuse": "0.853905 0.60791 0.705471",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.353988 -2.61922 2.17027",
+              "dir": "-0.154552 0.223078 -0.962471",
+              "diffuse": "0.306181 0.376149 0.52484",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 19,
+      "success": true,
+      "genuine": true,
+      "steps": 335,
+      "seconds": 34.6,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.002,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 18,
+      "initial_state": {
+        "sha256": "16f9b38230e725ae3102be5732f332e4563addba856b7db27bc27e20d382467a",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 18,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": 0.2393,
+          "k2": 0.0234,
+          "principal_shift_px": [
+            -0.49,
+            5.81
+          ],
+          "zoom": 1.0477
+        },
+        "appearance_seed": 18,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Alarm_Clock_Metal_Mat": "8995f82f-2435-4395-8ecd-a00824edd923.png",
+              "peder-balke-steigen-1849-trivium-art-history": "plain copy 49.png",
+              "Bowl_Mat3": "18338c06-57fc-4882-ad44-b5f3b3846806.png",
+              "Book_Cover_Mat": "flat copy 16.png",
+              "DarkWoodSmooth": "tex014.png",
+              "Laptop_Touchpad_Mat": "plain copy 25.png",
+              "Pillow2_Mat": "tex005.png",
+              "Laptop_Primary2_Mat": "0bd64a61-e098-4d06-ba3f-0a12269d3584.png",
+              "Floor_Lamp_Secondary2_Mat": "tex010.png",
+              "Floor_Lamp_Shade2_Mat": "plain copy 25.png",
+              "trim": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "CD": "plain copy 25.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "cadaada3-e8f1-4bc7-af71-342215edbbb1.png",
+              "HousePlant_Pot_Primary2_Mat": "tex100.png",
+              "Laptop_Detail_Mat": "81ea9eea-29ea-4516-9e0d-e7ed0df98f5d.png",
+              "Book_Pages_1_Mat": "flat copy 13.png",
+              "Drywall3": "tex012.png",
+              "LightWoodCabinets": "tex001.png",
+              "YellowDrywall": "tex001.png",
+              "HammeredMetal_AlbedoTransparency_2": "8776902b-74c1-4a54-94f2-320b4e89b5df.png",
+              "PensPencils_DefaultMaterial_AlbedoTransparency": "tex025.png",
+              "Carpet7": "tex025.png",
+              "Cellphone_1B_Mat": "plain copy.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "0.890493 -1.1539 1.58014",
+              "dir": "-0.586891 0.611458 -0.530734",
+              "diffuse": "0.569963 0.551317 0.651833",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.393331 -1.20078 2.38407",
+              "dir": "0.0596931 0.0675344 -0.99593",
+              "diffuse": "1 1 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.317181 0.610961 2.18942",
+              "dir": "0.0322143 0.108022 -0.993626",
+              "diffuse": "0.968162 0.867529 1",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.894184 -1.07666 2.60493",
+              "dir": "-0.193664 0.0458684 -0.979995",
+              "diffuse": "0.716265 0.912847 0.82185",
+              "castshadow": "false"
+            },
+            {
+              "pos": "0.955995 0.601261 2.73935",
+              "dir": "-0.0128468 0.0964498 -0.995255",
+              "diffuse": "0.556849 0.625188 0.621731",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.233668 0.594759 2.04954",
+              "dir": "-0.321618 -0.275271 -0.905973",
+              "diffuse": "0.368623 0.447967 0.321025",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    },
+    {
+      "episode": 20,
+      "success": true,
+      "genuine": true,
+      "steps": 301,
+      "seconds": 38.8,
+      "grip": {
+        "left": {
+          "peak": 0.001,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        },
+        "right": {
+          "peak": 0.004,
+          "frac_over_half": 0.0,
+          "frac_partial": 0.0
+        }
+      },
+      "jitter_seed": 19,
+      "initial_state": {
+        "sha256": "911c55e0ae0492f4a8f3d40dccf1c952a94d3cb6eb9a890b35f19b3fdbba544f",
+        "shapes": {
+          "qpos": [
+            181
+          ],
+          "qvel": [
+            162
+          ],
+          "act": [
+            0
+          ],
+          "ctrl": [
+            43
+          ],
+          "mocap_pos": [
+            2,
+            3
+          ],
+          "mocap_quat": [
+            2,
+            4
+          ]
+        }
+      },
+      "randomize": {
+        "camera_seed": 19,
+        "robot_geoms_tinted": 103,
+        "lens": {
+          "k1": -0.1359,
+          "k2": 0.0493,
+          "principal_shift_px": [
+            -7.95,
+            1.11
+          ],
+          "zoom": 1.0998
+        },
+        "appearance_seed": 19,
+        "appearance": {
+          "textures": {
+            "split": "test",
+            "profile": "molmospaces",
+            "groups": 33,
+            "groups_swapped": 23,
+            "exclude": [
+              "Oven"
+            ],
+            "swapped": {
+              "Laptop_Primary2_Mat": "11760e4b-5f86-46cb-82ae-c87cc6f434d1.png",
+              "HousePlant_Pot_Primary2_Mat": "tex014.png",
+              "Carpet7": "tex088.png",
+              "WhiteWood": "8b24233c-7658-4d52-809d-a6fc71f37554.png",
+              "Alarm_Clock_Metal_Mat": "77abb443-a1b8-4b02-96de-1a7bc68d4f3f.png",
+              "Alarm_Clock_Readout2_Mat": "1f13ee23-d3f8-4fe4-b24d-97c4dece35c5.png",
+              "DarkWoodSmooth": "67a6f678-5f4b-4999-88fd-d0587299eb90.png",
+              "CD": "83c7c8bf-9277-4f59-88bd-1a4f428262ef.png",
+              "trim": "tex088.png",
+              "HousePlant_Misc1_Mat": "a6bb714e-0f35-46d6-b7e8-3c18232a4801.png",
+              "Floor_Lamp_Shade2_Mat": "tex070.png",
+              "LightWoodCabinets": "plain copy 26.png",
+              "Floor_Lamp_Secondary2_Mat": "tex008.png",
+              "Drywall3": "tex006.png",
+              "TeddyBear_DefaultMaterial_AlbedoTransparency": "tex006.png",
+              "YellowDrywall": "tex006.png",
+              "Bowl_Mat3": "8184ce85-7db2-4b23-908b-1170cc6830cf.png",
+              "Cream_wood": "3e81b87f-10ee-4f74-8ba8-1b724df383fb.png",
+              "Cellphone_1B_Mat": "flat copy 6.png",
+              "Book_Pages_1_Mat": "28f34ad5-b4f1-4b81-99cc-b04ed28d653b.png",
+              "FittedSheet1AO": "tex014.png",
+              "peder-balke-steigen-1849-trivium-art-history": "a2881fcf-1af3-46e9-87b0-c198fad703d1.png",
+              "Book_Text_Mat": "plain copy 12.png"
+            }
+          },
+          "materials_touched": 65,
+          "lights": [
+            {
+              "pos": "0.70645 -1.0838 1.49408",
+              "dir": "-0.59413 0.535335 -0.600355",
+              "diffuse": "0.562399 0.581599 0.605735",
+              "castshadow": "true"
+            },
+            {
+              "pos": "-0.506716 -1.51279 2.44539",
+              "dir": "0.135637 0.218077 -0.96646",
+              "diffuse": "0.750374 0.787228 0.895674",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.869939 0.855762 2.49948",
+              "dir": "0.132242 -0.159364 -0.978323",
+              "diffuse": "1 1 0.921758",
+              "castshadow": "false"
+            },
+            {
+              "pos": "1.30732 -1.22825 2.1669",
+              "dir": "-0.0492694 0.0861402 -0.995064",
+              "diffuse": "0.804242 0.801886 0.898333",
+              "castshadow": "true"
+            },
+            {
+              "pos": "0.927796 0.489681 2.15891",
+              "dir": "0.158909 0.0951195 -0.982701",
+              "diffuse": "0.648893 0.722281 0.688885",
+              "castshadow": "false"
+            },
+            {
+              "pos": "-0.742516 -0.0738719 2.60933",
+              "dir": "0.285151 -0.363647 -0.88682",
+              "diffuse": "0.242685 0.546044 0.413494",
+              "castshadow": "true"
+            }
+          ],
+          "extra_lights_added": 1
+        }
+      }
+    }
+  ]
+}

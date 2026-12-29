@@ -1,0 +1,38 @@
+{
+  "assets/architecture.json": {
+    "bytes": 1268,
+    "sha256": "da766dddd04d61f4637e93bed0c2212579470db831d47cd40c994c6c16f42164"
+  },
+  "assets/vae.safetensors": {
+    "bytes": 2818779536,
+    "sha256": "47068b1b1391aa0d8db7faa714609051d5ef38d00a071d8bdcf14828fc6c8a48"
+  },
+  "assets/prompts_atomic.safetensors": {
+    "bytes": 222329288,
+    "sha256": "407ece14796676b36e0c21c9d172396a87822062357319b550dbe4d1bb70d268"
+  },
+  "assets/prompts_atomic.json": {
+    "bytes": 6189,
+    "sha256": "4ea6a84235a9720d790cb1f51309a9dd4c0d03f8238725a947cbc14e5790151a"
+  },
+  "assets/prompts_compositional.safetensors": {
+    "bytes": 276862904,
+    "sha256": "9ec94a550d08eba05f87bc53cd9abcc3d7d24b978313ec29589c72fe5b0cec80"
+  },
+  "assets/prompts_compositional.json": {
+    "bytes": 9745,
+    "sha256": "d4d186fa1d207f6e02c62756a8caf3600f5def691689a15c25bd8d0a2e988527"
+  },
+  "benchmark/locomanilab/configs/tasks.json": {
+    "bytes": 147229,
+    "sha256": "183fd96b70ce20c2cfcc598dfa74fbeb808dc794fbae926e2603d7fa2579f54c"
+  },
+  "atomic/checkpoints/policy/normalization.json": {
+    "bytes": 6347,
+    "sha256": "3871bf4ec1eec0fab0e11633db567df8e035dda5c8a5792340c9ca5a49f951e4"
+  },
+  "compositional/checkpoints/policy/normalization.json": {
+    "bytes": 6372,
+    "sha256": "089d5baa36c8a9db47ed3108450fcaf33d261933f6908e0fdce9eb2c49744a00"
+  }
+}

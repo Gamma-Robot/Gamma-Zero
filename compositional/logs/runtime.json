@@ -1,0 +1,18 @@
+{
+  "mode": "compositional",
+  "checkpoint": "checkpoints/policy/model.safetensors",
+  "sha256": "62d2941b1e71d7cb39fe1877dcacf1980845f5f46fd059e7460400a25da5163e",
+  "bytes": 13065684232,
+  "model_keys": 2122,
+  "denoise_steps": 10,
+  "horizon": 48,
+  "action_horizon": 64,
+  "control_freq_hz": 50,
+  "inference_rate_hz": 1.0416666666666667,
+  "seed": 20261013,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "controller": "sonic_v1_1",
+  "simulator": "MuJoCo 3.3.1 (LocoManiLab)",
+  "fixed_scene": true,
+  "render_scale": 1
+}

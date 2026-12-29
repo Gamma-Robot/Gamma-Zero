@@ -1,0 +1,79 @@
+{
+  "mode": "compositional",
+  "task": "HolodeckApproachDeskIceCubePlaceCupThenPickCup_scene117",
+  "env": "HolodeckApproachDeskIceCubePlaceCupThenPickCup",
+  "scene_id": 117,
+  "prompt": "walk to the desk, put the ice cube in the cup, place the cup on the placemat, then pick up that glass cup",
+  "seed": 20261013,
+  "image_shape": [
+    240,
+    320,
+    3
+  ],
+  "rgb_sha256": "dcd90f9e2ac6db0db4a36158196c882d391efffa07eee501c20b59ceed7ba531",
+  "state": {
+    "left_leg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_leg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "waist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "left_arm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "left_hand": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_arm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_hand": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_orientation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

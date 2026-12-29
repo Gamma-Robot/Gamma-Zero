@@ -1,0 +1,20 @@
+{
+  "single_task": {
+    "HOI_football": "875083bce05137b131311aa8fb36ed5870b0e3185f98de94b5fc7da1beebd84f",
+    "HOI_double_desk": "8e95b6752cc7926cf8aaa4aaa64d88ba150677444cf3f5f89499c4a403521883",
+    "HOI_pp_box": "304f6b361b1ad003a8d3140febccc7ae6a5149eaec77ce79874c91ce7f8a0939",
+    "HSI_open_door": "7ffde95c20286414251b768523de843dcc1d3d330c98fe0cbed14002b476bdb1",
+    "HSI_sit_sofa": "1a810f8a1155ec11874919d9922c508628dcf283033f9d7ccea8d16dd6009a39",
+    "HSI_boxing": "3fdd76a435525af09902d901136ca35cabd326f964cfd0eb7ca92ded40ed2562",
+    "HSI_vision_navi": "de9329700bba72470594c146407dd438ff4308f373515b3dc164856f1fcc2549"
+  },
+  "multi_task": {
+    "HOI_football": "d913288d7c795eab9f4c1f2014f822a2f27a4e7b4cc9068b159602becfa2c346",
+    "HOI_double_desk": "5036c5778b7ca862e8ba760bdf15cbda06d4f58a9e82721a0bd1ffbc2be0b9f0",
+    "HOI_pp_box": "3c43fbcaeb9cdff72f5413c0b491af562e2a17a60053a446a19118a317e85f8f",
+    "HSI_open_door": "ccf6ceae3d98fcb89e02075ae103996b9031a65af6c056c2ea4c75e2518cd3a9",
+    "HSI_sit_sofa": "1102c5bb4536249b7a464e4378db116d093e067c7e397539cafce5844f0af3c0",
+    "HSI_boxing": "e34cbc9a6d341e58703a62075fec0f8d61608a6b2006c6b0e775b67284c78b8d",
+    "HSI_vision_navi": "6998639e727c55e74a2c2b2889d34d66e327c857a2188f4303f20a8c067b7942"
+  }
+}
