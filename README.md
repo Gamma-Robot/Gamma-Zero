@@ -241,3 +241,21 @@ If you run into any issues, feel free to contact us:
 - **Zehao Yu**: <yuzehao@gammarobotics.com.cn>
 - **Feng Jian**: <jianfeng@gammarobotics.com.cn>
 - **Chenjia Bai** (Corresponding Author): <baichenjia@gammarobotics.com.cn>
+
+<a id="citation"></a>
+
+## 📖 Citation
+
+If you use Gamma-Zero in your research, please cite [our paper](https://arxiv.org/abs/2612.44265).
+
+```bibtex
+@misc{zheng2026gammazerogamma0coarsetofineworldaction,
+  title={Gamma-Zero ($\gamma_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation},
+  author={Jiakun Zheng and Zehao Yu and Feng Jian and Jiyuan Shi and Chenjia Bai and Xuelong Li},
+  year={2026},
+  eprint={2612.44265},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.44265},
+}
+```
