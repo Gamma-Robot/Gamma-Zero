@@ -242,6 +242,14 @@ If you run into any issues, feel free to contact us:
 - **Feng Jian**: <jianfeng@gammarobotics.com.cn>
 - **Chenjia Bai** (Corresponding Author): <baichenjia@gammarobotics.com.cn>
 
+<a id="community"></a>
+
+## 💬 Community
+
+Scan the QR code in WeChat to join the Gamma-Zero discussion group.
+
+<img src="docs/images/wechat.jpg" width="320" alt="QR code for the Gamma-Zero WeChat discussion group">
+
 <a id="citation"></a>
 
 ## 📖 Citation
